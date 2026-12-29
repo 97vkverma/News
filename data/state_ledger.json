@@ -1015,6 +1015,422 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_fe99ce806a83": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu",
+      "title": "Arappor Iyakkam urges TNCSC to relax paddy transportation tender conditions",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_37d64d8e5b66": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "RBI issues issues amended directions to curb digital frauds",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_95077300c643": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "toi_india",
+      "title": "Modi’s buffalo tale carries a message for states: Don’t miss the FTA bus",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_90e9da41cde5": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "ndtv_india",
+      "title": "After Durga Puja Sequence, Row Over 'Burqa-Clad Woman Triggering Blast' Scene In Shah Rukh Khan's 'King'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ab18b40044bc": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "ht_india",
+      "title": "India rejects Bangladesh’s allegations over Hasina’s return bid, urges Dhaka to rein in ‘elements vitiating’ ties",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a1fc11e01cf4": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "livemint",
+      "title": "People laughed when she learned to drive at 67. Now Anand Mahindra is praising her Thar Roxx ride",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d2344a025d41": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Rajya Sabha passes bill to extend GI rights to producers",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_bc2f0a2a4077": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "bbc_hindi",
+      "title": "दिल्ली में क्लाउड सीडिंग से बारिश के दावे पर विशेषज्ञों ने क्यों उठाए सवाल",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_243aecdfd7d8": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "bbc_world",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eff5298cfeb6": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Iraq PM orders dismantling of Iran-backed brigade",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4a487a05333a": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "toi_world",
+      "title": "Nebraska contractor wins $62,256 after county halts $85,580 bridge repair deal",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_05df30b98165": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "al_jazeera",
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fe43ac7307fa": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "guardian_world",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_313fec29c39a": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "techcrunch",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f5551258024c": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu",
+      "title": "Hoardings blocking footpaths draw citizen ire and action in Tellapur and Panjagutta",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_568cf82817d6": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "PM e-Drive scheme: Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_384f36320927": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "toi_india",
+      "title": "Maldives President Muizzu’s aide denied entry into India; MEA says ‘looking into it’",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_849ee20f569c": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "ndtv_india",
+      "title": "Specially-Abled Student Locked In UP School For 19 Hours, Staff Suspended",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4d08773aeca3": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "ht_india",
+      "title": "Congress sets up coordination committees in 4 party-ruled states",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c771d11a0522": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "livemint",
+      "title": "Delhi New Year 2027: Visiting Connaught Place on Dec 31? Check vehicle entry rules, parking and pass details",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1ae68986585a": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Sunil Kumar Singh appointed new CBDT chairman, to succeed Ravi Agrawal",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_64b3c39af96f": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "bbc_world",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a890a4faf853": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "28 people killed by strike in Yemeni port: Health Ministry",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d3699df4f8f5": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "toi_world",
+      "title": "Burmese pythons grow new heart muscle cells with frequent feeding, study finds",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_31d36039e8b6": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "al_jazeera",
+      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d677ea566714": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "guardian_world",
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eceb5be0c996": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "techcrunch",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0ef2f0019d6b": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu",
+      "title": "Tamil Nadu SC/ST Commission writes to State Government on seniority for SC/ST candidates",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f636e09a4f58": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "India’s financial sector faces 3,697 weekly cyberattacks per organisation, says Check Point",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7c31bbd736c6": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "toi_india",
+      "title": "2027 Manipur polls: BJP names Sapam Ranjan Singh state chief, ex-CM Biren to head campaign committee",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ea6e11372216": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "ndtv_india",
+      "title": "Over 10 LPG Cylinders Explode As Fire Destroys Several Houses In Guwahati",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f712902b41bc": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "ht_india",
+      "title": "BJP appoints Ritu Khanduri Bhushan as Uttarakhand election campaign committee chairman ahead of 2027 Assembly polls",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_626e4c636c8b": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "livemint",
+      "title": "Repeat traffic offenders could lose driving licences; mandatory driving tests proposed for people above 75",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6ffe229401cb": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Maharashtra drought: Why government relief has failed to stop migration from rural villages",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_874609bb4b74": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "bbc_world",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e4bbb0889493": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "toi_world",
+      "title": "Two old deeds sparked a 50-foot land dispute; a judge awarded it to a couple but fined them $2,500",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_42fd5ea62f84": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "al_jazeera",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_bc4b41a7edf8": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "guardian_world",
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_28f467449e08": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "techcrunch",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5166e8ec4a4c": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu",
+      "title": "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9a26b2c2c8b8": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Jio Allianz General Insurance gets IRDAI approval for business",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_728a5a68de59": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "toi_india",
+      "title": "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_00ac4d9fca1c": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "ndtv_india",
+      "title": "Who Is Sarita Yadav? The BSF Officer Who Guarded Sheikh Hasina At Petrapole",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_43b0e840b735": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "ht_india",
+      "title": "Parliamentary panel pulls up MHA for passing cybercrime law proposal to MeitY",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d22d585aa9d9": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "livemint",
+      "title": "Air India Delhi-Halwara flight delayed for hours; nearly 160 passengers affected at both airports: Here's what happened",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f027c77ead4c": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "India's TFR 2.0 as per NFHS-6; no panel set up on declining fertility: Nadda",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_dc978be6aaf7": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "bbc_world",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_74b8b1dfa4a8": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_959b33a1b037": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "toi_world",
+      "title": "DC tenant wins appeal over interest on $10,000 rent refund after refusing $221 monthly surcharge",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_059ac920d50e": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "al_jazeera",
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_25c7d82cb0d4": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "guardian_world",
+      "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ed0d91ab6620": {
+      "fetched_at": "2026-12-29T18:39:59.437245+00:00",
+      "source_id": "techcrunch",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
