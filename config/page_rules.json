@@ -1,0 +1,135 @@
+{
+  "page_name": "NewsPulse Official",
+  "presented_by": "NewsPulse Official",
+  "channel_type": "news",
+  "default_source_placeholder": "Verified Official Source",
+  "publish_batch_size": 2,
+  "max_posts_per_day": 6,
+  "posting_times_ist": [
+    "08:00",
+    "12:00",
+    "16:00",
+    "20:00"
+  ],
+  "auto_publish_stories": true,
+  "reel_duration_seconds": 40,
+  "reel_duration_min": 30,
+  "reel_duration_max": 50,
+  "default_language": "en",
+  "max_article_age_hours": 48,
+  "max_fetch_items": 20,
+  "official_sources": [
+    {
+      "id": "pib_india",
+      "name": "PIB India (Govt of India)",
+      "region": "INDIA",
+      "category": "National & Policy",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "enabled": true
+    },
+    {
+      "id": "dd_news",
+      "name": "DD News (Prasar Bharati)",
+      "region": "INDIA",
+      "category": "Breaking India",
+      "url": "https://ddnews.gov.in/en/feed/",
+      "enabled": true
+    },
+    {
+      "id": "bbc_world",
+      "name": "BBC News World",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "enabled": true
+    },
+    {
+      "id": "bbc_india",
+      "name": "BBC News India",
+      "region": "INDIA",
+      "category": "India",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
+      "enabled": true
+    },
+    {
+      "id": "un_news",
+      "name": "United Nations News",
+      "region": "GLOBAL",
+      "category": "Global Affairs",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "enabled": true
+    },
+    {
+      "id": "who_news",
+      "name": "World Health Organization",
+      "region": "GLOBAL",
+      "category": "Health",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "enabled": true
+    },
+    {
+      "id": "the_hindu",
+      "name": "The Hindu National",
+      "region": "INDIA",
+      "category": "National",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "enabled": true
+    },
+    {
+      "id": "nasa_news",
+      "name": "NASA Breaking News",
+      "region": "USA",
+      "category": "Science & Space",
+      "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "enabled": true
+    }
+  ],
+  "allowed_domains": [
+    "pib.gov.in",
+    "ddnews.gov.in",
+    "newsonair.gov.in",
+    "gov.in",
+    "nic.in",
+    "isro.gov.in",
+    "rbi.org.in",
+    "bbc.co.uk",
+    "bbc.com",
+    "bbci.co.uk",
+    "un.org",
+    "who.int",
+    "nasa.gov",
+    "thehindu.com",
+    "reuters.com",
+    "apnews.com"
+  ],
+  "region_templates": {
+    "default": "swiss_navy",
+    "WORLDWIDE": "emerald_grid",
+    "USA": "neo_brutalist_browser",
+    "EUROPE": "ceramic_slabs",
+    "INDIA": "woodcut_print",
+    "GLOBAL": "magazine_grid"
+  },
+  "templates": [
+    { "id": "bauhaus_tiles", "name": "Bauhaus Tiles", "palette": "stone_crimson_mustard_green" },
+    { "id": "emerald_grid", "name": "Emerald Editorial Grid", "palette": "slate_emerald" },
+    { "id": "ceramic_slabs", "name": "Ceramic Glaze Slabs", "palette": "slate_blue_terracotta_sage" },
+    { "id": "woodcut_print", "name": "Woodcut Print", "palette": "newsprint_ink_vermilion" },
+    { "id": "memphis_pastel", "name": "Memphis Pastel", "palette": "lilac_coral_mint" },
+    { "id": "swiss_navy", "name": "Swiss Navy & Cobalt", "palette": "navy_cobalt_ivory" },
+    { "id": "marquee_board", "name": "Cinema Marquee Board", "palette": "charcoal_tungsten" },
+    { "id": "blueprint_cyan", "name": "Architectural Blueprint", "palette": "prussian_cyan_white" },
+    { "id": "art_deco_plum", "name": "Art Deco Plum & Gold", "palette": "plum_gold_ivory" },
+    { "id": "neo_brutalist_browser", "name": "Neo-Brutalist Window", "palette": "lavender_mint_tangerine" },
+    { "id": "constructivist_70s", "name": "1970s Constructivist", "palette": "ochre_slate_cream" },
+    { "id": "japanese_ink", "name": "Sumi & Rice Paper", "palette": "rice_ink_vermilion" },
+    { "id": "ticket_filmstrip", "name": "Ticket & Filmstrip", "palette": "burgundy_cream" },
+    { "id": "stained_glass", "name": "Stained Glass Lead", "palette": "indigo_amber_emerald" },
+    { "id": "museum_wallchart", "name": "Museum Wall-Chart", "palette": "sand_plum_ochre_mint" },
+    { "id": "brutalist_concrete", "name": "Brutalist Concrete", "palette": "concrete_neon_yellow" },
+    { "id": "magazine_grid", "name": "Magazine Cover Grid", "palette": "black_coral_cobalt" },
+    { "id": "risograph_halftone", "name": "Risograph Halftone", "palette": "cream_terracotta_charcoal" },
+    { "id": "archival_index", "name": "Archival Index Card", "palette": "stone_forest_amber" },
+    { "id": "ott_telemetry", "name": "OTT Telemetry Slate", "palette": "charcoal_cobalt_emerald" }
+  ]
+}
