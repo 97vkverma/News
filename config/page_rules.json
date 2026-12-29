@@ -16,8 +16,9 @@
   "reel_duration_min": 30,
   "reel_duration_max": 50,
   "default_language": "en",
-  "max_article_age_hours": 48,
-  "max_fetch_items": 20,
+  "max_article_age_hours": 72,
+  "max_fetch_items": 80,
+  "max_items_per_source": 4,
   "official_sources": [
     {
       "id": "pib_india",
@@ -36,11 +37,75 @@
       "enabled": true
     },
     {
-      "id": "bbc_world",
-      "name": "BBC News World",
-      "region": "WORLDWIDE",
-      "category": "World",
-      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "id": "rbi_press",
+      "name": "RBI Press Releases",
+      "region": "INDIA",
+      "category": "Economy & Banking",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "enabled": true
+    },
+    {
+      "id": "the_hindu",
+      "name": "The Hindu National",
+      "region": "INDIA",
+      "category": "National",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "enabled": true
+    },
+    {
+      "id": "the_hindu_biz",
+      "name": "The Hindu Business",
+      "region": "INDIA",
+      "category": "Business & Economy",
+      "url": "https://www.thehindu.com/business/feeder/default.rss",
+      "enabled": true
+    },
+    {
+      "id": "the_hindu_sci",
+      "name": "The Hindu Science",
+      "region": "INDIA",
+      "category": "Science & Tech",
+      "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+      "enabled": true
+    },
+    {
+      "id": "toi_india",
+      "name": "Times of India",
+      "region": "INDIA",
+      "category": "National",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+      "enabled": true
+    },
+    {
+      "id": "ndtv_india",
+      "name": "NDTV India",
+      "region": "INDIA",
+      "category": "National",
+      "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+      "enabled": true
+    },
+    {
+      "id": "ht_india",
+      "name": "Hindustan Times India",
+      "region": "INDIA",
+      "category": "National",
+      "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+      "enabled": true
+    },
+    {
+      "id": "livemint",
+      "name": "Livemint News",
+      "region": "INDIA",
+      "category": "India & Markets",
+      "url": "https://www.livemint.com/rss/news",
+      "enabled": true
+    },
+    {
+      "id": "cnbc_tv18",
+      "name": "CNBC-TV18 India",
+      "region": "INDIA",
+      "category": "Business & India",
+      "url": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/india.xml",
       "enabled": true
     },
     {
@@ -49,6 +114,62 @@
       "region": "INDIA",
       "category": "India",
       "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
+      "enabled": true
+    },
+    {
+      "id": "bbc_hindi",
+      "name": "BBC Hindi (हिंदी)",
+      "region": "INDIA",
+      "category": "Hindi News",
+      "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
+      "enabled": true
+    },
+    {
+      "id": "bbc_world",
+      "name": "BBC News World",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "enabled": true
+    },
+    {
+      "id": "bbc_tech",
+      "name": "BBC Technology",
+      "region": "WORLDWIDE",
+      "category": "Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "enabled": true
+    },
+    {
+      "id": "the_hindu_intl",
+      "name": "The Hindu World",
+      "region": "WORLDWIDE",
+      "category": "International",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "enabled": true
+    },
+    {
+      "id": "toi_world",
+      "name": "Times of India World",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "enabled": true
+    },
+    {
+      "id": "al_jazeera",
+      "name": "Al Jazeera English",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "enabled": true
+    },
+    {
+      "id": "guardian_world",
+      "name": "The Guardian World",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "url": "https://www.theguardian.com/world/rss",
       "enabled": true
     },
     {
@@ -68,19 +189,19 @@
       "enabled": true
     },
     {
-      "id": "the_hindu",
-      "name": "The Hindu National",
-      "region": "INDIA",
-      "category": "National",
-      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
-      "enabled": true
-    },
-    {
       "id": "nasa_news",
       "name": "NASA Breaking News",
       "region": "USA",
       "category": "Science & Space",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "enabled": true
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "region": "USA",
+      "category": "Tech & Startups",
+      "url": "https://techcrunch.com/feed/",
       "enabled": true
     }
   ],
@@ -98,9 +219,19 @@
     "un.org",
     "who.int",
     "nasa.gov",
+    "science.nasa.gov",
     "thehindu.com",
     "reuters.com",
-    "apnews.com"
+    "apnews.com",
+    "timesofindia.indiatimes.com",
+    "indiatimes.com",
+    "ndtv.com",
+    "hindustantimes.com",
+    "livemint.com",
+    "cnbctv18.com",
+    "aljazeera.com",
+    "theguardian.com",
+    "techcrunch.com"
   ],
   "region_templates": {
     "default": "swiss_navy",

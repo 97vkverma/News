@@ -224,8 +224,51 @@ def enrich_with_gemini(article):
     return None
 
 
+def is_devanagari(text):
+    return bool(re.search(r"[\u0900-\u097F]", str(text or "")))
+
+
+def translate_to_hindi_free(text, timeout=6):
+    clean = clean_text(text)
+    if not clean:
+        return ""
+    if is_devanagari(clean):
+        return clean
+    try:
+        url = (
+            "https://translate.googleapis.com/translate_a/single?"
+            + urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "hi", "dt": "t", "q": clean})
+        )
+        req = urllib.request.Request(url, headers={"User-Agent": HEADERS["User-Agent"]})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        if isinstance(data, list) and data and isinstance(data[0], list):
+            joined = "".join(str(seg[0]) for seg in data[0] if isinstance(seg, list) and seg and seg[0]).strip()
+            if joined and is_devanagari(joined):
+                return joined
+    except Exception:
+        pass
+    return ""
+
+
 def build_caption(record, presented_by):
+    is_hi = is_devanagari(record.get("title", "")) or (
+        record.get("source_id") == "bbc_hindi"
+    )
     bullets = "\n".join(f"• {p}" for p in record["key_points"][:5])
+    if is_hi:
+        return "\n".join([
+            f"ब्रेकिंग न्यूज़ | {record['title']}",
+            "",
+            bullets,
+            "",
+            f"क्षेत्र: {record['region']} | विषय: {record['category']}",
+            f"स्रोत: {record['source_name']} ({record['official_source_domain']})",
+            f"आधिकारिक लिंक: {record['official_source_url']}",
+            f"प्रस्तुतकर्ता: {presented_by}",
+            "",
+            "#NewsUpdate #HindiNews #OfficialSource #Headlines",
+        ])
     lines = [
         f"BREAKING | {record['title']}",
         "",
@@ -248,8 +291,9 @@ def main():
 
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     today_str = now_utc.date().isoformat()
-    max_age_hours = int(rules.get("max_article_age_hours", 48))
-    max_fetch_items = int(rules.get("max_fetch_items", 20))
+    max_age_hours = int(rules.get("max_article_age_hours", 72))
+    max_fetch_items = int(rules.get("max_fetch_items", 80))
+    max_per_source = max(1, int(rules.get("max_items_per_source", 4)))
     presented_by = rules.get("presented_by", "NewsPulse Official")
     allowed_domains = [d.lower().lstrip(".") for d in rules.get("allowed_domains", [])]
     region_templates = rules.get("region_templates", {})
@@ -259,24 +303,47 @@ def main():
     existing_news = load_json(NEWS_PATH, {"updated_at": today_str, "articles": []})
     existing_pending = load_json(PENDING_RENDER_PATH, {"updated_at": today_str, "jobs": []})
 
-    all_raw = []
+    # Reuse previously translated Hindi strings so we avoid redundant calls across runs
+    prev_hi_map = {}
+    for prev_art in existing_news.get("articles", []):
+        if prev_art.get("id") and prev_art.get("title_hi"):
+            prev_hi_map[prev_art["id"]] = (
+                prev_art.get("title_hi", ""),
+                prev_art.get("key_points_hi", []),
+            )
+
+    by_source = {}
     for src in sources:
         url = src.get("url", "").strip()
         if not url:
             continue
         try:
-            xml_bytes = fetch_url_bytes(url)
+            xml_bytes = fetch_url_bytes(url, timeout=15)
             parsed = parse_feed_items(xml_bytes, src)
-            print(f"Fetched {len(parsed)} items from {src.get('name')} ({url})")
-            all_raw.extend(parsed)
+            valid = []
+            for art in parsed:
+                if not is_allowed_domain(art["url"], allowed_domains):
+                    continue
+                pub_dt = art["published_at"]
+                if pub_dt and (now_utc - pub_dt).total_seconds() > max_age_hours * 3600:
+                    continue
+                valid.append(art)
+            valid.sort(
+                key=lambda x: x["published_at"] or datetime.datetime(1970, 1, 1, tzinfo=datetime.timezone.utc),
+                reverse=True,
+            )
+            by_source[src["id"]] = valid[:max_per_source]
+            print(f"Fetched {len(parsed)} ({len(by_source[src['id']])} kept) from {src.get('name')} ({url})")
         except Exception as exc:
             print(f"WARN: Failed fetching {src.get('name')} ({url}): {exc}", file=sys.stderr)
 
-    # Sort newest first
-    all_raw.sort(
-        key=lambda x: x["published_at"] or datetime.datetime(1970, 1, 1, tzinfo=datetime.timezone.utc),
-        reverse=True,
-    )
+    # Interleave sources round-robin so no single fast feed starves other sources
+    all_raw = []
+    for slot in range(max_per_source):
+        for src in sources:
+            bucket = by_source.get(src["id"], [])
+            if slot < len(bucket):
+                all_raw.append(bucket[slot])
 
     news_out = []
     pending_jobs = []
@@ -286,14 +353,7 @@ def main():
         if len(news_out) >= max_fetch_items:
             break
 
-        if not is_allowed_domain(art["url"], allowed_domains):
-            continue
-
-        pub_dt = art["published_at"]
-        if pub_dt and (now_utc - pub_dt).total_seconds() > max_age_hours * 3600:
-            continue
-
-        norm_title = re.sub(r"[^a-z0-9]+", " ", art["title"].lower()).strip()
+        norm_title = re.sub(r"[^a-z0-9\u0900-\u097f]+", " ", art["title"].lower()).strip()
         if not norm_title or norm_title in seen_titles_run:
             continue
         seen_titles_run.add(norm_title)
@@ -313,8 +373,16 @@ def main():
             key_points = extract_key_points_deterministic(
                 art["title"], art["summary"], art["source_name"], art["category"]
             )
-            headline_hi = ""
-            key_points_hi = []
+            if is_devanagari(headline):
+                headline_hi = headline
+                key_points_hi = key_points
+            elif news_id in prev_hi_map:
+                headline_hi, key_points_hi = prev_hi_map[news_id]
+            else:
+                headline_hi = translate_to_hindi_free(headline)
+                key_points_hi = [
+                    translate_to_hindi_free(kp) or kp for kp in key_points[:4]
+                ] if headline_hi else []
 
         record = {
             "id": news_id,
@@ -329,7 +397,7 @@ def main():
             "official_source_domain": dom,
             "region": art["region"],
             "category": art["category"],
-            "published_at": (pub_dt or now_utc).isoformat(),
+            "published_at": (art["published_at"] or now_utc).isoformat(),
             "image_url": art["image_url"],
             "presented_by": presented_by,
         }
@@ -390,7 +458,7 @@ def main():
     save_json(NEWS_PATH, {"updated_at": today_str, "fetched_at": now_utc.isoformat(), "articles": news_out})
     save_json(LEDGER_PATH, ledger)
     save_json(PENDING_RENDER_PATH, {"updated_at": today_str, "jobs": merged_jobs})
-    print(f"Fetched {len(news_out)} verified official news items; added {len(pending_jobs)} new jobs (total pending: {len(merged_jobs)}).")
+    print(f"Fetched {len(news_out)} verified items across {len([k for k, v in by_source.items() if v])} sources; added {len(pending_jobs)} new jobs (total pending: {len(merged_jobs)}).")
 
 
 if __name__ == "__main__":
