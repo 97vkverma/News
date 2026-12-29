@@ -1,4 +1,430 @@
 {
   "updated_at": "2026-12-29",
-  "articles": []
+  "fetched_at": "2026-12-29T12:44:24.733101+00:00",
+  "articles": [
+    {
+      "id": "news_48d107b57f9c",
+      "title": "Congress supporters protest against M.R. Ajith Kumar’s reinstatement at party event in Alappuzha",
+      "title_hi": "",
+      "summary": "The protest took place at the Jansabha, a Congress event held in the evening at Kaichoondimukku in Alappuzha, a stronghold of AICC general secretary K.C. Venugopal",
+      "key_points": [
+        "The protest took place at the Jansabha, a Congress event held in the evening at Kaichoondimukku in Alappuzha, a stronghold of AICC general secretary K.C.",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/kerala/congress-supporters-protest-against-mr-ajith-kumars-reinstatement-at-party-event-in-alappuzha/article71866001.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:42:27+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_ff2fd98cf2ae",
+      "title": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
+      "title_hi": "",
+      "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+      "key_points": [
+        "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minist...",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:42:02+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_7d79595050ae",
+      "title": "Rare violet coral fungus recorded in Assam",
+      "title_hi": "",
+      "summary": "The violet coral fungus, Clavulinopsis zollingeri, was found in Karbi Anglong during a survey conducted under a community-based natural resource management programme",
+      "key_points": [
+        "The violet coral fungus, Clavulinopsis zollingeri, was found in Karbi Anglong during a survey conducted under a community-based natural resource management programme",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/rare-violet-coral-fungus-recorded-in-assam/article71868501.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:38:35+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_7a8757276f8d",
+      "title": "Telangana’s new road safety bureau likely to be operational in two months",
+      "title_hi": "",
+      "summary": "Telangana-TMARS to address traffic management, highway patrolling, road accident prevention, investigation and rail safety through a common framework. It will cover more than 32,000 km of roads across Telangana, which has over 1.8 crore registered vehicles.",
+      "key_points": [
+        "Telangana-TMARS to address traffic management, highway patrolling, road accident prevention, investigation and rail safety through a common framework.",
+        "It will cover more than 32,000 km of roads across Telangana, which has over 1.8 crore registered vehicles.",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/telangana/telanganas-new-road-safety-bureau-likely-to-be-operational-in-two-months/article71868235.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:36:13+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_0e1ddce93410",
+      "title": "Telangana EVs | Govt extends 100% tax exemption for electric vehicles till end of 2027",
+      "title_hi": "",
+      "summary": "As many as 2,33,675 electric vehicles had benefited from the exemption as of November 30, 2026",
+      "key_points": [
+        "As many as 2,33,675 electric vehicles had benefited from the exemption as of November 30, 2026",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/telangana/telangana-evs-govt-extends-100-tax-exemption-for-electric-vehicles-till-end-of-2027/article71868701.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:36:01+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_775927591bb2",
+      "title": "Telangana Police plan AI integration into investigations to cut probe time",
+      "title_hi": "",
+      "summary": "Telangana DGP C.V. Anand says technology adoption will be central to policing over the next decade, with focus on faster investigations and charge sheets",
+      "key_points": [
+        "Anand says technology adoption will be central to policing over the next decade, with focus on faster investigations and charge sheets",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/telangana/telangana-police-plans-ai-integration-into-investigations-to-cut-probe-time/article71868247.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:35:09+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_841d73533821",
+      "title": "Former Karnataka minister R.L. Jalappa’s daughter-in-law arrested in ₹45 lakh medical seat fraud case",
+      "title_hi": "",
+      "summary": "In July 2026, Nagaveni, the second accused, was convicted and sentenced to five years in prison in the case by the Special Court for Elected Representatives. However, she went absconding after the verdict.",
+      "key_points": [
+        "In July 2026, Nagaveni, the second accused, was convicted and sentenced to five years in prison in the case by the Special Court for Elected Representatives.",
+        "However, she went absconding after the verdict.",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/karnataka/former-karnataka-minister-rl-jalappas-daughter-in-law-arrested-in-45-lakh-medical-seat-fraud-case/article71868125.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:33:28+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_176f155256c7",
+      "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+      "title_hi": "",
+      "summary": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
+      "key_points": [
+        "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:25:05+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_663a4815dce1",
+      "title": "Tobacco farmers split over role of FDI curbs in price fall in Andhra Pradesh",
+      "title_hi": "",
+      "summary": "Some blame limited competition, but a farmers’ federation says oversupply brought prices down",
+      "key_points": [
+        "Some blame limited competition, but a farmers’ federation says oversupply brought prices down",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/andhra-pradesh/tobacco-farmers-split-over-role-of-fdi-curbs-in-price-fall-in-andhra-pradesh/article71868397.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:21:17+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_85cae504a9cb",
+      "title": "Hassan CPM workers stage protest condemning US attack on Cuba",
+      "title_hi": "",
+      "summary": "H.R. Naveen Kumar, district secretary of the CPI(M), said the US had been waging wars against many countries across the globe for no reason.",
+      "key_points": [
+        "Naveen Kumar, district secretary of the CPI(M), said the US had been waging wars against many countries across the globe for no reason.",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/karnataka/hassan-cpm-workers-stage-protest-condemning-us-attack-on-cuba/article71868464.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:14:45+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_4cd9cbcffbac",
+      "title": "Aspirants protest in Prayagraj over TGT-PGT paper, accuses police of lathi charge",
+      "title_hi": "",
+      "summary": "‘We are demanding re-examination; when we moved from the protest site to the Education Commission office, police used force to target students and detained several of us,’ said a candidate",
+      "key_points": [
+        "‘We are demanding re-examination; when we moved from the protest site to the Education Commission office, police used force to target students and detained several of...",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-protest-in-prayagraj-over-tgt-pgt-paper-accuses-police-of-lathi-charge/article71868679.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:13:09+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_43f7bca69286",
+      "title": "‘Close Enough’: A father’s portrayal through a daughter’s lens",
+      "title_hi": "",
+      "summary": "Archana Vasudev’s documentary Close Enough: The Way I See It profiles her father, PV Vasudev, a visually-challenged retired medical representative. The film unfolds the pair’s candid dynamics and Vasudev’s resilience as he navigates daily life",
+      "key_points": [
+        "Archana Vasudev’s documentary Close Enough: The Way I See It profiles her father, PV Vasudev, a visually-challenged retired medical representative.",
+        "The film unfolds the pair’s candid dynamics and Vasudev’s resilience as he navigates daily life",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/entertainment/movies/close-enough-documentary-a-fathers-portrayal-daughters-lens-blindness-archana-vasudev/article71867827.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:09:53+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_06b7e844b660",
+      "title": "Nandyal MP Byreddy Shabari raises plight of Banganapalli mango farmers in Lok Sabha",
+      "title_hi": "",
+      "summary": "Union Minister Shivraj Singh Chouhan says he will take up the proposal with APEDA and other departments",
+      "key_points": [
+        "Union Minister Shivraj Singh Chouhan says he will take up the proposal with APEDA and other departments",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-raises-plight-of-banganapalli-mango-farmers-in-lok-sabha/article71868584.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T12:08:43+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_0bd2087b1c38",
+      "title": "The Petrapole moment and what it means for India-Bangladesh relation",
+      "title_hi": "",
+      "summary": "The activities surrounding Sheikh Hasina’s return to Bangladesh have raised questions about India-Bangladesh ties, as a year prior, India began reaching out to Tarique Rahman and the BNP. Questions are also being raised on the future of bilateral ties between India and Bangladesh and the political space available to the Awami League in Bangladesh",
+      "key_points": [
+        "The activities surrounding Sheikh Hasina’s return to Bangladesh have raised questions about India-Bangladesh ties, as a year prior, India began reaching out to Tarique...",
+        "Questions are also being raised on the future of bilateral ties between India and Bangladesh and the political space available to the Awami League in Bangladesh",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T11:53:10+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_039579bb896a",
+      "title": "Kuki-Zo Council urges CEC to defer Assembly polls in restive Manipur",
+      "title_hi": "",
+      "summary": "The tribal organisation says it is deeply concerning that the Election Commission of India assessed the State’s situation by consulting only with political parties; stakeholders from affected communities were ignored",
+      "key_points": [
+        "The tribal organisation says it is deeply concerning that the Election Commission of India assessed the State’s situation by consulting only with political parties; st...",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/manipur/the-tribal-organisation-says-it-is-deeply-concerning-that-the-election-commission-of-india-assessed-the-states-situation-by-consulting-only-with-the-political-parties-leaving-out-the-stakeholders-from/article71868426.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T11:45:47+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_b6cd30d1aadc",
+      "title": "Former CM Biren Singh appointed BJP’s Manipur poll panel chief",
+      "title_hi": "",
+      "summary": "The party replaces Rajya Sabha member Adhikarimayum Sharda Devi with MLA Sapam Ranjan Singh as the State BJP president",
+      "key_points": [
+        "The party replaces Rajya Sabha member Adhikarimayum Sharda Devi with MLA Sapam Ranjan Singh as the State BJP president",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/manipur/former-cm-biren-singh-appointed-bjps-manipur-poll-panel-chief/article71868379.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T11:44:25+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_7e271335ca0c",
+      "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+      "title_hi": "",
+      "summary": "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
+      "key_points": [
+        "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T11:31:00+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_fcc5669e8c65",
+      "title": "Tamil Nadu CM Vijay inaugurates projects worth ₹418.64 crore in Tirunelveli district",
+      "title_hi": "",
+      "summary": "He also laid the foundation stones for 44 new projects in the district",
+      "key_points": [
+        "He also laid the foundation stones for 44 new projects in the district",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-projects-worth-41864-crore-in-tirunelveli-district/article71867887.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T11:30:28+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_d24974a5b397",
+      "title": "Granite block kills three workers on night shift at quarry in Andhra Pradesh",
+      "title_hi": "",
+      "summary": "Three others are seriously injured in the accident during the night shift at a quarry in Chimakurthy",
+      "key_points": [
+        "Three others are seriously injured in the accident during the night shift at a quarry in Chimakurthy",
+        "Reported under National by The Hindu National.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/andhra-pradesh/granite-block-kills-three-workers-on-night-shift-at-quarry-in-andhra-pradesh/article71867358.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-29T11:27:08+00:00",
+      "image_url": "",
+      "presented_by": "NewsPulse Official"
+    },
+    {
+      "id": "news_e0d713a0c3cd",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "title_hi": "",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "key_points": [
+        "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+        "Reported under World by BBC News World.",
+        "Check official source link in caption for full details and updates."
+      ],
+      "key_points_hi": [],
+      "source_id": "bbc_world",
+      "source_name": "BBC News World",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "official_source_domain": "bbc.co.uk",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "published_at": "2026-12-29T11:22:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
+      "presented_by": "NewsPulse Official"
+    }
+  ]
 }
