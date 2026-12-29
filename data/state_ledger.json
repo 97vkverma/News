@@ -767,6 +767,254 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_e12b9f4322be": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "the_hindu",
+      "title": "Brittas and Nadda spar over U.S. attack on Cuba in Rajya Sabha",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9458bde22d74": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "toi_india",
+      "title": "IAF & Army intensify rescue & relief ops in avalanche-hit Ladakh, airlift 6 critically injured people",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_09ef081d5892": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "ndtv_india",
+      "title": "SpiceJet Extends Flight Suspension Till January 21: Sources",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a99b8142b343": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "ht_india",
+      "title": "22-year-old arrested in UP for kidnapping, repeatedly raping minor girl over days",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9574d08c0c1e": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "livemint",
+      "title": "Trump visa curbs, AI layoffs and more: Why 72% of Indian techies want to switch careers from IT | Explained",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1d261ce32834": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "DRDO test-fires advanced version of Pinaka Long Range Guided Rocket",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_40728d4b6ecb": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "bbc_hindi",
+      "title": "शेख़ हसीना: बांग्लादेश की कड़ी प्रतिक्रिया पर आया भारत का जवाब, 'अपनी मर्ज़ी से लौटना चाहती थीं पूर्व पीएम'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_20a36afce68f": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "bbc_world",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fc4e8bb07fc9": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "toi_world",
+      "title": "Los Angeles landlord loses 558-tenant eviction case and is ordered to pay $423,065 in legal fees",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_aeea2cdb84ce": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "al_jazeera",
+      "title": "Protests erupt across US against attack on Cuba",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_818aa4664499": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "guardian_world",
+      "title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_aec3d1e60118": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "nasa_news",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_445c18a35f7c": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "techcrunch",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4deead497182": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "the_hindu",
+      "title": "Winter Session of Parliament Day 6 LIVE updates: National Anti-Doping (Amendment) Bill passed in LS to criminalise supply and trafficking of banned Performance-enhancing drugs",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e08d595c9812": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "toi_india",
+      "title": "J&K avalanche toll climbs to 23: Six more bodies recovered from snow-hit Gurez",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7ed085df60f4": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "ndtv_india",
+      "title": "AI Use In Courts On The Rise, Legal Experts Weigh In Amid Alarm",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9057ad324c78": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "livemint",
+      "title": "Sanctions-hit Banco Exterior de Cuba, Exim Bank in contact for recast of New Delhi’s credit lines: Cuban envoy Aguilera",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cecf959b4199": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "toi_world",
+      "title": "South Carolina couple win flood zone appeal after removing stove from rental building",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_91bfc79b6c64": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "al_jazeera",
+      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8663984a0338": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "guardian_world",
+      "title": "UN chief condemns US strikes on Cuba and warns of ‘real’ risk of escalation – live",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5bc1edefb485": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "the_hindu",
+      "title": "Expedite road widening project and other infrastructure projects, says Greater Bengaluru Authority Chief Commissioner",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d627d314512a": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "toi_india",
+      "title": "No Christmas ban for tourists, looking to welcome more Indian travellers: Maldives minister",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_231f6f64d1fc": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "ndtv_india",
+      "title": "Sheikh Hasina Wanted To Return To Bangladesh, But Wasn't Allowed: Centre",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b228cda8781b": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "toi_world",
+      "title": "AI startup co-founder seeks records to value stake after $112.60 share buyback dispute",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_61ca7c28a1a9": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "al_jazeera",
+      "title": "South Africa beat England by 191 runs in second Test to level the series",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7f0c0a9cb93d": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "guardian_world",
+      "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f901ce4b26a5": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "the_hindu",
+      "title": "Prioritise drinking water, sanitation and employment to prevent distress migration, panchayat officials told",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d3067cbb728e": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "ndtv_india",
+      "title": "Must Sing Vande Mataram, Madrasas Can't Play Recordings: Suvendu Adhikari",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_49b8c535b0bf": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "toi_world",
+      "title": "Bets n Bombs: War wagers fuel suspicion about Cuba strikes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2718586de526": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "al_jazeera",
+      "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_15a0074ab7a5": {
+      "fetched_at": "2026-12-29T15:40:04.001868+00:00",
+      "source_id": "guardian_world",
+      "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
