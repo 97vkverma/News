@@ -159,6 +159,614 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_9628bb144493": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "rbi_press",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1ba52ef4de83": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu",
+      "title": "Poringalkuthu phase II expansion: SEIAA sets conditions to curb impact on Chalakudy river",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5200f54c1940": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_dd86b2ba9192": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "In 2026, India’s space economy fell out of step with the space programme",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_65e7042b2793": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "toi_india",
+      "title": "'We remain committed': MEA as Danish court refuses Kim Davy extradition in 1995 Purulia arms case",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8f0ddda4a72d": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "ndtv_india",
+      "title": "Locked Apps In US Couple's Phones Lead To 500 GB Of Child Porn In Jaipur",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9b86319d34ee": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "ht_india",
+      "title": "MLA Sapam Ranjan appointed new BJP chief of Manipur",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3d6b662840f0": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "livemint",
+      "title": "Will airfares be capped again? Naidu explains when govt may intervene, says ministry ‘sensitive’ to issue | What he said",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_42e99f189424": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Aero India 2027: Fighter jets, defence technology and flying displays to watch out for",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1901ce4b5317": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_india",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ed3f587d96c5": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_hindi",
+      "title": "क्यूबा पर अमेरिकी हमला लेकिन मेक्सिको को लेकर क्यों बढ़ रही है चिंता",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a1417a8aa4cc": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_world",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e49aedc1acaa": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_tech",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_146792030120": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a995773d321a": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "toi_world",
+      "title": "'Kill me if captured': Former Cuban president Raul Castro's order to family",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_76127c6aeeda": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "al_jazeera",
+      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f9c4525eba03": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "guardian_world",
+      "title": "UK electric car charger rollout slows for second year in a row",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2e9504785829": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "un_news",
+      "title": "Haitians want 'future with hope': UN deputy chief",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_243d04a323df": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "nasa_news",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3191466dea66": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "techcrunch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d6537fbe8eca": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "rbi_press",
+      "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_26d9b03d4416": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu",
+      "title": "Don’t drill new borewells for fresh cultivation, Karnataka CM tells farmers",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_43e30ee6c5b5": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Ojanvu unveils cloud-accessible, room-temperature quantum computer, seeks $2 million funding",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_094b4872a673": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5f4f61fe84e1": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "toi_india",
+      "title": "‘I have already fathered five children’: Mallikarjun Kharge takes dig at RSS chief's remark on Hindu population",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3878326cce8d": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "ndtv_india",
+      "title": "Woman Alleges Uber Driver Followed Her And Sent Threatening Messages, Company Apologises",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c186e80f5500": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "ht_india",
+      "title": "Anti-doping amendment bill passed in Lok Sabha; facilitators to face up to 5 years in jail",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c6ce7f71d33e": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "livemint",
+      "title": "ED arrests Gurugram real estate builder Prateik Rao over ₹165-crore investor fund diversion: What is the case?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_086ddbc9322b": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "35 lakh bedsheets, 28 lakh pillow covers stolen from trains in 4 years: Railways Minister",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e3e1796c5987": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_india",
+      "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e27cb30219ea": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_hindi",
+      "title": "शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का ट्रेलर, अब फ़िल्म के 'बुर्क़ा सीन' पर क्यों हो रहा है विवाद?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e7a11c012eaf": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_tech",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_236f29c25a81": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_207337645253": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "toi_world",
+      "title": "Minnesota divorce: Judges leave husband's $3.5 million business debt dispute to bankruptcy court",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a9b54691b28c": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "al_jazeera",
+      "title": "Aston Villa vs Liverpool: Premier League – Predictions, teams and form",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_bb0fd457a934": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "guardian_world",
+      "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f509f3c9e9a9": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "un_news",
+      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8a5a4cc52459": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "nasa_news",
+      "title": "Counting Down to 2027: Three",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_65b7231f84e4": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "techcrunch",
+      "title": "Can a word-guessing game keep AI under control?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c2e84ee122a3": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "rbi_press",
+      "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5ea6beb5164a": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "SBI digital services restored after overnight outage; shares slip over 1%",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_00c016b344f4": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "A rooftop sunbath opens a window into the secret life of light",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_580a00695751": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "toi_india",
+      "title": "‘Protect your own dignity’: Shami hits back at Azam Khan after remark on divorce",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9f1015b3396b": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "ndtv_india",
+      "title": "In Nashik Twist, Sena Factions End NCP's 27-Year Hold On Market Body",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4e99e702cbb2": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "ht_india",
+      "title": "‘My community is ruined’: Kharge slams RSS, alleges tribals facing pressure in BJP-ruled states",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_07e95b0ad4c9": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "livemint",
+      "title": "Who is Sudhanshu Sahil? Ranchi-born IIT Bombay graduate and Mantys co-founder enters Forbes Middle East 30 Under 30",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f14956b8c020": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "India’s services sector expands 9.9% in October on broad-based transport and IT gains",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_244123aa2d95": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_india",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_918322dfef80": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_hindi",
+      "title": "बिना निशान छोड़े सांप काटे तो तुरंत क्या करना चाहिए, एक्सपर्ट ने ये बताया",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_260200b07d7b": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_world",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e900846e6647": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "The Petrapole moment and what it means for India-Bangladesh ties",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f4713ef6d24a": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "toi_world",
+      "title": "'Stop the wars': Cristiano Ronaldo makes peace plea hours after US Cuba strikes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e0c37d523877": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "al_jazeera",
+      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5096112af2e5": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "guardian_world",
+      "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_39c2e39d9a6a": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "un_news",
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_64cb9d5f8dc7": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "nasa_news",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_889307357062": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "techcrunch",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f3398dc493e2": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "rbi_press",
+      "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_40c6e70009ed": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu",
+      "title": "Probe ordered into Ranipet MLA’s educational qualifications",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_36517eb0d179": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2c4b77958c79": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "The sign language, heard at last in India",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f679b26aefa1": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "toi_india",
+      "title": "'Congress owes its presence in Bihar to my father': Tej Pratap hits back over Lalu 'house arrest' remark",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_040328d47c3c": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "ndtv_india",
+      "title": "\"Already Fathered 5\": M Kharge's Retort To RSS Chief's 3-Children Appeal",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_004a207ba3e6": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "ht_india",
+      "title": "Jharkhand final voter list records 23 million electors after SIR",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_80273127fba0": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "livemint",
+      "title": "Late on rent? Delhi High Court explains the rules landlords must follow before evicting tenants",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_aa35ca430918": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Nearly 2 crore fewer students covered under mid-day meal scheme in four years",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6adb903223f4": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_india",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f96444fd7694": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_hindi",
+      "title": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9659163436c3": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "bbc_world",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_396523645f3b": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_596a304d5373": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "toi_world",
+      "title": "Dallas concert investor wins $147,500 award, but appeals court clears company founder of liability",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_bd0d808ee3f3": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "al_jazeera",
+      "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f93b50b18b32": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "guardian_world",
+      "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_92f931d8ce9a": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "un_news",
+      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3985892ef6c5": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "nasa_news",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6c9b1d9cf230": {
+      "fetched_at": "2026-12-29T14:15:21.262058+00:00",
+      "source_id": "techcrunch",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
