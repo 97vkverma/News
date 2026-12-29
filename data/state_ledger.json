@@ -1431,6 +1431,294 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_04dcc1851e01": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "the_hindu",
+      "title": "Will implement UCC, Vande Mataram mandatory in all schools says W.B. CM",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9a542d17ada0": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "toi_india",
+      "title": "Parliament Winter Session: Speaker pulls up Rahul Gandhi for violating rules with ‘unsubstantiated’ allegations",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b73320b70df3": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "ndtv_india",
+      "title": "Newborn Found Abandoned Near University In Lucknow: Cops",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ded0339026b5": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "ht_india",
+      "title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_92b1873ea280": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "livemint",
+      "title": "Storms to Blitz California While Nor’easter Power Outages Linger",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_37f4fc1bceaf": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "bbc_india",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_742fb22ac818": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "bbc_world",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5ad559654643": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "bbc_tech",
+      "title": "Tech Life",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_672e9c13b353": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d5e60a28ab34": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "toi_world",
+      "title": "Canadian homeowner loses $35,000 claim against neighbours over driveway access after paying them $16,000",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f0609a514dc9": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "al_jazeera",
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c2cd48487239": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "guardian_world",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8611fa3c3293": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "nasa_news",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_76cf1a1f4c34": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "techcrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1fed42ccc3a9": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "the_hindu",
+      "title": "Bhopal Metro pillars being demolished, rebuilt over alignment error; Congress slams Govt",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_90b13888654c": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "toi_india",
+      "title": "62,960 cases of illegal mining across 12 states",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_82322560f620": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "ndtv_india",
+      "title": "Railway Halt In Punjab Offers BJP A Political Opportunity Ahead Of Polls",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_29497b2dfc52": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "ht_india",
+      "title": "Avalanche alert in Lahaul-Spiti, schools shut; 326 roads closed across Himachal",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_69b56028f567": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b850138d629c": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "toi_world",
+      "title": "Nine donor livers rejected for transplant were given an experimental treatment outside the body",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a519891ade94": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "al_jazeera",
+      "title": "Why a white man is fighting to keep a Caribbean island Black",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_83eca6c12367": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "techcrunch",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1e009c228cba": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "the_hindu",
+      "title": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_91022ada6add": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "toi_india",
+      "title": "242 MBBS seats vacant after counselling",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5affdb9d310f": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "ndtv_india",
+      "title": "Cold Wave Alert: Delhi May Shiver At 5 Degrees Today, Rain Likely On Weekend",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_72cef027c036": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "ht_india",
+      "title": "India remains committed to Kim Davy's extradition: MEA",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f693aa3a13bd": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "J&J moves ahead with $5.5 billion talc settlement",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c6d24b55e30a": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "toi_world",
+      "title": "Boy who found gold coins worth £1,075 in 1966 returns to site nearly 60 years on",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_90aa5fe51ed1": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "al_jazeera",
+      "title": "Why has Trump attacked Cuba now?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fbb8463639ce": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "guardian_world",
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1ffa47494cfa": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "the_hindu",
+      "title": "Former Kolkata Mayor and Bengal Minister Firhad Hakim appears before CBI",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1a13d8c0d736": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "toi_india",
+      "title": "PM Modi using Mann Ki Baat to extend ‘vocal for local’ pitch",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8ce64dc7292f": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "ndtv_india",
+      "title": "Congress Meets Poll Body, Seeks Ban On Manish Sisodia's Entry To Punjab",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e5ab5fe4de35": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "toi_world",
+      "title": "Buyer Awarded Dam Repair Costs: Queensland court orders seller to pay A$95,948; for withheld council notice",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6c52fe8f966f": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "al_jazeera",
+      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_31be4eb0572d": {
+      "fetched_at": "2026-12-29T21:31:11.953442+00:00",
+      "source_id": "guardian_world",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
