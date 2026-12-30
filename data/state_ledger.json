@@ -3087,6 +3087,414 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_c51f661e6ae5": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "rbi_press",
+      "title": "RBI releases the Financial Stability Report, December 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5df25b81941b": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu",
+      "title": "New Year: Celebrations near backwaters, loudspeakers after 10 pm barred in Kodagu",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_25f8a5d86e93": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Centre sets up panel to review National Mineral Policy",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_63367035fdb4": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_70f269df1700": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "toi_india",
+      "title": "‘Punjab polls will be peaceful and fear-free’: CEC Gyanesh Kumar warns against voter intimidation",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0c251b4d5112": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "ndtv_india",
+      "title": "Calcutta High Court Forms 3-Member Team To Examine Autopsy Report Of Bengal Trucker Killed In Encounter",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2e2a3c3717ac": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "ht_india",
+      "title": "Assam: Nine Tokay Geckos worth ₹5.4 crore rescued, two held in Cachar district",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_59e93bece2cb": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "livemint",
+      "title": "RBI warns prolonged geopolitical conflicts could push banks’ bad loan ratio to 3.8% by March 2028",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_79812b2c4d67": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "New Year celebration: Bengaluru top cop warns against photographing women, children without consent",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1a1f51462240": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "bbc_hindi",
+      "title": "उत्तर प्रदेश चुनाव में मोहम्मद शमी एनडीए के लिए कितने फ़ायदेमंद साबित होंगे?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0e6ec00a313c": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "bbc_world",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_313cab482854": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "French police launch new unit to target migrant boats",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2632faf54f64": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "toi_world",
+      "title": "Pennsylvania father wins court review over parking lot driveway safety concerns",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6b44a920ea4e": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "al_jazeera",
+      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7f37864ae4d3": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "guardian_world",
+      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1b1195c358f1": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu",
+      "title": "PIL challenges T.N. government’s move to establish bars within 100 metres of Tasmac liquor shops",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3a4c5271f55e": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f9eb9732acbf": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "toi_india",
+      "title": "'Couldn't even look after his wife, child': Mohammed Shami's ex-wife hints at contesting UP polls",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ae32cf6567f2": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "ndtv_india",
+      "title": "Opinion: Opinion | Double Trouble: How Indian Middle Class Is Being Squeezed Dry By Inflation And Taxes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f4a9ec0a3699": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "ht_india",
+      "title": "Avalanche alert in 5 Uttarakhand districts; IMD warns of dense fog in plains",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c19d4e0cfaa4": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "livemint",
+      "title": "Final Nifty rollover of 2026 signals cautious mood ahead of earnings",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_545b833b011f": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "No central data on SC representation among CEOs, Nifty 50 directors, unicorn founders: Centre",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_491db78d6c68": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "bbc_hindi",
+      "title": "वैजिनिस्मस : जब महिलाओं का शरीर सेक्स को न कहता है",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a23803e604e8": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "bbc_world",
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eafa0418bf50": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "China to proceed with Brahmaputra mega dam despite new concerns",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_777730126167": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "toi_world",
+      "title": "Indian OPT student on job hunt found dead in Texas apartment, fundraiser says he was 'navigating the challenges of building a life in a new country'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0b7143e8c909": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "al_jazeera",
+      "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_32f262505ee4": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "guardian_world",
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2ccf9b4e31e8": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu",
+      "title": "₹9,000 crore Rythu Bharosa assistance for 71 lakh Telangana farmers on February 8: CM Revanth",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0e2b2ac5ef69": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Markets fall for second day amid bank stock sell-off, U.S. Fed rate hike fears; Sensex down 635 points",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_90d16e39dba5": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "toi_india",
+      "title": "Evening news wrap: JNU student found dead inside hostel; Akhilesh hints at alliance with Congress & more",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d719997f8593": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "ht_india",
+      "title": "Over 1,000 stranded in snowbound Sonamarg rescued in 24 hours, ops conclude: Officials",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_536a9335bb9d": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "livemint",
+      "title": "Ashwini Vaishnaw defends Railways Amendment Bill, rejects privatisation concerns; highlights Railways’ rescue efforts",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e9b0da519706": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Bird flu cases reported across India: Which states are affected and what precautions should you take",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e2e06537fe28": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "bbc_hindi",
+      "title": "क्‍या पूरे देश में यूसीसी लागू करने का वादा इस तरह पूरा करेगी बीजेपी?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_62f6d8184a27": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "bbc_world",
+      "title": "Corsican crime figure shot dead in French Riviera",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3c7c2188ab8b": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_573979d3c98b": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "toi_world",
+      "title": "Carluke couple lose solicitor lawsuit after £93,000 access dispute over shared road and utilities",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f76965569aa9": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "al_jazeera",
+      "title": "Giant hailstones pelt Argentina during severe storm",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_05631857f3ef": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu",
+      "title": "Here are the big stories from Karnataka today",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_947e8658e030": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Labour shortage hits MSMEs in Tiruppur and Coimbatore",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eda9a13e0644": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "toi_india",
+      "title": "Yearender 2026: From Asha Bhosle to Clint Eastwood, the icons we lost this year",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_534f2095e8d7": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "ndtv_india",
+      "title": "Differently-Abled Kanpur Man, 70, Appears For Law Exam, Dreams Of Serving Poor",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a5c819a8a082": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "ht_india",
+      "title": "Delhi police advisory for New Year’s eve bans vehicular movement towards CP from 7pm",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_be26e3557cbc": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "livemint",
+      "title": "₹53,404 crore Rajasthan NPS funds: Why Centre refuses to return pension money to states that restored OPS",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_af08088b025c": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "West Bengal to introduce 'One Class, One Teacher' system in primary schools from next session",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_bb607bc120f6": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "bbc_hindi",
+      "title": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू के क़रीबी सहयोगी को चेन्नई एयरपोर्ट से लौटाया गया, वहां के मानवाधिकार आयोग ने जताई चिंता",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cb9caa03c16f": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "bbc_world",
+      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_bf9610b83bc6": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "toi_world",
+      "title": "Meet Punit Prakash: Indian-origin professor developing microwave devices to target cancer tumours; named a fellow of a US inventors' academy",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a61cf399b000": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "al_jazeera",
+      "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fb9fae028761": {
+      "fetched_at": "2026-12-30T12:41:00.900052+00:00",
+      "source_id": "guardian_world",
+      "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
