@@ -174,9 +174,9 @@ def extract_key_points_deterministic(title, summary, source_name, category):
     if not points:
         points.append(title)
     if len(points) < 3:
-        points.append(f"Reported under {category} by {source_name}.")
+        points.append(f"Key update under {category}.")
     if len(points) < 4:
-        points.append("Check official source link in caption for full details and updates.")
+        points.append("Stay updated with Daily News Patrika for further developments.")
     return points[:6]
 
 
@@ -263,11 +263,9 @@ def build_caption(record, presented_by):
             bullets,
             "",
             f"क्षेत्र: {record['region']} | विषय: {record['category']}",
-            f"स्रोत: {record['source_name']} ({record['official_source_domain']})",
-            f"आधिकारिक लिंक: {record['official_source_url']}",
             f"प्रस्तुतकर्ता: {presented_by}",
             "",
-            "#NewsUpdate #HindiNews #OfficialSource #Headlines",
+            "#DailyNewsPatrika #HindiNews #BreakingNews #Headlines",
         ])
     lines = [
         f"BREAKING | {record['title']}",
@@ -275,11 +273,9 @@ def build_caption(record, presented_by):
         bullets,
         "",
         f"Region: {record['region']} | Category: {record['category']}",
-        f"Source: {record['source_name']} ({record['official_source_domain']})",
-        f"Official Link: {record['official_source_url']}",
         f"Presented by: {presented_by}",
         "",
-        "#NewsUpdate #VerifiedNews #OfficialSource #Headlines",
+        "#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines",
     ]
     return "\n".join(lines)
 
@@ -294,7 +290,7 @@ def main():
     max_age_hours = int(rules.get("max_article_age_hours", 72))
     max_fetch_items = int(rules.get("max_fetch_items", 80))
     max_per_source = max(1, int(rules.get("max_items_per_source", 4)))
-    presented_by = rules.get("presented_by", "NewsPulse Official")
+    presented_by = rules.get("presented_by", "Daily News Patrika")
     allowed_domains = [d.lower().lstrip(".") for d in rules.get("allowed_domains", [])]
     region_templates = rules.get("region_templates", {})
     default_template = region_templates.get("default", "swiss_navy")
