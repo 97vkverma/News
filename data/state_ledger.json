@@ -1975,6 +1975,342 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_89578b1fc8ac": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "rbi_press",
+      "title": "Money Market Operations as on December 29, 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6e1feeb45453": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu",
+      "title": "Will the amended anti-doping law change India’s fight against doping? | Explained",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_92834f175a05": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ece8b2c061f2": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "From Africa to Arunachal, local guardians rewrite rules for research",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_27975327e674": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "toi_india",
+      "title": "NEET-PG may move from percentile-based qualifying to rank-based merit system",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_51d719ffc3b3": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "ndtv_india",
+      "title": "Trainee Pilot Dies As Scorpio Overturns Into Drain In UP, Her Friend Survives",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_120570b9519c": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "ht_india",
+      "title": "Army trains 743 master trainers across 12 states for civil defence modernisation: Centre",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d3f8008b96f3": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "livemint",
+      "title": "AI-assisted cyberattacks hit Wyoming government systems; state becomes fourth in US to declare emergency",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0643e830b4e8": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Rainfall deficit hits Rabi sowing; wheat acreage down 10.34%, overall sowing falls 7.64%",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a9ffc5b9c7c5": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "bbc_india",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a8cda6ba7b02": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "bbc_hindi",
+      "title": "दर-ए-निजात और धुरंधर: 2026 में भारत-पाकिस्तान के बीच तनाव, लेकिन मनोरंजन की दुनिया में झलका प्यार",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c5b07391e910": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "bbc_world",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fc7071cee42b": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Mexico would consider refuge for Cuban officials, sources say",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_29a910ac363d": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "toi_world",
+      "title": "Photograph Auction: Expert identifies last-known captive tiger; valued at $8,000 to $12,000",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c52a3004c5e6": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "al_jazeera",
+      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5a2975a6d4c1": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "guardian_world",
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_22dea470c7c2": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu",
+      "title": "Priest shot outside Goa rehab centre, out of danger",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e0ce119d20d8": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "toi_india",
+      "title": "India losing medical tourists to Turkey; panel flags gaps in ‘Heal in India’ push",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_10ea74e8baab": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "ndtv_india",
+      "title": "JEE Main 2027 City Slip LIVE: Engineering Exam Date, Centre District To Be Announced Today",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_62ca758901c6": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "ht_india",
+      "title": "Rescue, relief operations intensified as winter fury continues in Jammu and Kashmir; all Maharashtra tourists safe",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_15776e6fff0b": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "livemint",
+      "title": "Trump's Truth Social paid-access service and the Constitution: Why a US judge flagged rights violations | Explained",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5eb5714dcc4c": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c891f072e9e9": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "bbc_hindi",
+      "title": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू के क़रीबी सहयोगी को चेन्नई एयरपोर्ट से लौटाया गया, विदेश मंत्रालय ने क्या कहा?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_aac09c7758c7": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "bbc_world",
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c299684be29b": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d53a42be9f8a": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "toi_world",
+      "title": "Indian-origin chef Avi Shashidhara turns 120-year-old London pub into Indian dining destination; here's what makes it unique",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a97aa5faf94e": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "al_jazeera",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b2f8a197ef1c": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu",
+      "title": "Bird flu confirmed in Kozhikode; officials begin containment steps",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a97ac1a70c93": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "toi_india",
+      "title": "Maldives president Muizzu's aide denied entry, MEA says it’s looking into it",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ccf1f90fd754": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "ndtv_india",
+      "title": "DRDO Test-Fires Advanced Version Of Pinaka Long-Range Guided Rocket",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2c6faa74ebe2": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "ht_india",
+      "title": "Parliamentary panel flags gaps in India’s solar manufacturing, seeks dedicated incentive scheme",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f9226322b098": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "livemint",
+      "title": "COP31 offers India a chance to shape global climate agenda",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fcbe1099a240": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Bike-taxi aggregators in Maharashtra get 12-month extension to switch to EVs",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0e00ed5ecd30": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "bbc_world",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_00ba72079642": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "toi_world",
+      "title": "Canadian man ordered to pay $50,000 after pushing lawn mower towards neighbour",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4e678d216f53": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "al_jazeera",
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_aae36b11ddd2": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu",
+      "title": "Technology helps detect possible ‘Jerdon’s Courser’ call after nearly two decades",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_25c1d0e11324": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "ndtv_india",
+      "title": "Rajya Sabha Passes GI Bill To Protect Indian Products, Boost Global Recognition",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e25991d05e3e": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "ht_india",
+      "title": "Lok Sabha passes anti-doping bill, adds criminal penalties for suppliers",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_31bc60029132": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Delhi High Court sets aside commercial court verdict against Akasa Air over use of AI",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3e5bebb5b25d": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_95290f81e61f": {
+      "fetched_at": "2026-12-30T03:44:16.033568+00:00",
+      "source_id": "al_jazeera",
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
