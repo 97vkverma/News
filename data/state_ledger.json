@@ -2311,6 +2311,390 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_64936562d72e": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "rbi_press",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_01500247a000": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu",
+      "title": "Parliament Winter Session Day 7 LIVE: Will name MPs who disrupt House during obituary references, says Speaker Om Birla",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ff0d6d24b307": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_935cb77a3789": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "toi_india",
+      "title": "UP elections: SP-Congress seat-sharing deadlock to end today? Priyanka Gandhi meets SP leaders again",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_922edf68997c": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "ndtv_india",
+      "title": "\"Helicopter Pilot, Take Us With You\": Stranded Local's Plea Amid J&K Snowfall",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6b52b5ba9c4a": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "ht_india",
+      "title": "Priyanka Gandhi expects breakthrough in SP-Congress seat-sharing talks after Akhilesh meet today",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_11b9a635402e": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "PM-RAHAT scheme: 28,213 hospital claims disbursed; how cashless road accident treatment works",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8131748a038e": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "bbc_hindi",
+      "title": "यूएन में भिड़े अमेरिका और क्यूबा, रूस और चीन ने खोला मोर्चा",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5405f698b5b8": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "bbc_world",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7fedd5a9b095": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "bbc_tech",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9099a7aaf159": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Disasters that shook the world in 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_26210f4f893c": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "toi_world",
+      "title": "Indian-origin nurse stabbed to death on duty at Canada mental health centre; suspect held",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a246604e7a2b": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "al_jazeera",
+      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e34de3a63472": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "nasa_news",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_362075e1be0a": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu",
+      "title": "Cracks develop in 20 houses after land subsidence in Jharkhand’s Palamu",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_67dbaa8184e2": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Rupee dips 2 paise to 93.65 against U.S. dollar in early trade",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_23f4873ad70e": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "toi_india",
+      "title": "'Doesn't have enough sense': SP MP Ram Gopal Yadav targets Shami for joining ally of 'anti-Muslim party'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_53218d080f90": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "ndtv_india",
+      "title": "Karnataka Cop, On Duty, Sings Hymn At Hanuman Jayanti Procession, Suspended",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7d785e249557": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "ht_india",
+      "title": "TN urges Centre to find permanent solution for fishermen's problems, create sustainable income",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c7c69d0dd5e2": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "India remains committed to Kim Davy's extradition: MEA",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e27d48a11574": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "bbc_hindi",
+      "title": "शेख हसीना के बॉर्डर तक पहुंचने को बांग्लादेश में कैसे देखा जा रहा है?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c0905f1f8dec": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "bbc_world",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6411a30aaaab": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S. envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f4b030a801e7": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "toi_world",
+      "title": "Brisbane woman ordered to repaint red roof after neighbours complain of clash",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4919bee0c396": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "al_jazeera",
+      "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9fd811e55856": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "guardian_world",
+      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5354ff2dfdcb": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "nasa_news",
+      "title": "Counting Down to 2027: Two",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b81d375c0b2a": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu",
+      "title": "When Fort Kochi’s viral Christmas tree glows blue with more than 200,000 lights",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b11319610a40": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b3fbc8e82cfa": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "toi_india",
+      "title": "'Beijing's India outreach took a hit after Op Sindoor': Pentagon flags China-Pakistan ties in new report",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b7ba02389ed4": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "ndtv_india",
+      "title": "Dal Lake Freezes As Srinagar Sees Coldest Night At Minus 8.3 Degrees Celsius",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f4bf8f579522": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "ht_india",
+      "title": "Secret Maoist arms factory busted in Andhra-Chhattisgarh-Telangana tri-junction",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_81733ab67d1c": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Bihar plans 118 black Fortuners, Scorpios for VVIP convoys",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_562b44676b86": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "bbc_world",
+      "title": "'The space mission that's kept me awake at night'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7738bcbeb47f": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Does Cuba really pose a military threat to the U.S.?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f63f68de36b6": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "toi_world",
+      "title": "Homeowners Wanted HOA To Remove A Neighbour's Shed; Florida Court Sides With Association",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_daed721af35c": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "al_jazeera",
+      "title": "Google says hackers stole code from Gemini AI models",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_16cf0685a0e9": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "guardian_world",
+      "title": "Lebanon’s video game developers on a quest to remake their country",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a14a7f316275": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu",
+      "title": "Keralam 2026, the year in review",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_485457af97e6": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Fewer flights, costlier tickets: India’s aviation duopoly tightens as airlines battle rising costs",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_61a68cf3eef9": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "toi_india",
+      "title": "PM Modi reacts to high-voltage Parliament debate on tribal welfare, says BJP MPs exposed 'opposition's lies'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_335336b4df8a": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "ndtv_india",
+      "title": "Gujarat Man Stabs Parents And Brother Over Marriage Dispute, Then Kills Self",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1318a6c8162c": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "ht_india",
+      "title": "‘No ending without climax’: Akhilesh Yadav's cryptic remark on SP-Congress UP election seat talks",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f3e580c4d5ef": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Delhi cloud-seeding exercise sparks questions as government claims AQI drop of up to 116 points",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e369df18b252": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "bbc_world",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d090598914f8": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Former Israeli PM Netanyahu refuses to vacate official residence",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0bfb2c9ad31b": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "toi_world",
+      "title": "From toolmaker trainee at 16 to entrepreneur supplying power-line insulators to 21 countries",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c9205cdcd00f": {
+      "fetched_at": "2026-12-30T06:51:18.926832+00:00",
+      "source_id": "al_jazeera",
+      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
