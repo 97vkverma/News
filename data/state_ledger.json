@@ -5631,6 +5631,406 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_a148de1ffe79": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "rbi_press",
+      "title": "Foreign Direct Investment – Digitisation and Retrieval of Old Records",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d0ef8eee6a9c": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "the_hindu",
+      "title": "Jammu and Kashmir avalanche LIVE: 28 killed, 63 missing as massive avalanche strikes Gurez area",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fd864d9f98b3": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7c43f980fb51": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "toi_india",
+      "title": "Haryana governor Ashim Kumar Ghosh ceases to hold office; Punjab governor Gulab Chand Kataria given additional charge",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cfe9676604f2": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "ndtv_india",
+      "title": "Bihar Allows Male Candidates To Fill Vacant Posts Under 35% Women Quota",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d41ee1784c35": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "ht_india",
+      "title": "‘Deeply saddened’: PM Modi expresses grief over J-K avalanche, announces ex-gratia of ₹2 lakh",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_59249323bd2f": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "livemint",
+      "title": "Who is Bilkis Naz Mirz? Meet Gujarat woman chosen as pilot for India's first bullet train, here's how she got the job",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8761adc35e47": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Jammu and Kashmir avalanche live updates: At least 60 feared dead in Gurez, 36 people evacuated",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d87e812adf59": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "bbc_hindi",
+      "title": "जम्मू-कश्मीर के गुरेज़ में भीषण हिमस्खलन, सीएम उमर अब्दुल्लाह ने जताई 60 मौतों की आशंका",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_99164795369c": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "bbc_world",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_76315636df7a": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Russian governor says Ukrainian attacks killed five in border region",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1a17c52b5b0b": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "toi_world",
+      "title": "California mother gets Christmas home after battling addiction and homelessness",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_47739fc6b2c8": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "al_jazeera",
+      "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_33f70324942d": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "guardian_world",
+      "title": "Households warned energy bills will not drop much in April over cost of grid upgrades",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_210661d77472": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "un_news",
+      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b8543177ed5b": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "rbi_press",
+      "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0dec72c8e796": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "the_hindu",
+      "title": "DMK lodges breach of privilege complaints against Tamil Nadu Ministers Aadhav Arjuna, Nirmal Kumar",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d9df8e054432": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "toi_india",
+      "title": "Who is Satish Chandra Sharma, retired SC judge heading the Delimitation Commission",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cfe7664123f4": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "ndtv_india",
+      "title": "60 Feared Dead As Massive Avalanche Buries Village In J&K's Gurez",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ef1728a1772c": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "ht_india",
+      "title": "JNU student murder: Accused roommate sent to 14 days' judicial custody",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_496e4a1b7a0b": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "livemint",
+      "title": "Who are Jhon Arockiasamy and Vishnu Reddy? Tamil Nadu CM Vijay’s close aides appointed as Special Advisers",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c22ae271c381": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "'No canal, no vote': Farmers in 54 MP villages threaten BJP with 2028 election boycott over irrigation",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e97fc18484ef": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "bbc_hindi",
+      "title": "शेख़ हसीना की वापसी की कोशिश पर भारत के रुख़ को लेकर बांग्लादेश में कैसा असर?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3b620af2caa6": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "bbc_world",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_abf8ad1c5322": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "bbc_tech",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_72c3376ea9da": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0d1f6f3af2d8": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "toi_world",
+      "title": "Nevada woman lost her home in an unknown foreclosure; judges reject firm's $315,000 repayment bid",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2c57dd162036": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "al_jazeera",
+      "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f07dfe9451cd": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "guardian_world",
+      "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eea5a82461ab": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "toi_india",
+      "title": "Delhi to implement UCC in 2027 to better serve women's interests, says CM Rekha Gupta",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c2e4aeb63b0e": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "ndtv_india",
+      "title": "Delimitation Panel Set To Redraw India's Electoral Map. How It Will Be Done",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_60d1b05a27c7": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "ht_india",
+      "title": "Amit Shah speaks to J&K CM Omar Abdullah after massive avalanche hits Gurez village",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b399075062fe": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "livemint",
+      "title": "Jammu and Kashmir avalanche: 60 feared dead in Gurez, NDRF teams being mobilised, says CM Omar Abdullah",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3bda677e920b": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Gurez avalanche kills 28, 63 missing in north Kashmir's Bandipora district",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_dbb3fda66819": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "bbc_hindi",
+      "title": "टीवीएस फ़ैमिली में संपत्ति बंटवारे का मामला : बेटी लक्ष्मी ने 'वाजिब' हिस्से के लिए क्यों किया मुक़दमा",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_383cf952de87": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "bbc_world",
+      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e27fe99132ec": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_712c47cee833": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "toi_world",
+      "title": "American mink helped drive water voles out of Northamptonshire's Nene Wetlands thirty years ago",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f56e0379332b": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "al_jazeera",
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5117978aa3e5": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "guardian_world",
+      "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d80bc3bfa20e": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "the_hindu",
+      "title": "Centre’s drought relief a drop of buttermilk for an elephant: Karnataka Congress chief B.K. Hariprasad",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9eb4a5f3ad08": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "toi_india",
+      "title": "Ex-SC judge SC Sharma takes charge as delimitation panel chief in presence of CEC amid flak from Congress",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eaa1e04ea8da": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "ndtv_india",
+      "title": "Chilly Countdown, Fog, Traffic Diversions: Delhi's New Year's Eve Guide",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_12d0ed0302a8": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "ht_india",
+      "title": "RBI framework against coercive loan recovery by microfinance companies from January 1: Centre",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2a7c6f75d91b": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "livemint",
+      "title": "Who is M Saikumar? Tamil Nadu Chief Secretary may become State Planning Commission vice-chairman after retirement",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8d361e2f313b": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Watch | Kashmir's Gurez buried under snow after avalanches devastate villages",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_94efc6c87299": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_74c8f5aa39e4": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "toi_world",
+      "title": "Lac Dye Identification: Iceland manuscript held Indian dye; trade routes carried it",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c78bea0675e7": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "al_jazeera",
+      "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8922388ca100": {
+      "fetched_at": "2026-12-31T09:44:09.135962+00:00",
+      "source_id": "guardian_world",
+      "title": "Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
