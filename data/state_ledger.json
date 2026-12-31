@@ -5223,6 +5223,414 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_6a159d079639": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "rbi_press",
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_bfe58e2b7ff1": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu",
+      "title": "Year-ender: 2026, a year of supersized Hyderabad and super-bureaucrats",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2f0b7f0bf8d5": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Zoho reports data breach, says customer passwords not exposed",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9d005d8831c0": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "toi_india",
+      "title": "Delimitation, inflation, paper leaks: Kharge tears into Centre in year-end recap",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b584279dfe9c": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "ndtv_india",
+      "title": "Opinion: Opinion | Akhilesh Yadav Needs Congress - Even If He'd Like To Pretend He Doesn't",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4e2d648d4713": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "ht_india",
+      "title": "Civil services aspirant sets himself on fire near DGP office in Hyderabad, dies",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_015fae8789b3": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "livemint",
+      "title": "New Year's Eve traffic advisory: Delhi Police announces Connaught Place restrictions, road closures - check details",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5b5bfa3d3efa": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "From lighting to ACs: Indian deep-tech firm Enlite gets patent for remote building management",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_865b5462d8bd": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "bbc_hindi",
+      "title": "जस्टिस सतीश चंद्र शर्मा बनाए गए परिसीमन आयोग के अध्यक्ष, राहुल गांधी और अखिलेश यादव क्या बोले",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_29a7d1121f9c": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "bbc_world",
+      "title": "New year ceasefire between Russia and Ukraine appears to hold",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c0254e849d51": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "bbc_tech",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_80616aa0346b": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_283b1c1f8e56": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "toi_world",
+      "title": "Princess Diana's revenge dress fetches $7.2m, T rex $50.1m at Sotheby's",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cceab936fe2d": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "al_jazeera",
+      "title": "Cuba is no Venezuela",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_91d7836eee87": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "guardian_world",
+      "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_df8459049a2c": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "nasa_news",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f9a73af08bc6": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "rbi_press",
+      "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on January 01, 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e71c569342c4": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu",
+      "title": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cb81cf06fe49": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Stock markets rebound in early trade on buying in banks",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_59cada4815de": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "ndtv_india",
+      "title": "\"Last Rites Of Democracy\": Congress Slams Centre Over Delimitation Commission",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e58c66cea7c6": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "ht_india",
+      "title": "Thane police detain slain Shiv Sena UBT leaders' niece on hunger strike, admit her to a hospital in Mumbai",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c21cc0cf646c": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "livemint",
+      "title": "Delhi braces for cold New Year; IMD warns of severe cold wave, dense fog across north India",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_45eee1db8d41": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Your next car could face tougher safety tests: What's changing under Bharat NCAP 2.0",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_81e3b89a2918": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "bbc_hindi",
+      "title": "यूपी में ओवैसी और चंद्रशेखर का मोर्चा कितना कामयाब होगा, स्थानीय दलित-मुसलमान क्या कह रहे हैं?- ग्राउंड रिपोर्ट",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_365ad3dfba77": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "bbc_world",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f0a765ae2f35": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Tightening control, an innovation push in China’s year of contestation",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_784de2d35be1": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "toi_world",
+      "title": "New York woman says neighbours entered her yard; court revives part of her case",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_82e6cf72aba7": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "al_jazeera",
+      "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2c42d62f44a3": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "guardian_world",
+      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d31c9d32ffef": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "nasa_news",
+      "title": "Counting Down to 2027: One",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f5ad6a1cfdd8": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "rbi_press",
+      "title": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_76f1991979fa": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu",
+      "title": "Sabarimala witnesses heavy rush as Makaravilakku season begins; pilgrim dies of cardiac arrest",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_09f1f04e4e79": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Rupee falls 14 paise to 93.85 against U.S. dollar",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4a222b49fa8c": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "toi_india",
+      "title": "'Will redraw electoral map': Congress questions ex-SC judge SC Sharma, CEC Gyanesh Kumar's appointment to delimitation panel",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_93915746e76b": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "ndtv_india",
+      "title": "Revanth Reddy vs KTR In Telangana Assembly Over Human Egg Donation Case",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1628f47ec756": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "ht_india",
+      "title": "‘Weapon to steal seats’: Opposition targets govt over Delimitation Commission, questions CEC Gyanesh Kumar's role",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7f174e1861d4": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "US authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e03aa241309b": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "toi_world",
+      "title": "A couple clearing brush in their Kent, Ohio, backyard found a 6.5-inch stone spear",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c5747a64d110": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "al_jazeera",
+      "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fee7c97f6dac": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "guardian_world",
+      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_972c4b241d91": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "rbi_press",
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_08b9b2ca21b7": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu",
+      "title": "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b0d422e32c4a": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "How can some painful internal injuries be treated by ‘external’ sprays?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1d27ecfc6dd4": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "toi_india",
+      "title": "NMC moves to fix discrepancies in doctors' records, ends direct registration of additional qualifications",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cbfc97ee7ac8": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "ndtv_india",
+      "title": "'Fantasy World' Group, Prostitution: Kerala's 'Couple-Swapping' Racket Busted",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_11d9763da8e6": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "ht_india",
+      "title": "Delhi court sentences JeM operative to rigorous imprisonment for conspiracy to carry out attacks",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_66a734bf5fc7": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Mumbai FDA Crackdown: Achija, Burger King and 16 other establishments face action",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3dc9347347ad": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S. authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cc99e376f1ab": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "toi_world",
+      "title": "Qantas fined A$100 million for selling tickets on cancelled flights",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_df793639107b": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "al_jazeera",
+      "title": "AI in 2027: What experts and investment banks predict",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_baef48b44e7e": {
+      "fetched_at": "2026-12-31T06:53:34.149342+00:00",
+      "source_id": "guardian_world",
+      "title": "‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
