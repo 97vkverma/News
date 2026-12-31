@@ -6823,6 +6823,366 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_ca282655f87f": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "the_hindu",
+      "title": "SVIMS to expand surgical, ICU and OP wings in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8d776124186e": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Bima Sugam launches motor insurance renewal facility for existing car, two-wheeler owners",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5ab26cae8512": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "toi_india",
+      "title": "In swipe at India, Muizzu says a neighbour wants to run Maldives",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_327a0ba7cc6d": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "ndtv_india",
+      "title": "No OTP, 24 Transactions: Rs 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_99483a31016d": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "ht_india",
+      "title": "31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9fe1abbd8550": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "livemint",
+      "title": "Is Goa tourism dead? Minister responds to criticism from influencers, says cleared 50-55 shack applications in 2 hours",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3301c67724a3": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Aircraft flypast with New Year message surprises Bengaluru residents",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e315c5495095": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "bbc_hindi",
+      "title": "'अमित शाह ने भारत में तूफ़ान मचा दिया...', पाकिस्तान के रक्षा मंत्री ने भारतीय गृह मंत्री के लिए क्यों कही ये बात?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c97fb61f2a7c": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8ca60c7bc424": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "toi_world",
+      "title": "Pinner Family Conservation Easement: Easement protects 1,100 acres; family retains ownership and management",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_aa65de9443a9": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "al_jazeera",
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c54d637ca5b9": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "guardian_world",
+      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_60c8499c003d": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "un_news",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6786da13ac2e": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "techcrunch",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9eef0d3e16a1": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "the_hindu",
+      "title": "New Year celebrations LIVE: India rings in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_37c83a28b15a": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Centre extends cotton import duty exemption by six months",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_78f10cba77a5": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "toi_india",
+      "title": "‘We heard cries for help’: How neighbouring villagers discovered Gurez avalanche tragedy",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_558cb2f41edf": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "ndtv_india",
+      "title": "\"High-Danger\" Avalanche Warning Issued For 12 Districts In J&K",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6850413df24d": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "ht_india",
+      "title": "CPI(M) accuses Keralam CM VD Satheesan of giving Sree Narayana Guru's philosophy a religious colour",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6413a2a81476": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "livemint",
+      "title": "J&K avalanche tragedy: 31 killed, over 25 trapped in Gurez; Army, IAF step up rescue operations",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4c0f0fa653ea": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Dropout inquiry exposes POCSO case: TVK functionary, mother among 6 held; over 60 probed",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_16bfa5959451": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "bbc_world",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_64a24abd413d": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "toi_world",
+      "title": "DNA match helps Canberra woman identify her biological father after six decades",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b3cc886bde95": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "al_jazeera",
+      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2d7c404c131b": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "guardian_world",
+      "title": "One million brave the rain for Sydney’s New Year celebrations",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0cbfe82c90c7": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "techcrunch",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_00c37cf1dfa9": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "toi_india",
+      "title": "Rajnath becomes India’s longest-serving defence minister, breaks Antony’s record",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6d16dcffb830": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "ht_india",
+      "title": "Gurez tragedy brings back memories of past avalanches that wreaked havoc in Himalayas",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b4e13162ba35": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "livemint",
+      "title": "The untold story of Jensen Huang-Alice Huang: 5 cities, 2 continents, luxury hotels, wine dates and $820 mn Nvidia deal",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_af1386937b50": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Avalanche hits remote village in J&K's Gurez, 31 dead, over 25 trapped",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b339a62f6477": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Xi calls on more people in Taiwan to join ’reunification’ cause in New Year message",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_17bae1714770": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "toi_world",
+      "title": "Indian-Origin Worker Paid NZ$52,000 For A Job In New Zealand; Cousin And Company Face NZ$170,000 Penalties",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_adfa45b24e9d": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "al_jazeera",
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a8da1117b8c4": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "guardian_world",
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8b5a892c3975": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "techcrunch",
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_12970cb6e14c": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "the_hindu",
+      "title": "BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6f532fdbaf0f": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "toi_india",
+      "title": "'Inko kya pata hai?': Akhilesh's cheeky reply as Dimple dodges SP-Cong seat alliance question",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9c22e10ffa67": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "ndtv_india",
+      "title": "9 BJP, 3 Samajwadi Party Candidates Elected Unopposed In UP Council Polls",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d0e67f2e8c01": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "ht_india",
+      "title": "Keralam minister K Muraleedharan says UDF govt to complete 5-year term under VD Satheesan",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3697066cc826": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "livemint",
+      "title": "Small savings rates unchanged for January-March quarter despite rising bond yields",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_94ce597fc185": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Bangladesh police halt Islamist march toward Indian mission in Dhaka",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_43bf9266ecab": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "toi_world",
+      "title": "Microchip Reunites Missing Husky: Mooka returns after two years; Sailor remains in foster care",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_76f229cb61a1": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "al_jazeera",
+      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b247012ab0c0": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "guardian_world",
+      "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8be0c924269a": {
+      "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+      "source_id": "techcrunch",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
