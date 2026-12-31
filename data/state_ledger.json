@@ -4863,6 +4863,366 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_f764cede2b5d": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "rbi_press",
+      "title": "Money Market Operations as on December 30, 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_651f35195e15": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu",
+      "title": "A mixed bag for Malayalam cinema",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8cc672f49b14": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c1f3b98eb405": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "toi_india",
+      "title": "Retired SC judge SC Sharma to head delimitation commission, CEC Gyanesh Kumar to serve as ex-officio member",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f716ecb39da9": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "ndtv_india",
+      "title": "JNU Engineering Student Murdered By Roommate Over Mental Harassment: Police",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_250f4f75806f": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "ht_india",
+      "title": "Bastar survey shows encouraging participation in education, childcare schemes: Govt to Rajya Sabha",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0fe8cc62bee1": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "livemint",
+      "title": "Delimitation Commission: CEC Gyanesh Kumar gets a role; who is chairperson Satish Chandra Sharma? Know all about members",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8509a63bc319": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Cheaper Scotch, whisky, beer and gin? India slashes import duties on UK alcohol from Jan 1",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a7671373ae9e": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "bbc_india",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c37b44a9a620": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "bbc_hindi",
+      "title": "ओवैसी और चंद्रशेखर की जुगलबंदी कितनी कामयाब होगी, स्थानीय दलित-मुसलमान क्या कह रहे हैं?- ग्राउंड रिपोर्ट",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_86c39bf78046": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "bbc_world",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f501477103a4": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "bbc_tech",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c1e12616996e": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8d4d959d5e90": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "toi_world",
+      "title": "An Australian woman built a backyard enclosure for her cat; a complaint in April led to several council visits and a warning of a formal order, and she has now agreed to change the structure",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f61d15855093": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "al_jazeera",
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_42cb5d927542": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "guardian_world",
+      "title": "Trump reportedly mulling new attacks on Iran",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2c2340b17a4d": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "un_news",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4453589430bf": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu",
+      "title": "Wherever you go, my shadow will follow: Shami’s estranged wife wants to contest poll against him",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_27fd05ec184f": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Code got cheap in 2026. Caring for it did not",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c005f176a868": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "toi_india",
+      "title": "No proposal to link PDS ration with voter ID, food ministry tells Rajya Sabha",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_251bf21ada01": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "ndtv_india",
+      "title": "Tourists Flock To Snow-Covered Solang Valley, Long Traffic Jam On Manali Route | Video",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4f5c9fa496a0": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "ht_india",
+      "title": "Centre tells Rajya Sabha it has no national data on Mission Vatsalya aid for child sexual offence victims",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c0ff8883d2d8": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "livemint",
+      "title": "Petrol, diesel prices today, December 31: Check rates in Delhi, Mumbai, Bengaluru and other cities",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5232f40e4c80": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Apna Parivar Sukhi Parivar Yojana: Himachal transfers ₹3,000 for two months; who qualifies",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f9d2c134e749": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "bbc_hindi",
+      "title": "1 जनवरी, 2027 से बदलेंगे ये नियम, ऑनलाइन शॉपिंग से लेकर व्हाट्सऐप तक पड़ेगा असर",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e442a1f94d5a": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Indian-origin healthcare experts, charity workers honoured in King Charles III's New Year list",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c69b0d764fb6": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "toi_world",
+      "title": "Rhode Island $1.4m property deal collapsed after buyers demanded more trees be cut; court rules they breached",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d1d520326014": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "al_jazeera",
+      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4c3f74f72e97": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "guardian_world",
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_164fa504593e": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu",
+      "title": "Tamil Nadu govt. may not favour another crop loan waiver despite State-wide drought",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a458b2aa164f": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "ndtv_india",
+      "title": "Justice SC Sharma: The Ex-Supreme Court Judge Who Will Lead Delimitation Panel",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d5d6e41a4c06": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "ht_india",
+      "title": "JNU student's roommate held for killing him with dumbbells: Police",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_89b8c8a78b25": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "livemint",
+      "title": "Trump's new AI chip bill draws China's anger — Why is Beijing weighing rare earth export curbs: What we know",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c74b5342e908": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Raghav Chadha demands 'Right to Talk to a Human': 5-min wait cap, mandatory callback for customer care",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ed68f20f4274": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "toi_world",
+      "title": "Epstein abused 9 women at New Mexico ranch; law enforcement 'ignored warnings'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_47cdcabe6717": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "al_jazeera",
+      "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_488f6fc1d3ae": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "guardian_world",
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_536ff5bf84b8": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu",
+      "title": "Five more held in Chhattisgarh Assembly vandalism case; total arrests rise to 26",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_02989643a202": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "ndtv_india",
+      "title": "JEE Main 2027 City Slip (OUT) Highlights: Engineering Exam Date, Centre District Released",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7df3d5b44985": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "ht_india",
+      "title": "Woman found murdered with throat slit inside house in Gurugram's Bhondsi",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c13db60d4149": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "December auto sales preview: 2-wheelers, CVs expected to lead growth; Maruti faces pressure",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b0b33f58d0cf": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4503835e418b": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "toi_world",
+      "title": "Meet Nachhatar Singh: Indian Army veteran who waited 14 years for Australian PR, finally gets it at 100 after family spends A$45,000 on health insurance",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e4681fce1a3c": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "al_jazeera",
+      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5f0273f434ac": {
+      "fetched_at": "2026-12-31T03:43:05.211377+00:00",
+      "source_id": "guardian_world",
+      "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
