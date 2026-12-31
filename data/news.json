@@ -1,29 +1,29 @@
 {
   "updated_at": "2026-12-31",
-  "fetched_at": "2026-12-31T18:36:27.203719+00:00",
+  "fetched_at": "2026-12-31T21:28:31.888319+00:00",
   "articles": [
     {
-      "id": "news_ca282655f87f",
-      "title": "SVIMS to expand surgical, ICU and OP wings in 2027",
-      "title_hi": "एसवीआईएमएस 2027 में सर्जिकल, आईसीयू और ओपी विंग का विस्तार करेगा",
-      "summary": "",
+      "id": "news_9eef0d3e16a1",
+      "title": "New Year celebrations LIVE: India rings in 2027",
+      "title_hi": "नए साल का जश्न लाइव: भारत 2027 में बज रहा है",
+      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
       "key_points": [
-        "SVIMS to expand surgical, ICU and OP wings in 2027",
+        "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
         "Key update under National.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "एसवीआईएमएस 2027 में सर्जिकल, आईसीयू और ओपी विंग का विस्तार करेगा",
+        "अधिकारियों के अनुसार, जम्मू-कश्मीर सरकार ने गुरेज़ में हिमस्खलन के मद्देनजर पूरे कश्मीर में निर्धारित सभी नए साल के जश्न के कार्यक्रम रद्द कर दिए हैं।",
         "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "the_hindu",
       "source_name": "The Hindu National",
-      "official_source_url": "https://www.thehindu.com/news/national/andhra-pradesh/svims-to-expand-surgical-icu-and-op-wings-in-2027/article71877042.ece",
+      "official_source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
       "official_source_domain": "thehindu.com",
       "region": "INDIA",
       "category": "National",
-      "published_at": "2026-12-31T18:30:11+00:00",
+      "published_at": "2026-12-31T20:35:16+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
@@ -78,52 +78,536 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_5ab26cae8512",
-      "title": "In swipe at India, Muizzu says a neighbour wants to run Maldives",
-      "title_hi": "भारत पर निशाना साधते हुए मुइज्जू ने कहा कि एक पड़ोसी मालदीव को चलाना चाहता है",
+      "id": "news_8cf11f24839a",
+      "title": "January to March to see normal rain, to be favourable for rabi crops",
+      "title_hi": "जनवरी से मार्च तक सामान्य बारिश होगी, जो रबी फसलों के लिए अनुकूल होगी",
       "summary": "",
       "key_points": [
-        "In swipe at India, Muizzu says a neighbour wants to run Maldives",
+        "January to March to see normal rain, to be favourable for rabi crops",
         "Key update under National.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "भारत पर निशाना साधते हुए मुइज्जू ने कहा कि एक पड़ोसी मालदीव को चलाना चाहता है",
+        "जनवरी से मार्च तक सामान्य बारिश होगी, जो रबी फसलों के लिए अनुकूल होगी",
         "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "toi_india",
       "source_name": "Times of India",
-      "official_source_url": "https://timesofindia.indiatimes.com/india/in-swipe-at-india-muizzu-says-a-neighbour-wants-to-run-maldives/articleshow/137207999.cms",
+      "official_source_url": "https://timesofindia.indiatimes.com/india/january-to-march-to-see-normal-rain-to-be-favourable-for-rabi-crops/articleshow/137210144.cms",
       "official_source_domain": "timesofindia.indiatimes.com",
       "region": "INDIA",
       "category": "National",
-      "published_at": "2026-12-31T17:51:21+00:00",
-      "image_url": "https://static.toiimg.com/photo/msid-137208041,imgsize-53420.cms",
+      "published_at": "2026-12-31T20:31:09+00:00",
+      "image_url": "https://static.toiimg.com/photo/msid-137210152,imgsize-1705060.cms",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_327a0ba7cc6d",
-      "title": "No OTP, 24 Transactions: Rs 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud",
-      "title_hi": "कोई ओटीपी नहीं, 24 लेनदेन: साइबर धोखाधड़ी में बंधन बैंक खाते से 8.13 करोड़ रुपये चोरी",
-      "summary": "Cybercriminals have allegedly siphoned off Rs 8.13 crore from the bank accounts of the Graphic Era Educational Society, which operates private universities and other educational institutions in Dehradun.",
+      "id": "news_0e97e83ab31a",
+      "title": "Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes",
+      "title_hi": "पाकिस्तान का कहना है कि दो अलग-अलग झड़पों में 45 आतंकवादी और 23 सैनिक मारे गए",
+      "summary": "Pakistan's military said on Thursday that 45 militants were killed in two separate clashes in its southwestern Balochistan province and northwestern Khyber Pakhtunkhwa province.",
       "key_points": [
-        "Cybercriminals have allegedly siphoned off Rs 8.13 crore from the bank accounts of the Graphic Era Educational Society, which operates private universities and other e...",
+        "Pakistan's military said on Thursday that 45 militants were killed in two separate clashes in its southwestern Balochistan province and northwestern Khyber Pakhtunkhwa...",
         "Key update under National.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "साइबर अपराधियों ने निजी विश्वविद्यालयों और अन्य ई-कॉमर्स कंपनियों का संचालन करने वाली ग्राफिक एरा एजुकेशनल सोसाइटी के बैंक खातों से कथित तौर पर 8.13 करोड़ रुपये निकाल लिए हैं।",
+        "पाकिस्तान की सेना ने गुरुवार को कहा कि उसके दक्षिण-पश्चिमी बलूचिस्तान प्रांत और उत्तर-पश्चिमी खैबर पख्तूनख्वा में दो अलग-अलग झड़पों में 45 आतंकवादी मारे गए...",
         "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "ndtv_india",
       "source_name": "NDTV India",
-      "official_source_url": "https://www.ndtv.com/india-news/no-otp-24-transactions-rs-8-13-crore-stolen-from-bandhan-bank-account-in-cyberfraud-12536270#publisher=newsstand",
+      "official_source_url": "https://www.ndtv.com/india-news/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes-12536366#publisher=newsstand",
       "official_source_domain": "ndtv.com",
       "region": "INDIA",
       "category": "National",
-      "published_at": "2026-12-31T18:12:32+00:00",
+      "published_at": "2026-12-31T19:52:33+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_7373e124c010",
+      "title": "India rings in 2027 with fireworks and New Year celebrations across the country",
+      "title_hi": "भारत में 2027 पूरे देश में आतिशबाजी और नए साल के जश्न के साथ मनाया जाएगा",
+      "summary": "New Zealand and Australia were among the first countries to enter 2027.",
+      "key_points": [
+        "New Zealand and Australia were among the first countries to enter 2027.",
+        "Key update under National.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "न्यूजीलैंड और ऑस्ट्रेलिया 2027 में प्रवेश करने वाले पहले देशों में से थे।",
+        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "ht_india",
+      "source_name": "Hindustan Times India",
+      "official_source_url": "https://www.hindustantimes.com/india-news/india-rings-in-2027-with-fireworks-and-new-year-celebrations-across-the-country-101798740155214.html",
+      "official_source_domain": "hindustantimes.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-31T18:30:09+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_262e1775c146",
+      "title": "El Niño Storms Target Los Angeles, Upending New Year’s Plans",
+      "title_hi": "अल नीनो तूफ़ान ने लॉस एंजिल्स को निशाना बनाया, जिससे नए साल की योजनाएँ ख़राब हो गईं",
+      "summary": "California ordered evacuations and closed highways and tourist attractions with El Niño-powered storms expected to ramp up across Los Angeles and San Diego, threatening hurricane-force winds, floods and mudslides to start the new year.",
+      "key_points": [
+        "California ordered evacuations and closed highways and tourist attractions with El Niño-powered storms expected to ramp up across Los Angeles and San Diego, threatenin...",
+        "Key update under India & Markets.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "लॉस एंजिल्स और सैन डिएगो में अल नीनो-संचालित तूफ़ान के बढ़ने की आशंका के कारण कैलिफोर्निया ने लोगों को खाली करने के आदेश दिए और राजमार्गों और पर्यटक आकर्षणों को बंद कर दिया, जिससे खतरा पैदा हो गया...",
+        "भारत और बाज़ार के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "livemint",
+      "source_name": "Livemint News",
+      "official_source_url": "https://www.livemint.com/news/us-news/el-ni-o-storms-target-los-angeles-upending-new-year-s-plans-11798746881822.html",
+      "official_source_domain": "livemint.com",
+      "region": "INDIA",
+      "category": "India & Markets",
+      "published_at": "2026-12-31T19:54:41+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_3b2c971d0eaf",
+      "title": "Sabarimala, marital rape, Waqf Act: 12 key cases the Supreme Court will hear in 2027",
+      "title_hi": "सबरीमाला, वैवाहिक बलात्कार, वक्फ अधिनियम: 12 प्रमुख मामले सुप्रीम कोर्ट 2027 में सुनवाई करेगा",
+      "summary": "From the Sabarimala temple entry dispute to challenges over marital rape and election laws, several high-profile legal battles remain pending. Here are 12 major cases to watch out for in 2027.",
+      "key_points": [
+        "From the Sabarimala temple entry dispute to challenges over marital rape and election laws, several high-profile legal battles remain pending.",
+        "Here are 12 major cases to watch out for in 2027.",
+        "Key update under Business & India.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "सबरीमाला मंदिर प्रवेश विवाद से लेकर वैवाहिक बलात्कार और चुनाव कानूनों की चुनौतियों तक, कई हाई-प्रोफाइल कानूनी लड़ाइयाँ लंबित हैं।",
+        "यहां 2027 में देखने लायक 12 प्रमुख मामले हैं।",
+        "व्यवसाय और भारत के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "cnbc_tv18",
+      "source_name": "CNBC-TV18 India",
+      "official_source_url": "https://www.cnbctv18.com/india/sabarimala-marital-rape-waqf-act-12-key-cases-the-supreme-court-will-hear-in-2027-20063597.htm",
+      "official_source_domain": "cnbctv18.com",
+      "region": "INDIA",
+      "category": "Business & India",
+      "published_at": "2026-12-31T21:16:58+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_4f1d7a6649c8",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "title_hi": "कश्मीर के एक गांव में हिमस्खलन की चपेट में आने से कम से कम 31 लोगों की मौत हो गई और दर्जनों लोग लापता हो गए",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "key_points": [
+        "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "Key update under India.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "सुदूर कश्मीर घाटी में भारी हिमस्खलन के बाद खोज और बचाव अभियान जारी है।",
+        "भारत के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "bbc_india",
+      "source_name": "BBC News India",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "official_source_domain": "bbc.co.uk",
+      "region": "INDIA",
+      "category": "India",
+      "published_at": "2026-12-31T17:53:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_e315c5495095",
+      "title": "'अमित शाह ने भारत में तूफ़ान मचा दिया...', पाकिस्तान के रक्षा मंत्री ने भारतीय गृह मंत्री के लिए क्यों कही ये बात?",
+      "title_hi": "'अमित शाह ने भारत में तूफ़ान मचा दिया...', पाकिस्तान के रक्षा मंत्री ने भारतीय गृह मंत्री के लिए क्यों कही ये बात?",
+      "summary": "पाकिस्तान के रक्षा मंत्री ख़्वाजा आसिफ़ ने एक टीवी इंटरव्यू में भारत के गृह मंत्री अमित शाह का ज़िक्र किया. उन्होंने बिलावल भुट्टो की बयानबाज़ी पर सवाल उठाते हुए कहा कि इससे भारत को फ़ायदा पहुंचता है.",
+      "key_points": [
+        "पाकिस्तान के रक्षा मंत्री ख़्वाजा आसिफ़ ने एक टीवी इंटरव्यू में भारत के गृह मंत्री अमित शाह का ज़िक्र किया.",
+        "उन्होंने बिलावल भुट्टो की बयानबाज़ी पर सवाल उठाते हुए कहा कि इससे भारत को फ़ायदा पहुंचता है.",
+        "Key update under Hindi News.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "पाकिस्तान के रक्षा मंत्री ख़्वाजा आसिफ़ ने एक टीवी इंटरव्यू में भारत के गृह मंत्री अमित शाह का ज़िक्र किया.",
+        "उन्होंने बिलावल भुट्टो की बयानबाज़ी पर सवाल उठाते हुए कहा कि इससे भारत को फ़ायदा पहुंचता है.",
+        "Key update under Hindi News.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "source_id": "bbc_hindi",
+      "source_name": "BBC Hindi (हिंदी)",
+      "official_source_url": "https://www.bbc.com/hindi/articles/cqm22exd94rdo?at_medium=RSS&at_campaign=rss",
+      "official_source_domain": "bbc.com",
+      "region": "INDIA",
+      "category": "Hindi News",
+      "published_at": "2026-12-31T15:57:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6cc6/live/2dc43fd0-052d-11f2-99bc-6bc8f8b395ce.png",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_3b620af2caa6",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "title_hi": "क्यूबा के लोगों ने हवाना में बीबीसी से कहा कि वे चाहते हैं कि जीवन में सुधार हो लेकिन सवाल है कि क्या अमेरिकी हमलों से मदद मिलेगी",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "key_points": [
+        "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+        "Key update under World.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "क्यूबा पर अमेरिकी हवाई हमलों के बाद, द्वीप पर लोगों को चिंता है कि भविष्य में क्या हो सकता है।",
+        "विश्व के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "bbc_world",
+      "source_name": "BBC News World",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "official_source_domain": "bbc.co.uk",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "published_at": "2026-12-31T21:12:28+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_c0254e849d51",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "title_hi": "ट्रंप ने अमेरिकी बाजार में चीनी कारों पर प्रतिबंध लगाने वाले कानून पर हस्ताक्षर किए",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "key_points": [
+        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "Key update under Technology.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "यह उपाय, दशकों में वाशिंगटन द्वारा की गई सबसे बड़ी मोटर उद्योग कार्रवाइयों में से एक है, जो राष्ट्रीय सुरक्षा और नौकरियों के बारे में चिंताओं के बाद है।",
+        "प्रौद्योगिकी के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "bbc_tech",
+      "source_name": "BBC Technology",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "official_source_domain": "bbc.co.uk",
+      "region": "WORLDWIDE",
+      "category": "Technology",
+      "published_at": "2026-12-31T07:20:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_c1cb363f897f",
+      "title": "Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at India",
+      "title_hi": "मालदीव के राष्ट्रपति को अपने 'पड़ोसी' के खिलाफ कथित तौर पर भारत को निशाना बनाकर की गई टिप्पणी पर आलोचनाओं का सामना करना पड़ रहा है",
+      "summary": "Mohamed Muizzu claimed that “one neighbour” wants everything to happen the way they wanted, either by “subjugating the country” or exerting political influence",
+      "key_points": [
+        "Mohamed Muizzu claimed that “one neighbour” wants everything to happen the way they wanted, either by “subjugating the country” or exerting political influence",
+        "Key update under International.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "मोहम्मद मुइज्जू ने दावा किया कि \"एक पड़ोसी\" चाहता है कि सब कुछ उसी तरह हो जैसा वह चाहता है, या तो \"देश को अपने अधीन करके\" या राजनीतिक प्रभाव डालकर",
+        "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "the_hindu_intl",
+      "source_name": "The Hindu World",
+      "official_source_url": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "WORLDWIDE",
+      "category": "International",
+      "published_at": "2026-12-31T19:26:29+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_15b8fed70ac3",
+      "title": "'I'd be repulsed': Trump denies receiving graphic war videos to spur Iran strikes",
+      "title_hi": "'मुझे अपमानित किया जाएगा': ट्रम्प ने ईरान हमलों को बढ़ावा देने के लिए ग्राफिक युद्ध वीडियो प्राप्त करने से इनकार किया",
+      "summary": "",
+      "key_points": [
+        "'I'd be repulsed': Trump denies receiving graphic war videos to spur Iran strikes",
+        "Key update under World.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "'मुझे अपमानित किया जाएगा': ट्रम्प ने ईरान हमलों को बढ़ावा देने के लिए ग्राफिक युद्ध वीडियो प्राप्त करने से इनकार किया",
+        "विश्व के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "toi_world",
+      "source_name": "Times of India World",
+      "official_source_url": "https://timesofindia.indiatimes.com/world/us/id-be-repulsed-trump-denies-receiving-graphic-war-videos-to-spur-iran-strikes/articleshow/137210271.cms",
+      "official_source_domain": "timesofindia.indiatimes.com",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "published_at": "2026-12-31T20:50:23+00:00",
+      "image_url": "https://static.toiimg.com/photo/msid-137210288,imgsize-1195059.cms",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_9a79b8482bba",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "title_hi": "लूला ने पूर्व पर्यावरण मंत्री को नई कैबिनेट से बाहर रखा",
+      "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+      "key_points": [
+        "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+        "Key update under World.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "ब्राजील के राष्ट्रपति ने कहा कि पर्यावरणविद् मरीना सिल्वा 'थकी हुई' हैं, इस आकलन पर वह विवाद करती हैं।",
+        "विश्व के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "al_jazeera",
+      "source_name": "Al Jazeera English",
+      "official_source_url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "official_source_domain": "aljazeera.com",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "published_at": "2026-12-31T20:56:00+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_d8f978bd6d6b",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "title_hi": "ट्रंप का कहना है कि अमेरिका क्यूबा में फंसे अमेरिकियों को निकालने के लिए काम कर रहा है",
+      "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following the US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
+      "key_points": [
+        "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working t...",
+        "“We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action agai...",
+        "Key update under World.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "अमेरिकी हमले के बाद वाणिज्यिक उड़ानें बाधित हो गईं क्योंकि विदेश विभाग का कहना है कि अमेरिकियों की सुरक्षा से 'कोई बड़ी प्राथमिकता नहीं' डोनाल्ड ट्रम्प ने कहा है कि उनका प्रशासन काम कर रहा है...",
+        "\"हम उन्हें बाहर निकालने के लिए काम कर रहे हैं,\" ट्रम्प ने एनबीसी न्यूज़ को बताया, उन रिपोर्टों के बाद कि पहली सीधी अमेरिकी सैन्य कार्रवाई के बाद हजारों अमेरिकी नागरिक फंसे हुए थे...",
+        "विश्व के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "guardian_world",
+      "source_name": "The Guardian World",
+      "official_source_url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "official_source_domain": "theguardian.com",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "published_at": "2026-12-31T20:27:00+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_60c8499c003d",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "title_hi": "गाजा और वेस्ट बैंक: फ़िलिस्तीनी अभी भी मौत और हिंसा का सामना कर रहे हैं",
+      "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+      "key_points": [
+        "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ra...",
+        "Key update under Global Affairs.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "संयुक्त राष्ट्र मानवाधिकार कार्यालय ने गुरुवार को कब्जे वाले फिलिस्तीनी क्षेत्र में चल रही हत्याओं, जबरन विस्थापन और अधिकारों के उल्लंघन की निंदा की, जिसमें युद्ध-युद्ध भी शामिल है...",
+        "वैश्विक मामलों के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "un_news",
+      "source_name": "United Nations News",
+      "official_source_url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "official_source_domain": "news.un.org",
+      "region": "GLOBAL",
+      "category": "Global Affairs",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/24-12-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_0e60c5c4870d",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "title_hi": "क्या चल रहा है: जनवरी 2027 नासा से स्काईवॉचिंग युक्तियाँ",
+      "summary": "Skywatching Skywatching Home What’s Up Meteor Showers Eclipses Daily Moon Guide More Tips & Guides Skywatching FAQ Night Sky Network Solar System A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Jan. 3: Venus near the crescent Moon before sunrise Jan. 3-4: Quadrantid meteor shower (try before dawn Jan. 4 in the U.S.) Jan. 22: Closest full Moon of 2027 and a look at two lunar craters Jan. 23-25: Comet Encke low in the west after sunset Quadrantid fireball photographed over New Mexico on Jan. 3, 2020. Credit: Mike Lewinski via Flickr, CC BY Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset. That’s What’s Up for January. Jan. 3, 2027, morning sky looking southeast around 6 a.m., showing Venus, the crescent Moon, Antares, Spica, and Arcturus. Credit: NASA/JPL-Caltech Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? That’s Venus. You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That’s because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation. That’s when the planet appears farthest west of the Sun in our sky, reaching a distance of about 47 degrees. That separation gives Venus plenty of time to rise above the horizon before the Sun comes up, making this a great time to catch our planetary neighbor in the morning sky. If clouds roll in that morning, try again the next clear day. The Moon will have moved on, but Venus will still be shining before sunrise. The Quadrantid meteor shower peaks overnight between January 3rd and 4th. The crescent Moon leaves much of the night dark this year, so faint meteors are easier to spot. What makes those meteor streaks? Each January, Earth crosses a trail of dust left by an asteroid called 2003 EH1. As a grain of that debris speeds into our atmosphere, it produces a quick flash of light. To view this shower from the Northern Hemisphere, try the hours before dawn on January 4th. Pick a dark spot with a wide view. Give your eyes a half an hour to adjust and watch for streaks anywhere overhead. A supermoon shines above a darkened Cáceres, Spain, skyline. Credit: BEATRIZ SM via Adobe Stock On January 22nd, look east as the evening sky darkens. The rising full Moon is a supermoon, the closest of 2027. If you have a telescope, wait until the Moon is higher in the sky. Then take a look along its southern edge. There are two particular craters to look for here. Start with Kircher in the southwest, then follow the curve of the Moon around to Schomberger near the south pole. See how they look like ovals? Now look at the craters near the middle of the Moon. Those look rounder. It’s all about our view from Earth. Near the edge, we’re looking across the craters at an angle. Sky chart for Jan. 23, 2027, dusk sky looking west after sunset, highlighting comet 2P/Encke below Saturn and to the left of Deneb. Credit: NASA/JPL-Caltech In late January, look for comet Encke low in the western sky after sunset. If you’re in the Northern Hemisphere, the evenings of January 23rd through the 25th are a good time to try spotting it, but you’ll need a telescope for this one. Encke moves a little from night to night, so use this chart for the evening you’re watching. Look for a faint, fuzzy patch among the stars. Encke takes just over three years to go around the Sun. It may brighten as it gets closer to the Sun in early February, but by then it’ll be lower in the twilight and harder to spot. Here are the phases of the Moon for January: Moon phases for January 2027. Credit: NASA/JPL-Caltech You can stay up to date on all of NASA’s missions exploring the solar system and beyond at NASA Science . I’m Raquel Villanueva from NASA’s Jet Propulsion Laboratory , and that’s What’s Up this month. Learn More and Get Involved Night Sky Network The Night Sky Network is a nationwide coalition of amateur astronomy clubs bringing the science, technology, and inspiration of NASA’s missions to the general public. NASA Skywatching Resources Expert skywatching tips and more from our experts. Share Details Last Updated Dec 31, 2026 Related Terms Skywatching Tips Earth’s Moon Meteor Showers Quadrantids Skywatching The Solar System Venus Keep Exploring Discover More Topics From NASA What’s Up Skywatching Daily Moon Guide NASA’s interactive map for observing the Moon each day of the year. Meteor Showers",
+      "key_points": [
+        "Skywatching Skywatching Home What’s Up Meteor Showers Eclipses Daily Moon Guide More Tips & Guides Skywatching FAQ Night Sky Network Solar System A Supermoon, a Meteor...",
+        "Then, look for comet Encke!",
+        "Skywatching Highlights Jan.",
+        "3: Venus near the crescent Moon before sunrise Jan.",
+        "3-4: Quadrantid meteor shower (try before dawn Jan."
+      ],
+      "key_points_hi": [
+        "स्काईवॉचिंग स्काईवॉचिंग होम क्या चल रहा है उल्का वर्षा ग्रहण दैनिक चंद्रमा गाइड अधिक टिप्स और गाइड स्काईवॉचिंग अक्सर पूछे जाने वाले प्रश्न नाइट स्काई नेटवर्क सौर मंडल एक सुपरमून, एक उल्का...",
+        "फिर, धूमकेतु एन्के की तलाश करें!",
+        "स्काईवॉचिंग हाइलाइट्स जनवरी।",
+        "3: जनवरी में सूर्योदय से पहले शुक्र अर्धचंद्र के निकट।"
+      ],
+      "source_id": "nasa_news",
+      "source_name": "NASA Breaking News",
+      "official_source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "official_source_domain": "science.nasa.gov",
+      "region": "USA",
+      "category": "Science & Space",
+      "published_at": "2026-12-31T17:00:05+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_28c141399942",
+      "title": "AI is coming up with math that even experts find strange",
+      "title_hi": "एआई ऐसा गणित लेकर आ रहा है जो विशेषज्ञों को भी अजीब लगता है",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "key_points": [
+        "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "Key update under Tech & Startups.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "एआई अब अपने स्वयं के विचारों के साथ आ रहा है, जिसमें एक अजीब नए प्रकार का गणित भी शामिल है।",
+        "टेक और स्टार्टअप के अंतर्गत मुख्य अपडेट।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "official_source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "official_source_domain": "techcrunch.com",
+      "region": "USA",
+      "category": "Tech & Startups",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_a1f1ebb11094",
+      "title": "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+      "title_hi": "31 दिसंबर, 2026 को जम्मू-कश्मीर हिमस्खलन अपडेट: 31 लोगों की मौत, 25 लापता; गुरेज़ में बचाव प्रयास जारी",
+      "summary": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations",
+      "key_points": [
+        "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, he...",
+        "Key update under National.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "पीएम मोदी ने मृतकों के परिवारों के लिए ₹2 लाख और घायलों के लिए ₹50,000 की अनुग्रह राशि की घोषणा की; जम्मू-कश्मीर के मुख्यमंत्री उमर अब्दुल्ला ने अमित शाह से मुलाकात की, अतिरिक्त एनडीआरएफ टीमें मांगीं, उन्होंने...",
+        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "the_hindu",
+      "source_name": "The Hindu National",
+      "official_source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-31T19:43:44+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_37c83a28b15a",
+      "title": "Centre extends cotton import duty exemption by six months",
+      "title_hi": "केंद्र ने कपास पर आयात शुल्क में छूट छह महीने के लिए बढ़ा दी है",
+      "summary": "The 11% duty exemption was due to expire on December 31, 2026.",
+      "key_points": [
+        "The 11% duty exemption was due to expire on December 31, 2026.",
+        "Key update under Business & Economy.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "11% शुल्क छूट 31 दिसंबर, 2026 को समाप्त होने वाली थी।",
+        "व्यवसाय एवं अर्थव्यवस्था के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "the_hindu_biz",
+      "source_name": "The Hindu Business",
+      "official_source_url": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "Business & Economy",
+      "published_at": "2026-12-31T16:10:43+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_63367035fdb4",
+      "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+      "title_hi": "इसरो ने 2027 में 14 लॉन्च की योजना बनाई है: मंत्री जितेंद्र सिंह",
+      "summary": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
+      "key_points": [
+        "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
+        "Key update under Science & Tech.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "मंत्री ने संसद में कहा, भारत की अंतरिक्ष अर्थव्यवस्था अब लगभग 9 अरब डॉलर की है और \"कोई व्यवधान नहीं हो रहा है\"।",
+        "द हिंदू साइंस द्वारा विज्ञान और तकनीक के तहत रिपोर्ट की गई।",
+        "पूर्ण विवरण और अपडेट के लिए कैप्शन में आधिकारिक स्रोत लिंक देखें।"
+      ],
+      "source_id": "the_hindu_sci",
+      "source_name": "The Hindu Science",
+      "official_source_url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
+      "official_source_domain": "thehindu.com",
+      "region": "INDIA",
+      "category": "Science & Tech",
+      "published_at": "2026-12-30T11:23:03+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_04fd55623098",
+      "title": "Bangladesh PM Tarique Rahman greets PM Modi and other Saarc leaders, sends new year's gift",
+      "title_hi": "बांग्लादेश के पीएम तारिक रहमान ने पीएम मोदी और अन्य सार्क नेताओं को बधाई दी, नए साल का उपहार भेजा",
+      "summary": "",
+      "key_points": [
+        "Bangladesh PM Tarique Rahman greets PM Modi and other Saarc leaders, sends new year's gift",
+        "Key update under National.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "बांग्लादेश के पीएम तारिक रहमान ने पीएम मोदी और अन्य सार्क नेताओं को बधाई दी, नए साल का उपहार भेजा",
+        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "toi_india",
+      "source_name": "Times of India",
+      "official_source_url": "https://timesofindia.indiatimes.com/india/bangladesh-pm-tarique-rahman-greets-pm-modi-and-other-saarc-leaders-sends-new-years-gift/articleshow/137210099.cms",
+      "official_source_domain": "timesofindia.indiatimes.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-31T20:20:56+00:00",
+      "image_url": "https://static.toiimg.com/photo/msid-137210102,imgsize-828278.cms",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_f4802b1ec4f4",
+      "title": "7 Killed, Including Six-Year-Old In SUV-Dumper Collision In Arunachal",
+      "title_hi": "अरुणाचल में एसयूवी-डम्पर की टक्कर में छह साल के बच्चे समेत 7 की मौत",
+      "summary": "The incident took place near the Gacham area on the Kalaktang-Rupa road in West Kameng district while a passenger vehicle collided with another vehicle.",
+      "key_points": [
+        "The incident took place near the Gacham area on the Kalaktang-Rupa road in West Kameng district while a passenger vehicle collided with another vehicle.",
+        "Key update under National.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "यह घटना पश्चिम कामेंग जिले के कलाक्तांग-रूपा रोड पर गचम इलाके के पास हुई, जब एक यात्री वाहन दूसरे वाहन से टकरा गया।",
+        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "ndtv_india",
+      "source_name": "NDTV India",
+      "official_source_url": "https://www.ndtv.com/india-news/7-killed-including-six-year-old-in-suv-dumper-collision-in-arunachal-12536342#publisher=newsstand",
+      "official_source_domain": "ndtv.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-31T19:18:18+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
@@ -207,209 +691,235 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_4f1d7a6649c8",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "title_hi": "कश्मीर के एक गांव में हिमस्खलन की चपेट में आने से कम से कम 31 लोगों की मौत हो गई और दर्जनों लोग लापता हो गए",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "id": "news_a7671373ae9e",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "title_hi": "2026 में धूम मचाने वाली 'शांत' भारतीय फिल्में",
+      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
       "key_points": [
-        "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
         "Key update under India.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "सुदूर कश्मीर घाटी में भारी हिमस्खलन के बाद खोज और बचाव अभियान जारी है।",
+        "भारतीय सिनेमा में इस साल कई छोटी फिल्मों ने अप्रत्याशित तरीके से दर्शकों का दिल जीता।",
         "भारत के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "bbc_india",
       "source_name": "BBC News India",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
       "official_source_domain": "bbc.co.uk",
       "region": "INDIA",
       "category": "India",
-      "published_at": "2026-12-31T17:53:40+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-30T23:17:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_e315c5495095",
-      "title": "'अमित शाह ने भारत में तूफ़ान मचा दिया...', पाकिस्तान के रक्षा मंत्री ने भारतीय गृह मंत्री के लिए क्यों कही ये बात?",
-      "title_hi": "'अमित शाह ने भारत में तूफ़ान मचा दिया...', पाकिस्तान के रक्षा मंत्री ने भारतीय गृह मंत्री के लिए क्यों कही ये बात?",
-      "summary": "पाकिस्तान के रक्षा मंत्री ख़्वाजा आसिफ़ ने एक टीवी इंटरव्यू में भारत के गृह मंत्री अमित शाह का ज़िक्र किया. उन्होंने बिलावल भुट्टो की बयानबाज़ी पर सवाल उठाते हुए कहा कि इससे भारत को फ़ायदा पहुंचता है.",
+      "id": "news_1a3825b6ba0e",
+      "title": "पाकिस्तानी एक्टर के साथ नज़र आईं नीतू कपूर तो हुआ विवाद, आलोचक बोले, 'इन्हें बॉयकॉट करो'",
+      "title_hi": "पाकिस्तानी एक्टर के साथ नज़र आईं नीतू कपूर तो हुआ विवाद, आलोचक बोले, 'इन्हें बॉयकॉट करो'",
+      "summary": "सोशल मीडिया पर एक वीडियो वायरल हो रहा है, जिसमें अभिनेत्री नीतू कपूर समेत कुछ भारतीय सेलेब्स एक कार्यक्रम में पाकिस्तानी गायक राहत फ़तेह अली ख़ान की लाइव परफ़ॉर्मेंस में दिखाई दे रहे हैं.",
       "key_points": [
-        "पाकिस्तान के रक्षा मंत्री ख़्वाजा आसिफ़ ने एक टीवी इंटरव्यू में भारत के गृह मंत्री अमित शाह का ज़िक्र किया.",
-        "उन्होंने बिलावल भुट्टो की बयानबाज़ी पर सवाल उठाते हुए कहा कि इससे भारत को फ़ायदा पहुंचता है.",
+        "सोशल मीडिया पर एक वीडियो वायरल हो रहा है, जिसमें अभिनेत्री नीतू कपूर समेत कुछ भारतीय सेलेब्स एक कार्यक्रम में पाकिस्तानी गायक राहत फ़तेह अली ख़ान की लाइव परफ़ॉर्मेंस म...",
         "Key update under Hindi News.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "पाकिस्तान के रक्षा मंत्री ख़्वाजा आसिफ़ ने एक टीवी इंटरव्यू में भारत के गृह मंत्री अमित शाह का ज़िक्र किया.",
-        "उन्होंने बिलावल भुट्टो की बयानबाज़ी पर सवाल उठाते हुए कहा कि इससे भारत को फ़ायदा पहुंचता है.",
+        "सोशल मीडिया पर एक वीडियो वायरल हो रहा है, जिसमें अभिनेत्री नीतू कपूर समेत कुछ भारतीय सेलेब्स एक कार्यक्रम में पाकिस्तानी गायक राहत फ़तेह अली ख़ान की लाइव परफ़ॉर्मेंस म...",
         "Key update under Hindi News.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "source_id": "bbc_hindi",
       "source_name": "BBC Hindi (हिंदी)",
-      "official_source_url": "https://www.bbc.com/hindi/articles/cqm22exd94rdo?at_medium=RSS&at_campaign=rss",
+      "official_source_url": "https://www.bbc.com/hindi/articles/c6kgg2ylxe9lo?at_medium=RSS&at_campaign=rss",
       "official_source_domain": "bbc.com",
       "region": "INDIA",
       "category": "Hindi News",
-      "published_at": "2026-12-31T15:57:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6cc6/live/2dc43fd0-052d-11f2-99bc-6bc8f8b395ce.png",
+      "published_at": "2026-12-31T13:51:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd52/live/6f808520-0521-11f2-8926-5b8e201ee494.jpg",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_c0254e849d51",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "title_hi": "ट्रंप ने अमेरिकी बाजार में चीनी कारों पर प्रतिबंध लगाने वाले कानून पर हस्ताक्षर किए",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "id": "news_972545c776f5",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "title_hi": "'क्यूबावासियों के लिए सबसे कठिन वर्ष' - हवाना से बीबीसी की रिपोर्ट",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "key_points": [
-        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+        "Key update under World.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "बीबीसी के विल ग्रांट ने क्यूबा के हवाना की सड़कों से रिपोर्ट दी है, जहां अमेरिकी हमलों के बाद तनाव बरकरार है।",
+        "विश्व के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "bbc_world",
+      "source_name": "BBC News World",
+      "official_source_url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "official_source_domain": "bbc.co.uk",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "published_at": "2026-12-31T21:09:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_abf8ad1c5322",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "title_hi": "वूलवर्थ्स का कहना है कि साइबर हमले में ऑस्ट्रेलियाई सुपरमार्केट की दिग्गज कंपनी को 647 मिलियन डॉलर का नुकसान हुआ",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "key_points": [
+        "The retailer shut down its website earlier this month after hackers gained access to its systems.",
         "Key update under Technology.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "यह उपाय, दशकों में वाशिंगटन द्वारा की गई सबसे बड़ी मोटर उद्योग कार्रवाइयों में से एक है, जो राष्ट्रीय सुरक्षा और नौकरियों के बारे में चिंताओं के बाद है।",
+        "हैकर्स द्वारा उसके सिस्टम तक पहुंच हासिल करने के बाद रिटेलर ने इस महीने की शुरुआत में अपनी वेबसाइट बंद कर दी।",
         "प्रौद्योगिकी के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "bbc_tech",
       "source_name": "BBC Technology",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "official_source_domain": "bbc.co.uk",
       "region": "WORLDWIDE",
       "category": "Technology",
-      "published_at": "2026-12-31T07:20:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "published_at": "2026-12-31T01:52:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_c97fb61f2a7c",
-      "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
-      "title_hi": "पाकिस्तान में सुरक्षा अभियानों में 23 सैनिक मारे गए, 45 आतंकवादी मारे गए: सेना",
-      "summary": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
+      "id": "news_1125f5eba25a",
+      "title": "Wisconsin car dealer to pay $260K after employees faced retaliation for reporting racial harassment",
+      "title_hi": "नस्लीय उत्पीड़न की रिपोर्ट करने पर कर्मचारियों द्वारा प्रतिशोध का सामना करने के बाद विस्कॉन्सिन कार डीलर को $260K का भुगतान करना होगा",
+      "summary": "The Wisconsin dealership will pay $260,000 after settling a federal lawsuit over allegations that it targeted employees who reported racial harassment in 2024. The agreement also requires it to monitor future complaints, train staff and revise its anti-discrimination policies.",
       "key_points": [
-        "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
-        "Key update under International.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "इसमें कहा गया कि भीषण झड़प के दौरान जवाबी कार्रवाई में बलों ने कुल 23 आतंकवादियों को मार गिराया",
-        "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "the_hindu_intl",
-      "source_name": "The Hindu World",
-      "official_source_url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
-      "official_source_domain": "thehindu.com",
-      "region": "WORLDWIDE",
-      "category": "International",
-      "published_at": "2026-12-31T17:43:44+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_8ca60c7bc424",
-      "title": "Pinner Family Conservation Easement: Easement protects 1,100 acres; family retains ownership and management",
-      "title_hi": "पिनर परिवार संरक्षण सुख सुविधा: सुख सुविधा 1,100 एकड़ की सुरक्षा करती है; परिवार स्वामित्व और प्रबंधन बरकरार रखता है",
-      "summary": "The Pinner family has donated a conservation easement safeguarding roughly 1,100 acres along South Carolina’s Broad River in Fairfield County. The protected property features 4,700 feet of river frontage and bottomland hardwood forest, while remaining in family ownership. Limited timbering, pine cultivation, wildlife management and recreation may continue, but development is barred. The land links 11 protected sites and supports broader conservation efforts, according to Congaree Land Trust.",
-      "key_points": [
-        "The Pinner family has donated a conservation easement safeguarding roughly 1,100 acres along South Carolina’s Broad River in Fairfield County.",
-        "The protected property features 4,700 feet of river frontage and bottomland hardwood forest, while remaining in family ownership.",
-        "Limited timbering, pine cultivation, wildlife management and recreation may continue, but development is barred.",
-        "The land links 11 protected sites and supports broader conservation efforts, according to Congaree Land Trust."
-      ],
-      "key_points_hi": [
-        "पिनर परिवार ने फेयरफील्ड काउंटी में दक्षिण कैरोलिना की ब्रॉड नदी के किनारे लगभग 1,100 एकड़ की सुरक्षा के लिए एक संरक्षण सुविधा दान की है।",
-        "संरक्षित संपत्ति में 4,700 फीट नदी का किनारा और निचली भूमि पर दृढ़ लकड़ी के जंगल हैं, जबकि यह परिवार के स्वामित्व में है।",
-        "सीमित इमारती लकड़ी, देवदार की खेती, वन्यजीव प्रबंधन और मनोरंजन जारी रह सकता है, लेकिन विकास वर्जित है।",
-        "कांगरी लैंड ट्रस्ट के अनुसार, यह भूमि 11 संरक्षित स्थलों को जोड़ती है और व्यापक संरक्षण प्रयासों का समर्थन करती है।"
-      ],
-      "source_id": "toi_world",
-      "source_name": "Times of India World",
-      "official_source_url": "https://timesofindia.indiatimes.com/world/us/a-south-carolina-doctors-father-began-buying-woodland-in-the-1960s-he-and-his-wife-have-now-donated-a-conservation-easement-over-1100-acres-of-family-land-protecting-forests-and-4700ft-of-river-frontage/articleshow/137157596.cms",
-      "official_source_domain": "timesofindia.indiatimes.com",
-      "region": "WORLDWIDE",
-      "category": "World",
-      "published_at": "2026-12-31T18:26:00+00:00",
-      "image_url": "https://static.toiimg.com/photo/msid-137157636,imgsize-1189044.cms",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_aa65de9443a9",
-      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-      "title_hi": "ट्रम्प ने अमेरिकी सुरक्षा भय के कारण चीनी वाहन प्रौद्योगिकी को लक्षित करने वाले कानून पर हस्ताक्षर किए",
-      "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-      "key_points": [
-        "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+        "The Wisconsin dealership will pay $260,000 after settling a federal lawsuit over allegations that it targeted employees who reported racial harassment in 2024.",
+        "The agreement also requires it to monitor future complaints, train staff and revise its anti-discrimination policies.",
         "Key update under World.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "नया कानून अमेरिकी ऑटो उद्योग में विदेशी भागीदारी पर प्रतिबंधों का विस्तार करता है, जिसकी बीजिंग ने आलोचना की है।",
+        "2024 में नस्लीय उत्पीड़न की रिपोर्ट करने वाले कर्मचारियों को लक्षित करने के आरोपों पर संघीय मुकदमे का निपटारा करने के बाद विस्कॉन्सिन डीलरशिप $260,000 का भुगतान करेगी।",
+        "समझौते में भविष्य की शिकायतों की निगरानी करने, कर्मचारियों को प्रशिक्षित करने और अपनी भेदभाव-विरोधी नीतियों को संशोधित करने की भी आवश्यकता है।",
+        "विश्व के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "toi_world",
+      "source_name": "Times of India World",
+      "official_source_url": "https://timesofindia.indiatimes.com/world/us/wisconsin-car-dealership-employees-told-hr-about-racial-harassment-in-2024-federal-officials-alleged-one-was-fired-and-others-quit-and-the-dealership-has-now-agreed-to-pay-260000-to-settle/articleshow/137161839.cms",
+      "official_source_domain": "timesofindia.indiatimes.com",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "published_at": "2026-12-31T19:29:00+00:00",
+      "image_url": "https://static.toiimg.com/photo/msid-137162272,imgsize-123288.cms",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_070168f4ec06",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "title_hi": "पाकिस्तान का कहना है कि दो प्रांतों में 23 सैनिक और 45 लड़ाके मारे गए",
+      "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "key_points": [
+        "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+        "Key update under World.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "सेना का कहना है कि अफ़ग़ान सीमा के पास बलूचिस्तान में एक सुरक्षा चौकी पर ड्रोन हमले में अठारह सैनिक मारे गए।",
         "विश्व के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "al_jazeera",
       "source_name": "Al Jazeera English",
-      "official_source_url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "official_source_url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
       "official_source_domain": "aljazeera.com",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T18:20:35+00:00",
+      "published_at": "2026-12-31T20:46:16+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_c54d637ca5b9",
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "title_hi": "पेफोन का अंत? बीटी सभी 10,000 यूके फ़ोन बॉक्स पर शुल्क समाप्त करेगा",
-      "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. Continue reading...",
+      "id": "news_327d784f2f8f",
+      "title": "Potentially catastrophic New Year’s storm threatens southern California",
+      "title_hi": "संभावित रूप से विनाशकारी नए साल के तूफान से दक्षिणी कैलिफोर्निया को खतरा है",
+      "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with new year celebrations postponed and evacuation orders covering hundreds of properties. The National Weather Service (NWS) called the Wednesday-through-Friday storm for southern California “extreme and rare”, with thunderstorms likely from New Year’s Eve into New Year’s Day, and a possible risk of tornadoes. Continue reading...",
       "key_points": [
-        "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and l...",
-        "Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027.",
+        "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic st...",
+        "The National Weather Service (NWS) called the Wednesday-through-Friday storm for southern California “extreme and rare”, with thunderstorms likely from New Year’s Eve...",
         "Key update under World.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "टेलीकॉम समूह ने समुदायों को जोड़े रखने के प्रयासों के तहत अपने शेष कियोस्क को अपग्रेड करने और संरक्षित करने का वादा किया है, बीटी ने घोषणा की है कि वह यूके को मोबाइल और एल...",
-        "इसके 10,000 फोन बॉक्स में से 90% कॉल के लिए तत्काल प्रभाव से किसी सिक्के या कॉल शुल्क की आवश्यकता नहीं होगी, 2027 की शुरुआत से सभी फोन बॉक्स का उपयोग निःशुल्क होगा।",
+        "निकासी आदेश जारी किए गए क्योंकि पूर्वानुमानकर्ताओं को 'चरम और दुर्लभ' मौसम की घटना से भारी बारिश और बाढ़ आने की आशंका है। पूर्वानुमानकर्ता संभावित विनाशकारी स्थिति की चेतावनी दे रहे हैं...",
+        "राष्ट्रीय मौसम सेवा (एनडब्ल्यूएस) ने दक्षिणी कैलिफ़ोर्निया के लिए बुधवार से शुक्रवार तक आने वाले तूफान को \"अत्यधिक और दुर्लभ\" कहा है, नए साल की शाम से गरज के साथ बारिश होने की संभावना है...",
         "विश्व के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "guardian_world",
       "source_name": "The Guardian World",
-      "official_source_url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+      "official_source_url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
       "official_source_domain": "theguardian.com",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T18:09:38+00:00",
+      "published_at": "2026-12-31T19:56:16+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_60c8499c003d",
-      "title": "Gaza and West Bank: Palestinians still facing death and violence",
-      "title_hi": "गाजा और वेस्ट बैंक: फ़िलिस्तीनी अभी भी मौत और हिंसा का सामना कर रहे हैं",
-      "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+      "id": "news_0cb9d7d9b0f4",
+      "title": "Gaza farmers slowly return to damaged fields",
+      "title_hi": "गाजा के किसान धीरे-धीरे क्षतिग्रस्त खेतों की ओर लौट रहे हैं",
+      "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
       "key_points": [
-        "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ra...",
+        "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during...",
         "Key update under Global Affairs.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "संयुक्त राष्ट्र मानवाधिकार कार्यालय ने गुरुवार को कब्जे वाले फिलिस्तीनी क्षेत्र में चल रही हत्याओं, जबरन विस्थापन और अधिकारों के उल्लंघन की निंदा की, जिसमें युद्ध-युद्ध भी शामिल है...",
+        "गाजा पट्टी में कृषि बुनियादी ढांचे के व्यापक विनाश के बावजूद किसान धीरे-धीरे क्षतिग्रस्त फसल भूमि के छोटे क्षेत्रों को उत्पादन में वापस ला रहे हैं...",
         "वैश्विक मामलों के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "un_news",
       "source_name": "United Nations News",
-      "official_source_url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "official_source_url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
       "official_source_domain": "news.un.org",
       "region": "GLOBAL",
       "category": "Global Affairs",
       "published_at": "2026-12-31T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/24-12-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/31-12-2026_FAO_Gaza_Farmer_Support_Cabbage.jpg/image560x340cropped.jpg",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_0a8cf4dcfe6c",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "title_hi": "आर्टेमिस III एसएलएस शॉर्ट स्टैक रोल आउट",
+      "summary": "NASA/John Kraus NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission. Artemis III will send four astronauts into low Earth orbit aboard NASA’s Orion spacecraft to demonstrate rendezvous and docking capabilities with test versions of commercial human landing systems in preparation for future crewed lunar landings. Image credit: NASA/John Kraus",
+      "key_points": [
+        "NASA/John Kraus NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec.",
+        "28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida.",
+        "The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware a...",
+        "Artemis III will send four astronauts into low Earth orbit aboard NASA’s Orion spacecraft to demonstrate rendezvous and docking capabilities with test versions of comm...",
+        "Image credit: NASA/John Kraus"
+      ],
+      "key_points_hi": [
+        "नासा/जॉन क्रॉस नासा का आर्टेमिस III एसएलएस (स्पेस लॉन्च सिस्टम) रॉकेट इस दिसंबर में देखा गया है।",
+        "28, 2026, फ्लोरिडा में नासा के कैनेडी स्पेस सेंटर में कॉम्प्लेक्स 39बी लॉन्च करने के लिए वाहन असेंबली बिल्डिंग से बाहर निकलते समय इसके शॉर्ट स्टैक कॉन्फ़िगरेशन में फोटो।",
+        "रॉकेट के मुख्य चरण और जुड़वां ठोस रॉकेट बूस्टर से युक्त शॉर्ट स्टैक, पुन: डिज़ाइन किए गए प्रणोदक लोडिंग हार्डवेयर का मूल्यांकन करने के लिए एक टैंकिग परीक्षण से गुजरेगा...",
+        "आर्टेमिस III संचार के परीक्षण संस्करणों के साथ मिलन और डॉकिंग क्षमताओं का प्रदर्शन करने के लिए नासा के ओरियन अंतरिक्ष यान पर चार अंतरिक्ष यात्रियों को पृथ्वी की निचली कक्षा में भेजेगा..."
+      ],
+      "source_id": "nasa_news",
+      "source_name": "NASA Breaking News",
+      "official_source_url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "official_source_domain": "nasa.gov",
+      "region": "USA",
+      "category": "Science & Space",
+      "published_at": "2026-12-31T15:38:20+00:00",
+      "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
@@ -438,129 +948,127 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_9eef0d3e16a1",
-      "title": "New Year celebrations LIVE: India rings in 2027",
-      "title_hi": "नए साल का जश्न लाइव: भारत 2027 में बज रहा है",
-      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "id": "news_9c7551eb60cb",
+      "title": "Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt",
+      "title_hi": "जिन परिवारों में बाल विवाह का पता चला है, उनकी महिलाओं को सुभद्रा योजना के लिए विचार नहीं किया जाएगा; ओडिशा सरकार",
+      "summary": "Women and Child Development department Secretary Mrinalini Darswal stressed the need to adopt a zero-tolerance approach towards child marriage",
       "key_points": [
-        "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+        "Women and Child Development department Secretary Mrinalini Darswal stressed the need to adopt a zero-tolerance approach towards child marriage",
         "Key update under National.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "अधिकारियों के अनुसार, जम्मू-कश्मीर सरकार ने गुरेज़ में हिमस्खलन के मद्देनजर पूरे कश्मीर में निर्धारित सभी नए साल के जश्न के कार्यक्रम रद्द कर दिए हैं।",
+        "महिला एवं बाल विकास विभाग की सचिव मृणालिनी दर्सवाल ने बाल विवाह के प्रति शून्य-सहिष्णुता दृष्टिकोण अपनाने की आवश्यकता पर बल दिया",
         "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "the_hindu",
       "source_name": "The Hindu National",
-      "official_source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "official_source_url": "https://www.thehindu.com/news/national/odisha/women-from-families-where-child-marriage-is-detected-wont-be-considered-for-subhadra-scheme-odisha-govt/article71877365.ece",
       "official_source_domain": "thehindu.com",
       "region": "INDIA",
       "category": "National",
-      "published_at": "2026-12-31T18:30:05+00:00",
+      "published_at": "2026-12-31T19:41:11+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_37c83a28b15a",
-      "title": "Centre extends cotton import duty exemption by six months",
-      "title_hi": "केंद्र ने कपास पर आयात शुल्क में छूट छह महीने के लिए बढ़ा दी है",
-      "summary": "The 11% duty exemption was due to expire on December 31, 2026.",
+      "id": "news_7827ce112a03",
+      "title": "Coimbatore pumpset manufacturers to focus on international business",
+      "title_hi": "कोयंबटूर पंपसेट निर्माता अंतरराष्ट्रीय व्यापार पर ध्यान केंद्रित करेंगे",
+      "summary": "",
       "key_points": [
-        "The 11% duty exemption was due to expire on December 31, 2026.",
+        "Coimbatore pumpset manufacturers to focus on international business",
         "Key update under Business & Economy.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "11% शुल्क छूट 31 दिसंबर, 2026 को समाप्त होने वाली थी।",
+        "कोयंबटूर पंपसेट निर्माता अंतरराष्ट्रीय व्यापार पर ध्यान केंद्रित करेंगे",
         "व्यवसाय एवं अर्थव्यवस्था के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "the_hindu_biz",
       "source_name": "The Hindu Business",
-      "official_source_url": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
+      "official_source_url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-pumpset-manufacturers-to-focus-on-international-business/article71877196.ece",
       "official_source_domain": "thehindu.com",
       "region": "INDIA",
       "category": "Business & Economy",
-      "published_at": "2026-12-31T16:10:43+00:00",
+      "published_at": "2026-12-31T14:49:05+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_63367035fdb4",
-      "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
-      "title_hi": "इसरो ने 2027 में 14 लॉन्च की योजना बनाई है: मंत्री जितेंद्र सिंह",
-      "summary": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
+      "id": "news_ece8b2c061f2",
+      "title": "From Africa to Arunachal, local guardians rewrite rules for research",
+      "title_hi": "अफ्रीका से अरुणाचल तक, स्थानीय अभिभावक अनुसंधान के लिए नियम फिर से लिखते हैं",
+      "summary": "While the most recent controversy comes out of Africa, India is no stranger to violating tribal people’s knowledge",
       "key_points": [
-        "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
+        "While the most recent controversy comes out of Africa, India is no stranger to violating tribal people’s knowledge",
         "Key update under Science & Tech.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "मंत्री ने संसद में कहा, भारत की अंतरिक्ष अर्थव्यवस्था अब लगभग 9 अरब डॉलर की है और \"कोई व्यवधान नहीं हो रहा है\"।",
+        "जबकि सबसे ताज़ा विवाद अफ़्रीका से सामने आया है, भारत में जनजातीय लोगों के ज्ञान का उल्लंघन करना कोई नई बात नहीं है",
         "द हिंदू साइंस द्वारा विज्ञान और तकनीक के तहत रिपोर्ट की गई।",
         "पूर्ण विवरण और अपडेट के लिए कैप्शन में आधिकारिक स्रोत लिंक देखें।"
       ],
       "source_id": "the_hindu_sci",
       "source_name": "The Hindu Science",
-      "official_source_url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
+      "official_source_url": "https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece",
       "official_source_domain": "thehindu.com",
       "region": "INDIA",
       "category": "Science & Tech",
-      "published_at": "2026-12-30T11:23:03+00:00",
+      "published_at": "2026-12-29T04:07:27+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_78f10cba77a5",
-      "title": "‘We heard cries for help’: How neighbouring villagers discovered Gurez avalanche tragedy",
-      "title_hi": "'हमने मदद के लिए चीखें सुनीं': कैसे पड़ोसी ग्रामीणों को गुरेज़ हिमस्खलन त्रासदी का पता चला",
-      "summary": "A resident of Hussangam first alerted Bandipora authorities after trekking through snow to reach mobile connectivity on Thursday. The December 27 avalanche buried residents in six houses at Gund Gul Sheikh, killing 31 people and leaving 25 missing. Neighbours heard cries for help after weather cleared, then crossed a river and found survivors attempting to recover bodies.",
+      "id": "news_2080fdbea1ee",
+      "title": "Raising faculty age limit won't hit young doctors' careers: Officials",
+      "title_hi": "संकाय आयु सीमा बढ़ाने से युवा डॉक्टरों के करियर पर असर नहीं पड़ेगा: अधिकारी",
+      "summary": "",
       "key_points": [
-        "A resident of Hussangam first alerted Bandipora authorities after trekking through snow to reach mobile connectivity on Thursday.",
-        "The December 27 avalanche buried residents in six houses at Gund Gul Sheikh, killing 31 people and leaving 25 missing.",
-        "Neighbours heard cries for help after weather cleared, then crossed a river and found survivors attempting to recover bodies.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "हुसंगम के एक निवासी ने गुरुवार को मोबाइल कनेक्टिविटी तक पहुंचने के लिए बर्फ के बीच ट्रैकिंग के बाद सबसे पहले बांदीपोरा अधिकारियों को सतर्क किया।",
-        "27 दिसंबर को हुए हिमस्खलन में गुंड गुल शेख में छह घरों के निवासी दब गए, जिससे 31 लोगों की मौत हो गई और 25 लापता हो गए।",
-        "मौसम साफ़ होने के बाद पड़ोसियों ने मदद के लिए चीखें सुनीं, फिर एक नदी पार की और जीवित बचे लोगों को शव निकालने का प्रयास करते हुए पाया।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "toi_india",
-      "source_name": "Times of India",
-      "official_source_url": "https://timesofindia.indiatimes.com/india/we-heard-cries-for-help-how-neighbouring-villagers-discovered-gurez-avalanche-tragedy/articleshow/137207527.cms",
-      "official_source_domain": "timesofindia.indiatimes.com",
-      "region": "INDIA",
-      "category": "National",
-      "published_at": "2026-12-31T17:40:33+00:00",
-      "image_url": "https://static.toiimg.com/photo/msid-137207730,imgsize-64554.cms",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_558cb2f41edf",
-      "title": "\"High-Danger\" Avalanche Warning Issued For 12 Districts In J&K",
-      "title_hi": "जम्मू-कश्मीर के 12 जिलों के लिए \"उच्च-खतरे\" हिमस्खलन की चेतावनी जारी की गई",
-      "summary": "According to officials, a \"high-danger\" avalanche is likely to unleash above 2,200 metres in the Valley's Bandipora, Baramulla, Ganderbal, and Kupwara in the next 24 hours.",
-      "key_points": [
-        "According to officials, a \"high-danger\" avalanche is likely to unleash above 2,200 metres in the Valley's Bandipora, Baramulla, Ganderbal, and Kupwara in the next 24 h...",
+        "Raising faculty age limit won't hit young doctors' careers: Officials",
         "Key update under National.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "अधिकारियों के अनुसार, अगले 24 घंटों में घाटी के बांदीपोरा, बारामूला, गांदरबल और कुपवाड़ा में 2,200 मीटर से ऊपर \"उच्च-खतरा\" हिमस्खलन होने की संभावना है...",
+        "संकाय आयु सीमा बढ़ाने से युवा डॉक्टरों के करियर पर असर नहीं पड़ेगा: अधिकारी",
+        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+      ],
+      "source_id": "toi_india",
+      "source_name": "Times of India",
+      "official_source_url": "https://timesofindia.indiatimes.com/india/raising-faculty-age-limit-wont-hit-young-doctors-careers-officials/articleshow/137210047.cms",
+      "official_source_domain": "timesofindia.indiatimes.com",
+      "region": "INDIA",
+      "category": "National",
+      "published_at": "2026-12-31T20:12:22+00:00",
+      "image_url": "https://static.toiimg.com/photo/msid-137210080,imgsize-1810987.cms",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_192e86568357",
+      "title": "JNU Student Murder Case: Accused Roommate Sent To 14-Day Judicial Custody",
+      "title_hi": "जेएनयू छात्र हत्याकांड: आरोपी रूममेट को 14 दिन की न्यायिक हिरासत में भेजा गया",
+      "summary": "He filed an application seeking 14 days of judicial custody for the accused.After considering the application, the court remanded Amgothu Narendhar to judicial custody.",
+      "key_points": [
+        "He filed an application seeking 14 days of judicial custody for the accused.After considering the application, the court remanded Amgothu Narendhar to judicial custody.",
+        "Key update under National.",
+        "Stay updated with Daily News Patrika for further developments."
+      ],
+      "key_points_hi": [
+        "उन्होंने आरोपी के लिए 14 दिनों की न्यायिक हिरासत की मांग करते हुए एक आवेदन दायर किया। आवेदन पर विचार करने के बाद, अदालत ने अमगोथु नरेंद्र को न्यायिक हिरासत में भेज दिया।",
         "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "ndtv_india",
       "source_name": "NDTV India",
-      "official_source_url": "https://www.ndtv.com/india-news/high-danger-avalanche-warning-issued-for-12-districts-in-j-k-12536213#publisher=newsstand",
+      "official_source_url": "https://www.ndtv.com/india-news/jnu-murder-case-court-sends-accused-to-judicial-custody-in-b-tech-student-ravi-teja-murder-case-12536325#publisher=newsstand",
       "official_source_domain": "ndtv.com",
       "region": "INDIA",
       "category": "National",
-      "published_at": "2026-12-31T17:42:28+00:00",
+      "published_at": "2026-12-31T19:06:47+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
@@ -640,185 +1148,190 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_a7671373ae9e",
-      "title": "The 'quiet' Indian films that made a mark in 2026",
-      "title_hi": "2026 में धूम मचाने वाली 'शांत' भारतीय फिल्में",
-      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "id": "news_a9ffc5b9c7c5",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "title_hi": "भारत के सबसे बड़े कॉर्पोरेट झगड़े जो 2026 में सार्वजनिक हुए",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
       "key_points": [
-        "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+        "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
         "Key update under India.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "भारतीय सिनेमा में इस साल कई छोटी फिल्मों ने अप्रत्याशित तरीके से दर्शकों का दिल जीता।",
-        "भारत के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        "भारत के दो सबसे सम्मानित समूह, टाटा और टीवीएस समूह, अच्छी तरह से प्रचारित बोर्डरूम विवादों से निपट रहे हैं।",
+        "बीबीसी न्यूज़ इंडिया द्वारा भारत के अंतर्गत रिपोर्ट की गई।",
+        "पूर्ण विवरण और अपडेट के लिए कैप्शन में आधिकारिक स्रोत लिंक देखें।"
       ],
       "source_id": "bbc_india",
       "source_name": "BBC News India",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
       "official_source_domain": "bbc.co.uk",
       "region": "INDIA",
       "category": "India",
-      "published_at": "2026-12-30T23:17:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png",
+      "published_at": "2026-12-30T01:40:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_1a3825b6ba0e",
-      "title": "पाकिस्तानी एक्टर के साथ नज़र आईं नीतू कपूर तो हुआ विवाद, आलोचक बोले, 'इन्हें बॉयकॉट करो'",
-      "title_hi": "पाकिस्तानी एक्टर के साथ नज़र आईं नीतू कपूर तो हुआ विवाद, आलोचक बोले, 'इन्हें बॉयकॉट करो'",
-      "summary": "सोशल मीडिया पर एक वीडियो वायरल हो रहा है, जिसमें अभिनेत्री नीतू कपूर समेत कुछ भारतीय सेलेब्स एक कार्यक्रम में पाकिस्तानी गायक राहत फ़तेह अली ख़ान की लाइव परफ़ॉर्मेंस में दिखाई दे रहे हैं.",
+      "id": "news_a7929a48137c",
+      "title": "टॉक्सिक रिश्ते आपकी उम्र घटा सकते हैं, ख़ुद को कैसे बचाएं",
+      "title_hi": "टॉक्सिक रिश्ते आपकी उम्र घटा सकते हैं, ख़ुद को कैसे बचाएं",
+      "summary": "आपकी ज़िंदगी में मौजूद हर टॉक्सिक व्यक्ति आपकी उम्र पर असर डालता है. ऐसे संबंधों से होने वाले असर से बचने के लिए आपको समय रहते इन बातों पर ध्यान देना चाहिए.",
       "key_points": [
-        "सोशल मीडिया पर एक वीडियो वायरल हो रहा है, जिसमें अभिनेत्री नीतू कपूर समेत कुछ भारतीय सेलेब्स एक कार्यक्रम में पाकिस्तानी गायक राहत फ़तेह अली ख़ान की लाइव परफ़ॉर्मेंस म...",
+        "आपकी ज़िंदगी में मौजूद हर टॉक्सिक व्यक्ति आपकी उम्र पर असर डालता है.",
+        "ऐसे संबंधों से होने वाले असर से बचने के लिए आपको समय रहते इन बातों पर ध्यान देना चाहिए.",
         "Key update under Hindi News.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "सोशल मीडिया पर एक वीडियो वायरल हो रहा है, जिसमें अभिनेत्री नीतू कपूर समेत कुछ भारतीय सेलेब्स एक कार्यक्रम में पाकिस्तानी गायक राहत फ़तेह अली ख़ान की लाइव परफ़ॉर्मेंस म...",
+        "आपकी ज़िंदगी में मौजूद हर टॉक्सिक व्यक्ति आपकी उम्र पर असर डालता है.",
+        "ऐसे संबंधों से होने वाले असर से बचने के लिए आपको समय रहते इन बातों पर ध्यान देना चाहिए.",
         "Key update under Hindi News.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "source_id": "bbc_hindi",
       "source_name": "BBC Hindi (हिंदी)",
-      "official_source_url": "https://www.bbc.com/hindi/articles/c6kgg2ylxe9lo?at_medium=RSS&at_campaign=rss",
+      "official_source_url": "https://www.bbc.com/hindi/articles/cm622jr53xe2o?at_medium=RSS&at_campaign=rss",
       "official_source_domain": "bbc.com",
       "region": "INDIA",
       "category": "Hindi News",
-      "published_at": "2026-12-31T13:51:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fd52/live/6f808520-0521-11f2-8926-5b8e201ee494.jpg",
+      "published_at": "2026-12-31T13:03:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9803/live/f185af10-0458-11f2-857b-116d6e26972c.jpg",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_16bfa5959451",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "title_hi": "अभिनेता ने ग्रैंड थेफ्ट ऑटो 6 के किरदार के खुद से मिलते जुलते होने पर मुकदमा दायर किया",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "id": "news_05f6c95d822e",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title_hi": "रूस और यूक्रेन ने नए साल के युद्धविराम के तहत सैकड़ों और कैदियों की अदला-बदली की",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
       "key_points": [
-        "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-        "Key update under World.",
+        "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+        "The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people.",
+        "Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "जॉर्ज एंथोनी रिचर्डसन का कहना है कि बूबी इके की छवियां \"काफ़ी हद तक\" उनकी अपनी समानता के समान हैं।",
+        "मेयर ने कहा कि 48 घंटे के संघर्ष विराम के पहले दिन यूक्रेन के शहर खार्किव में एक रूसी ड्रोन द्वारा एक किशोर की मौत हो गई।",
         "विश्व के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "bbc_world",
       "source_name": "BBC News World",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "official_source_domain": "bbc.co.uk",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T17:09:13+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
+      "published_at": "2026-12-31T20:15:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_abf8ad1c5322",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "title_hi": "वूलवर्थ्स का कहना है कि साइबर हमले में ऑस्ट्रेलियाई सुपरमार्केट की दिग्गज कंपनी को 647 मिलियन डॉलर का नुकसान हुआ",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "id": "news_ed4e30c94700",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "title_hi": "स्नैपचैट मालिक अमेरिकी बाल सुरक्षा समझौते में $500 मिलियन तक का भुगतान करने के लिए सहमत है",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
       "key_points": [
-        "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+        "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
         "Key update under Technology.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "हैकर्स द्वारा उसके सिस्टम तक पहुंच हासिल करने के बाद रिटेलर ने इस महीने की शुरुआत में अपनी वेबसाइट बंद कर दी।",
+        "फर्म ने कहा कि वह कुछ अमेरिकी राज्यों में किशोरों के लिए दैनिक स्क्रीन-टाइम सीमा जैसी सुविधाएं पेश करेगी।",
         "प्रौद्योगिकी के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "bbc_tech",
       "source_name": "BBC Technology",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "official_source_domain": "bbc.co.uk",
       "region": "WORLDWIDE",
       "category": "Technology",
-      "published_at": "2026-12-31T01:52:39+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "published_at": "2026-12-30T18:02:06+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_e3c1288a588e",
-      "title": "New Year celebrations LIVE: World rings in 2027",
-      "title_hi": "नए साल का जश्न लाइव: 2027 में दुनिया गूंजेगी",
-      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "id": "news_c97fb61f2a7c",
+      "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+      "title_hi": "पाकिस्तान में सुरक्षा अभियानों में 23 सैनिक मारे गए, 45 आतंकवादी मारे गए: सेना",
+      "summary": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
       "key_points": [
-        "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+        "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
         "Key update under International.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "अधिकारियों के अनुसार, जम्मू-कश्मीर सरकार ने गुरेज़ में हिमस्खलन के मद्देनजर पूरे कश्मीर में निर्धारित सभी नए साल के जश्न के कार्यक्रम रद्द कर दिए हैं।",
+        "इसमें कहा गया कि भीषण झड़प के दौरान जवाबी कार्रवाई में बलों ने कुल 23 आतंकवादियों को मार गिराया",
         "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "the_hindu_intl",
       "source_name": "The Hindu World",
-      "official_source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "official_source_url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
       "official_source_domain": "thehindu.com",
       "region": "WORLDWIDE",
       "category": "International",
-      "published_at": "2026-12-31T17:31:45+00:00",
+      "published_at": "2026-12-31T17:43:44+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_64a24abd413d",
-      "title": "DNA match helps Canberra woman identify her biological father after six decades",
-      "title_hi": "डीएनए मैच से कैनबरा की महिला को छह दशकों के बाद अपने जैविक पिता की पहचान करने में मदद मिली",
-      "summary": "",
+      "id": "news_c4311042380c",
+      "title": "Snakebite Warning Issued: Ambulance Victoria reports 56% rise; residents urged to avoid handling snakes",
+      "title_hi": "सर्पदंश की चेतावनी जारी: एम्बुलेंस विक्टोरिया ने 56% वृद्धि की रिपोर्ट दी; निवासियों से सांपों से निपटने से बचने का आग्रह किया गया",
+      "summary": "Victorian farmer Russell Miller was bitten twice by a tiger snake while trying to remove it from his chicken shed. After delaying treatment, he grew dizzy, blacked out while driving and crashed into a tree near home. A neighbour called emergency services, and a medical student gave first aid. Miller was airlifted and received antivenom on the way to hospital, later making a substantial recovery.",
       "key_points": [
-        "DNA match helps Canberra woman identify her biological father after six decades",
-        "Key update under World.",
-        "Stay updated with Daily News Patrika for further developments."
+        "Victorian farmer Russell Miller was bitten twice by a tiger snake while trying to remove it from his chicken shed.",
+        "After delaying treatment, he grew dizzy, blacked out while driving and crashed into a tree near home.",
+        "A neighbour called emergency services, and a medical student gave first aid.",
+        "Miller was airlifted and received antivenom on the way to hospital, later making a substantial recovery."
       ],
       "key_points_hi": [
-        "डीएनए मैच से कैनबरा की महिला को छह दशकों के बाद अपने जैविक पिता की पहचान करने में मदद मिली",
-        "विश्व के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        "विक्टोरियन किसान रसेल मिलर को अपने चिकन शेड से बाघ सांप को निकालने की कोशिश करते समय दो बार काट लिया गया था।",
+        "उपचार में देरी के बाद, उसे चक्कर आने लगे, गाड़ी चलाते समय वह बेहोश हो गया और घर के पास एक पेड़ से टकरा गया।",
+        "एक पड़ोसी ने आपातकालीन सेवाओं को बुलाया, और एक मेडिकल छात्र ने प्राथमिक उपचार दिया।",
+        "मिलर को हवाई मार्ग से ले जाया गया और अस्पताल ले जाते समय उन्हें विष रोधी दवा दी गई, जिससे बाद में उनकी हालत में काफी सुधार हुआ।"
       ],
       "source_id": "toi_world",
       "source_name": "Times of India World",
-      "official_source_url": "https://timesofindia.indiatimes.com/world/australia/a-canberra-woman-was-adopted-soon-after-birth-in-1963-and-grew-up-with-the-wrong-man-listed-as-her-father-more-than-60-years-later-an-ancestrydna-match-with-a-half-brother-helped-her-identify-her-biological-father-and-correct-her-birth-record/articleshow/137194681.cms",
+      "official_source_url": "https://timesofindia.indiatimes.com/world/australia/australian-man-was-bitten-twice-by-a-tiger-snake-in-his-chicken-shed-put-the-snake-in-his-car-to-move-it-and-blacked-out-at-the-wheel-and-rescuers-later-noticed-a-bag-from-the-crash-had-begun-to-move/articleshow/137131712.cms",
       "official_source_domain": "timesofindia.indiatimes.com",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T18:22:00+00:00",
-      "image_url": "https://static.toiimg.com/photo/msid-137194737,imgsize-1446905.cms",
+      "published_at": "2026-12-31T19:28:00+00:00",
+      "image_url": "https://static.toiimg.com/photo/msid-137131863,imgsize-1057094.cms",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_b3cc886bde95",
-      "title": "Cuba deploys military vehicle in Havana after US strike",
-      "title_hi": "अमेरिकी हमले के बाद क्यूबा ने हवाना में सैन्य वाहन तैनात किया",
-      "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+      "id": "news_fad7fda66ebb",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "title_hi": "नए ड्रोन हमले के बाद कोलंबियाई राष्ट्रपति ने 'तीव्र आक्रमण' की चेतावनी दी",
+      "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
       "key_points": [
-        "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+        "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
         "Key update under World.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "नौसैनिक शिपयार्ड पर अमेरिकी हमले के बाद हवाना के रिवोल्यूशन स्क्वायर में क्यूबा के सैनिकों और एक बख्तरबंद वाहन को देखा गया।",
+        "राष्ट्रपति एबेलार्डो डे ला एस्प्रिएला ने कहा कि एफएआरसी स्प्लिंटर समूह से जुड़े एक सशस्त्र गुट ने दो सैनिकों की हत्या कर दी।",
         "विश्व के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "al_jazeera",
       "source_name": "Al Jazeera English",
-      "official_source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+      "official_source_url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
       "official_source_domain": "aljazeera.com",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T18:16:35+00:00",
+      "published_at": "2026-12-31T20:34:16+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_2d7c404c131b",
-      "title": "One million brave the rain for Sydney’s New Year celebrations",
-      "title_hi": "सिडनी के नए साल के जश्न के लिए दस लाख लोगों ने बारिश का सामना किया",
-      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some grim weather to gather around Sydney Harbour to celebrate the New Year and see the traditional fireworks display. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
+      "id": "news_c9649599ad24",
+      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+      "title_hi": "सिडनी में नए साल का जश्न मनाने के लिए भारी भीड़ बारिश का सामना कर रही थी, क्योंकि पुलिस अधिकारी अवैध आतिशबाजी की चपेट में आ गया",
+      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to celebrate the new year and watch the traditional fireworks display, while a police officer was injured during festivities in the city’s west. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
       "key_points": [
         "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking...",
         "A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations.",
@@ -827,7 +1340,7 @@
       ],
       "key_points_hi": [
         "गंभीर मौसम के बावजूद भीड़ ने 2027 की शुरुआत का स्वागत किया, जबकि 500,000 लोग मेलबर्न में जमा हुए और आतिशबाज़ी बनाने की विद्या ने अन्य राजधानियों में भी भीड़ का मनोरंजन किया... हमारी ब्रेकिंग प्राप्त करें...",
-        "ऑस्ट्रेलिया भर के अन्य कस्बों और शहरों ने अपने-अपने उत्सवों के साथ 2027 की शुरुआत को चिह्नित करते हुए हार्बर ब्रिज को एक चमकदार रोशनी से जगमगा दिया।",
+        "ऑस्ट्रेलिया भर के अन्य कस्बों और शहरों ने अपने स्वयं के उत्सवों के साथ 2027 की शुरुआत को चिह्नित करते हुए हार्बर ब्रिज को एक चमकदार रोशनी से जगमगा दिया।",
         "विश्व के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
@@ -837,33 +1350,61 @@
       "official_source_domain": "theguardian.com",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T17:28:39+00:00",
+      "published_at": "2026-12-31T19:04:51+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_0cb9d7d9b0f4",
-      "title": "Gaza farmers slowly return to damaged fields",
-      "title_hi": "गाजा के किसान धीरे-धीरे क्षतिग्रस्त खेतों की ओर लौट रहे हैं",
-      "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
+      "id": "news_670ec462ee82",
+      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "title_hi": "महासभा ने 2027 के लिए 3.39 बिलियन डॉलर का छोटा बजट अपनाया",
+      "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late nights and “gruelling negotiations”.",
       "key_points": [
-        "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during...",
+        "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget...",
         "Key update under Global Affairs.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "गाजा पट्टी में कृषि बुनियादी ढांचे के व्यापक विनाश के बावजूद किसान धीरे-धीरे क्षतिग्रस्त फसल भूमि के छोटे क्षेत्रों को उत्पादन में वापस ला रहे हैं...",
+        "निरंतर सुधार प्रयासों और वित्तीय बाधाओं के बीच, संयुक्त राष्ट्र महासभा ने बुधवार देर रात अपने बजट के बाद 2027 के लिए 3.39 बिलियन डॉलर का छोटा बजट अपनाया...",
         "वैश्विक मामलों के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "un_news",
       "source_name": "United Nations News",
-      "official_source_url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "official_source_url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
       "official_source_domain": "news.un.org",
       "region": "GLOBAL",
       "category": "Global Affairs",
       "published_at": "2026-12-31T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/31-12-2026_FAO_Gaza_Farmer_Support_Cabbage.jpg/image560x340cropped.jpg",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-01.jpg/image560x340cropped.jpg",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_df8459049a2c",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "title_hi": "एपीओडी: 2026 दिसंबर 31 - लॉन्च का एक वर्ष",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year of Launches Explanation: Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more . In contrast, today’s featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando , Florida , USA . There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the photographer had to create a clever setup that protected the equipment from the weather and automatically checked the launch schedule. The foreground view shows Lake Eola , looking toward the Space Coast launch pads, a little over 80 km away. Many of these launches carried communications satellites into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a happy New Year ! Tomorrow’s picture: the southern sky Date December 31, 2026 Credit & Copyright Steven Madow Authors & editors: Cecilia Chirenti, Robert Nemiroff, Jerry Bonnell, Keighley Rockcliffe A service of: ASD at NASA / GSFC , NASA Science Activation & Michigan Tech. U. Random APOD Generator Yesterday’s Image APOD: 2026 December 30 – Geminids Above the Road to a New Year Tomorrow’s Image",
+      "key_points": [
+        "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Disco...",
+        "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+        "A Year of Launches Explanation: Tonight there will be celebrations and fireworks shows in many parts of the world.",
+        "A professional display may typically have tens to hundreds of fireworks per minute, or more .",
+        "In contrast, today’s featured image presents a much slower display."
+      ],
+      "key_points_hi": [
+        "एपीओडी विज्ञान एपीओडी एपीओडी: 2026 दिसंबर 31 - ए... आज का एपीओडी पुरालेख सबमिशन खोजें एपीओडी कैलेंडर आरएसएस शिक्षा के बारे में चर्चा एपीओडी खगोल विज्ञान दिन की तस्वीर डिस्को...",
+        "प्रत्येक दिन हमारे आकर्षक ब्रह्मांड की एक अलग छवि या तस्वीर को एक पेशेवर खगोलशास्त्री द्वारा लिखित संक्षिप्त विवरण के साथ प्रदर्शित किया जाता है।",
+        "लॉन्च का एक वर्ष स्पष्टीकरण: आज रात दुनिया के कई हिस्सों में उत्सव और आतिशबाजी कार्यक्रम होंगे।",
+        "एक पेशेवर प्रदर्शन में आम तौर पर प्रति मिनट दसियों से सैकड़ों आतिशबाज़ी या उससे अधिक हो सकती हैं।"
+      ],
+      "source_id": "nasa_news",
+      "source_name": "NASA Breaking News",
+      "official_source_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "official_source_domain": "science.nasa.gov",
+      "region": "USA",
+      "category": "Science & Space",
+      "published_at": "2026-12-31T05:05:00+00:00",
+      "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
@@ -892,127 +1433,131 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_6971617e79d8",
-      "title": "Leopard cub rescued from stray dog attack in Sri Sathya Sai district",
-      "title_hi": "श्री सत्य साईं जिले में तेंदुए के शावक को आवारा कुत्तों के हमले से बचाया गया",
-      "summary": "Forest department says veterinary examination confirmed that the cub was healthy and stable; deploy beat officer and an assistant in the surroundings of the farmland anticipating the arrival of its mother",
+      "id": "news_3fce047faf70",
+      "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+      "title_hi": "पी.सी. मोदी ने राज्यसभा महासचिव का पद छोड़ा",
+      "summary": "The former Indian Revenue Service officer held the post of Secretary General from November 2021",
       "key_points": [
-        "Forest department says veterinary examination confirmed that the cub was healthy and stable; deploy beat officer and an assistant in the surroundings of the farmland a...",
+        "The former Indian Revenue Service officer held the post of Secretary General from November 2021",
         "Key update under National.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "वन विभाग का कहना है कि पशु चिकित्सा परीक्षण से पुष्टि हुई है कि शावक स्वस्थ और स्थिर था; खेत के आसपास बीट अधिकारी और एक सहायक को तैनात करें...",
+        "पूर्व भारतीय राजस्व सेवा अधिकारी ने नवंबर 2021 से महासचिव का पद संभाला था",
         "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "the_hindu",
       "source_name": "The Hindu National",
-      "official_source_url": "https://www.thehindu.com/news/national/andhra-pradesh/leopard-cub-rescued-from-stray-dog-attack-in-sri-sathya-sai-district/article71876720.ece",
+      "official_source_url": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
       "official_source_domain": "thehindu.com",
       "region": "INDIA",
       "category": "National",
-      "published_at": "2026-12-31T18:28:16+00:00",
+      "published_at": "2026-12-31T19:33:34+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_7827ce112a03",
-      "title": "Coimbatore pumpset manufacturers to focus on international business",
-      "title_hi": "कोयंबटूर पंपसेट निर्माता अंतरराष्ट्रीय व्यापार पर ध्यान केंद्रित करेंगे",
-      "summary": "",
+      "id": "news_4d28b78d6984",
+      "title": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
+      "title_hi": "पेट्रोनेट एलएनजी ने आईओसीएल, बीपीसीएल और गेल को आपूर्ति के लिए अप्रत्याशित घटना की घोषणा की",
+      "summary": "Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier.",
       "key_points": [
-        "Coimbatore pumpset manufacturers to focus on international business",
+        "Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier.",
         "Key update under Business & Economy.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "कोयंबटूर पंपसेट निर्माता अंतरराष्ट्रीय व्यापार पर ध्यान केंद्रित करेंगे",
+        "संघर्ष से पहले, कतर पारंपरिक रूप से भारत का सबसे बड़ा और सबसे विश्वसनीय एलएनजी आपूर्तिकर्ता था।",
         "व्यवसाय एवं अर्थव्यवस्था के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "the_hindu_biz",
       "source_name": "The Hindu Business",
-      "official_source_url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-pumpset-manufacturers-to-focus-on-international-business/article71877196.ece",
+      "official_source_url": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
       "official_source_domain": "thehindu.com",
       "region": "INDIA",
       "category": "Business & Economy",
-      "published_at": "2026-12-31T14:49:05+00:00",
+      "published_at": "2026-12-31T14:25:25+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_ece8b2c061f2",
-      "title": "From Africa to Arunachal, local guardians rewrite rules for research",
-      "title_hi": "अफ्रीका से अरुणाचल तक, स्थानीय अभिभावक अनुसंधान के लिए नियम फिर से लिखते हैं",
-      "summary": "While the most recent controversy comes out of Africa, India is no stranger to violating tribal people’s knowledge",
+      "id": "news_dd86b2ba9192",
+      "title": "In 2026, India’s space economy fell out of step with the space programme",
+      "title_hi": "2026 में, भारत की अंतरिक्ष अर्थव्यवस्था अंतरिक्ष कार्यक्रम के साथ तालमेल से बाहर हो गई",
+      "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
       "key_points": [
-        "While the most recent controversy comes out of Africa, India is no stranger to violating tribal people’s knowledge",
+        "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development.",
+        "However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
         "Key update under Science & Tech.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "जबकि सबसे ताज़ा विवाद अफ़्रीका से सामने आया है, भारत में जनजातीय लोगों के ज्ञान का उल्लंघन करना कोई नई बात नहीं है",
+        "भारत में भारतीय अंतरिक्ष कार्यक्रम ऐतिहासिक रूप से वैज्ञानिक और सामाजिक आर्थिक विकास का एक साधन रहा है।",
+        "हालाँकि, इस वर्ष कम से कम चार संकेत उभरे हैं कि भले ही अंतरिक्ष अर्थव्यवस्था बढ़ती है, लेकिन अब ऐसा नहीं है कि अंतरिक्ष कार्यक्रम भी आगे बढ़ता है।",
         "द हिंदू साइंस द्वारा विज्ञान और तकनीक के तहत रिपोर्ट की गई।",
         "पूर्ण विवरण और अपडेट के लिए कैप्शन में आधिकारिक स्रोत लिंक देखें।"
       ],
       "source_id": "the_hindu_sci",
       "source_name": "The Hindu Science",
-      "official_source_url": "https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece",
+      "official_source_url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
       "official_source_domain": "thehindu.com",
       "region": "INDIA",
       "category": "Science & Tech",
-      "published_at": "2026-12-29T04:07:27+00:00",
+      "published_at": "2026-12-29T03:14:49+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_00c37cf1dfa9",
-      "title": "Rajnath becomes India’s longest-serving defence minister, breaks Antony’s record",
-      "title_hi": "राजनाथ बने भारत के सबसे लंबे समय तक सेवा करने वाले रक्षा मंत्री, एंटनी का रिकॉर्ड तोड़ा",
-      "summary": "His tenure’s key achievements are military’s structural reforms, Atmanirbharta and modernisation push, and rise in defence exports.",
+      "id": "news_9748a959f8a9",
+      "title": "31 dead as December 27 avalanche buries Gurez village along LoC, J&K-Ladakh snow toll 60",
+      "title_hi": "27 दिसंबर को एलओसी के पास गुरेज गांव के हिमस्खलन में दबने से 31 लोगों की मौत, जम्मू-कश्मीर-लद्दाख में बर्फबारी से मरने वालों की संख्या 60 हुई",
+      "summary": "At least 60 people died in avalanche and snow-related incidents across Jammu and Kashmir and Ladakh since December 26. In north Kashmir’s Gurez valley, 31 bodies were recovered after an avalanche buried Gund Gul Sheikh village on December 27, while 25 remained missing. Rescue operations continued amid heavy snowfall, communication blackouts and sub-zero temperatures.",
       "key_points": [
-        "His tenure’s key achievements are military’s structural reforms, Atmanirbharta and modernisation push, and rise in defence exports.",
-        "Key update under National.",
+        "At least 60 people died in avalanche and snow-related incidents across Jammu and Kashmir and Ladakh since December 26.",
+        "In north Kashmir’s Gurez valley, 31 bodies were recovered after an avalanche buried Gund Gul Sheikh village on December 27, while 25 remained missing.",
+        "Rescue operations continued amid heavy snowfall, communication blackouts and sub-zero temperatures.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "उनके कार्यकाल की प्रमुख उपलब्धियाँ सेना के संरचनात्मक सुधार, आत्मानिर्भरता और आधुनिकीकरण और रक्षा निर्यात में वृद्धि हैं।",
-        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+        "26 दिसंबर के बाद से जम्मू-कश्मीर और लद्दाख में हिमस्खलन और बर्फबारी से संबंधित घटनाओं में कम से कम 60 लोगों की मौत हो गई।",
+        "उत्तरी कश्मीर की गुरेज़ घाटी में, 27 दिसंबर को गुंड गुल शेख गांव के हिमस्खलन में दब जाने के बाद 31 शव बरामद किए गए, जबकि 25 लापता हैं।",
+        "भारी बर्फबारी, संचार ब्लैकआउट और शून्य से नीचे तापमान के बीच बचाव अभियान जारी रहा।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "toi_india",
       "source_name": "Times of India",
-      "official_source_url": "https://timesofindia.indiatimes.com/india/rajnath-becomes-indias-longest-serving-defence-minister-breaks-antonys-record/articleshow/137207637.cms",
+      "official_source_url": "https://timesofindia.indiatimes.com/india/31-dead-as-december-27-avalanche-buries-gurez-village-along-loc-jk-ladakh-snow-toll-60/articleshow/137209517.cms",
       "official_source_domain": "timesofindia.indiatimes.com",
       "region": "INDIA",
       "category": "National",
-      "published_at": "2026-12-31T17:40:01+00:00",
-      "image_url": "https://static.toiimg.com/photo/msid-137207703,imgsize-50198.cms",
+      "published_at": "2026-12-31T19:09:24+00:00",
+      "image_url": "https://static.toiimg.com/photo/msid-137209565,imgsize-992223.cms",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_d807dc787cde",
-      "title": "Daman MP's New Year's Eve Offer To Drunk Drivers: 600 Beds And Lemonade",
-      "title_hi": "दमन सांसद का नए साल की पूर्वसंध्या पर नशे में धुत्त ड्राइवरों को ऑफर: 600 बिस्तर और नींबू पानी",
-      "summary": "Daman, long drawn to its Portuguese-era heritage and coastal nightlife, sees a sharp surge in visitors around Christmas and December 31.",
+      "id": "news_327a0ba7cc6d",
+      "title": "No OTP, 24 Transactions: Rs 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud",
+      "title_hi": "कोई ओटीपी नहीं, 24 लेनदेन: साइबर धोखाधड़ी में बंधन बैंक खाते से 8.13 करोड़ रुपये चोरी",
+      "summary": "Cybercriminals have allegedly siphoned off Rs 8.13 crore from the bank accounts of the Graphic Era Educational Society, which operates private universities and other educational institutions in Dehradun.",
       "key_points": [
-        "Daman, long drawn to its Portuguese-era heritage and coastal nightlife, sees a sharp surge in visitors around Christmas and December 31.",
+        "Cybercriminals have allegedly siphoned off Rs 8.13 crore from the bank accounts of the Graphic Era Educational Society, which operates private universities and other e...",
         "Key update under National.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "लंबे समय से पुर्तगाली युग की विरासत और तटीय रात्रिजीवन के प्रति आकर्षित दमन में क्रिसमस और 31 दिसंबर के आसपास पर्यटकों की संख्या में भारी वृद्धि देखी जाती है।",
+        "साइबर अपराधियों ने निजी विश्वविद्यालयों और अन्य ई-कॉमर्स कंपनियों का संचालन करने वाली ग्राफिक एरा एजुकेशनल सोसाइटी के बैंक खातों से कथित तौर पर 8.13 करोड़ रुपये निकाल लिए हैं।",
         "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "ndtv_india",
       "source_name": "NDTV India",
-      "official_source_url": "https://www.ndtv.com/india-news/daman-mps-new-years-eve-offer-to-drunk-drivers-600-beds-and-lemonade-12535760#publisher=newsstand",
+      "official_source_url": "https://www.ndtv.com/india-news/no-otp-24-transactions-rs-8-13-crore-stolen-from-bandhan-bank-account-in-cyberfraud-12536270#publisher=newsstand",
       "official_source_domain": "ndtv.com",
       "region": "INDIA",
       "category": "National",
-      "published_at": "2026-12-31T17:26:06+00:00",
+      "published_at": "2026-12-31T18:12:32+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
@@ -1096,468 +1641,6 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_a9ffc5b9c7c5",
-      "title": "India's biggest corporate feuds that went public in 2026",
-      "title_hi": "भारत के सबसे बड़े कॉर्पोरेट झगड़े जो 2026 में सार्वजनिक हुए",
-      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-      "key_points": [
-        "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-        "Key update under India.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "भारत के दो सबसे सम्मानित समूह, टाटा और टीवीएस समूह, अच्छी तरह से प्रचारित बोर्डरूम विवादों से निपट रहे हैं।",
-        "बीबीसी न्यूज़ इंडिया द्वारा भारत के अंतर्गत रिपोर्ट की गई।",
-        "पूर्ण विवरण और अपडेट के लिए कैप्शन में आधिकारिक स्रोत लिंक देखें।"
-      ],
-      "source_id": "bbc_india",
-      "source_name": "BBC News India",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "official_source_domain": "bbc.co.uk",
-      "region": "INDIA",
-      "category": "India",
-      "published_at": "2026-12-30T01:40:10+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_a7929a48137c",
-      "title": "टॉक्सिक रिश्ते आपकी उम्र घटा सकते हैं, ख़ुद को कैसे बचाएं",
-      "title_hi": "टॉक्सिक रिश्ते आपकी उम्र घटा सकते हैं, ख़ुद को कैसे बचाएं",
-      "summary": "आपकी ज़िंदगी में मौजूद हर टॉक्सिक व्यक्ति आपकी उम्र पर असर डालता है. ऐसे संबंधों से होने वाले असर से बचने के लिए आपको समय रहते इन बातों पर ध्यान देना चाहिए.",
-      "key_points": [
-        "आपकी ज़िंदगी में मौजूद हर टॉक्सिक व्यक्ति आपकी उम्र पर असर डालता है.",
-        "ऐसे संबंधों से होने वाले असर से बचने के लिए आपको समय रहते इन बातों पर ध्यान देना चाहिए.",
-        "Key update under Hindi News.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "आपकी ज़िंदगी में मौजूद हर टॉक्सिक व्यक्ति आपकी उम्र पर असर डालता है.",
-        "ऐसे संबंधों से होने वाले असर से बचने के लिए आपको समय रहते इन बातों पर ध्यान देना चाहिए.",
-        "Key update under Hindi News.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "source_id": "bbc_hindi",
-      "source_name": "BBC Hindi (हिंदी)",
-      "official_source_url": "https://www.bbc.com/hindi/articles/cm622jr53xe2o?at_medium=RSS&at_campaign=rss",
-      "official_source_domain": "bbc.com",
-      "region": "INDIA",
-      "category": "Hindi News",
-      "published_at": "2026-12-31T13:03:43+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9803/live/f185af10-0458-11f2-857b-116d6e26972c.jpg",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_d67619976d09",
-      "title": "Why has the US banned Chinese cars?",
-      "title_hi": "अमेरिका ने चीनी कारों पर प्रतिबंध क्यों लगाया है?",
-      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "key_points": [
-        "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-        "Key update under World.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "क्या चीनी कारें अमेरिका में बनी कारों से अधिक उन्नत हैं या क्या राज्य सब्सिडी उन्हें सस्ती बनाती है?",
-        "विश्व के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "bbc_world",
-      "source_name": "BBC News World",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "official_source_domain": "bbc.co.uk",
-      "region": "WORLDWIDE",
-      "category": "World",
-      "published_at": "2026-12-31T15:16:36+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_ed4e30c94700",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "title_hi": "स्नैपचैट मालिक अमेरिकी बाल सुरक्षा समझौते में $500 मिलियन तक का भुगतान करने के लिए सहमत है",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "key_points": [
-        "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-        "Key update under Technology.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "फर्म ने कहा कि वह कुछ अमेरिकी राज्यों में किशोरों के लिए दैनिक स्क्रीन-टाइम सीमा जैसी सुविधाएं पेश करेगी।",
-        "प्रौद्योगिकी के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "bbc_tech",
-      "source_name": "BBC Technology",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "official_source_domain": "bbc.co.uk",
-      "region": "WORLDWIDE",
-      "category": "Technology",
-      "published_at": "2026-12-30T18:02:06+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_b339a62f6477",
-      "title": "Xi calls on more people in Taiwan to join ’reunification’ cause in New Year message",
-      "title_hi": "शी ने नए साल के संदेश में ताइवान के अधिक लोगों से 'पुनर्मिलन' अभियान में शामिल होने का आह्वान किया",
-      "summary": "The Chinese President’s comment came as concerns grew over the fate of Taiwan, which U.S. President Donald Trump recently suggested was part of China",
-      "key_points": [
-        "The Chinese President’s comment came as concerns grew over the fate of Taiwan, which U.S.",
-        "President Donald Trump recently suggested was part of China",
-        "Key update under International.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "चीनी राष्ट्रपति की टिप्पणी तब आई जब ताइवान के भाग्य पर चिंताएं बढ़ गईं, जिस पर यू.एस.",
-        "राष्ट्रपति डोनाल्ड ट्रम्प ने हाल ही में सुझाव दिया था कि यह चीन का हिस्सा है",
-        "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "the_hindu_intl",
-      "source_name": "The Hindu World",
-      "official_source_url": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece",
-      "official_source_domain": "thehindu.com",
-      "region": "WORLDWIDE",
-      "category": "International",
-      "published_at": "2026-12-31T17:12:47+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_17bae1714770",
-      "title": "Indian-Origin Worker Paid NZ$52,000 For A Job In New Zealand; Cousin And Company Face NZ$170,000 Penalties",
-      "title_hi": "न्यूजीलैंड में नौकरी के लिए भारतीय मूल के कर्मचारी ने NZ$52,000 का भुगतान किया; चचेरे भाई और कंपनी को NZ$170,000 जुर्माने का सामना करना पड़ा",
-      "summary": "An Indian-origin man paid NZ$52,000 to secure a job in New Zealand through his cousin, but the arrangement became part of an exploitation case involving two migrant workers. The Employment Relations Authority found that the cousin and his labour-hire company charged illegal job premiums, underpaid workers and imposed unlawful demands. It has ordered them to pay NZ$170,000 in penalties, with further repayment and legal costs also involved.",
-      "key_points": [
-        "An Indian-origin man paid NZ$52,000 to secure a job in New Zealand through his cousin, but the arrangement became part of an exploitation case involving two migrant wo...",
-        "The Employment Relations Authority found that the cousin and his labour-hire company charged illegal job premiums, underpaid workers and imposed unlawful demands.",
-        "It has ordered them to pay NZ$170,000 in penalties, with further repayment and legal costs also involved.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "भारतीय मूल के एक व्यक्ति ने अपने चचेरे भाई के माध्यम से न्यूजीलैंड में नौकरी पाने के लिए NZ$52,000 का भुगतान किया, लेकिन यह व्यवस्था दो प्रवासी महिलाओं से जुड़े शोषण के मामले का हिस्सा बन गई...",
-        "रोजगार संबंध प्राधिकरण ने पाया कि चचेरे भाई और उसकी श्रमिक-किराया कंपनी ने अवैध नौकरी प्रीमियम, श्रमिकों से कम वेतन लिया और गैरकानूनी मांगें थोपीं।",
-        "इसने उन्हें जुर्माने के रूप में NZ$170,000 का भुगतान करने का आदेश दिया है, जिसमें आगे पुनर्भुगतान और कानूनी लागत भी शामिल है।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "toi_world",
-      "source_name": "Times of India World",
-      "official_source_url": "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-paid-nz52000-for-a-job-in-new-zealand-through-his-cousin-an-employment-authority-has-now-ordered-the-cousin-and-his-company-to-pay-nz170000-in-penalties-for-exploiting-two-workers/articleshow/137161877.cms",
-      "official_source_domain": "timesofindia.indiatimes.com",
-      "region": "WORLDWIDE",
-      "category": "World",
-      "published_at": "2026-12-31T17:32:00+00:00",
-      "image_url": "https://static.toiimg.com/photo/msid-137162019,imgsize-134496.cms",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_adfa45b24e9d",
-      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-      "title_hi": "लेबनान की सेना पर हिज़्बुल्लाह का सामना करने, नागरिक शांति बनाए रखने का दबाव बढ़ गया है",
-      "summary": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
-      "key_points": [
-        "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
-        "Key update under World.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "हिजबुल्लाह का सामना करने के लिए एलएएफ पर अमेरिका और इजरायल का दबाव, साथ ही लेबनान के अंदर से कॉल बढ़ रहे हैं।",
-        "विश्व के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "al_jazeera",
-      "source_name": "Al Jazeera English",
-      "official_source_url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-      "official_source_domain": "aljazeera.com",
-      "region": "WORLDWIDE",
-      "category": "World",
-      "published_at": "2026-12-31T18:13:52+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_a8da1117b8c4",
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "title_hi": "ट्रम्प द्वारा ईरान पर नए हमले करने की बात कहने के बाद तेल की कीमतों में उछाल आया",
-      "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran. Continue reading...",
-      "key_points": [
-        "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil pr...",
-        "The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was pl...",
-        "Key update under World.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "राष्ट्रपति द्वारा राष्ट्रीय सुरक्षा सहयोगियों से मुलाकात के बाद ब्रेंट क्रूड वर्ष 2026 की शुरुआत की तुलना में 45% अधिक की दर से बंद होने की राह पर है, डोनाल्ड ट्रम्प के कारण वैश्विक तेल उत्पादन में उछाल आया है...",
-        "अंतरराष्ट्रीय तेल बेंचमार्क ब्रेंट क्रूड की कीमत गुरुवार को 6% से अधिक बढ़कर लगभग 90 डॉलर प्रति बैरल हो गई क्योंकि अमेरिकी समाचार रिपोर्टों से पता चलता है कि राष्ट्रपति...",
-        "विश्व के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "guardian_world",
-      "source_name": "The Guardian World",
-      "official_source_url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "official_source_domain": "theguardian.com",
-      "region": "WORLDWIDE",
-      "category": "World",
-      "published_at": "2026-12-31T17:05:15+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_670ec462ee82",
-      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
-      "title_hi": "महासभा ने 2027 के लिए 3.39 बिलियन डॉलर का छोटा बजट अपनाया",
-      "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late nights and “gruelling negotiations”.",
-      "key_points": [
-        "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget...",
-        "Key update under Global Affairs.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "निरंतर सुधार प्रयासों और वित्तीय बाधाओं के बीच, संयुक्त राष्ट्र महासभा ने बुधवार देर रात अपने बजट के बाद 2027 के लिए 3.39 बिलियन डॉलर का छोटा बजट अपनाया...",
-        "वैश्विक मामलों के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "un_news",
-      "source_name": "United Nations News",
-      "official_source_url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
-      "official_source_domain": "news.un.org",
-      "region": "GLOBAL",
-      "category": "Global Affairs",
-      "published_at": "2026-12-31T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-01.jpg/image560x340cropped.jpg",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_8b5a892c3975",
-      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
-      "title_hi": "फ्यूज़न पावर स्टार्टअप्स की अगली लहर इसे सस्ता और तेज़ करने का वादा करती है",
-      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-      "key_points": [
-        "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-        "Key update under Tech & Startups.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "एआई वाणिज्यिक बिजली संयंत्र बनाने की अपनी योजनाओं पर तेजी से प्रगति करने के लिए फ्यूजन स्टार्टअप की एक नई लहर को सक्षम करने का वादा करता है।",
-        "टेक और स्टार्टअप के अंतर्गत मुख्य अपडेट।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "official_source_url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "official_source_domain": "techcrunch.com",
-      "region": "USA",
-      "category": "Tech & Startups",
-      "published_at": "2026-12-31T16:10:00+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_12970cb6e14c",
-      "title": "BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara",
-      "title_hi": "भगवान वेंकटेश्वर पर 'निन्दात्मक' टिप्पणी के लिए भाजपा ने दलित कार्यकर्ता के खिलाफ शिकायत दर्ज कराई",
-      "summary": "",
-      "key_points": [
-        "BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara",
-        "Key update under National.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "भगवान वेंकटेश्वर पर 'निन्दात्मक' टिप्पणी के लिए भाजपा ने दलित कार्यकर्ता के खिलाफ शिकायत दर्ज कराई",
-        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "the_hindu",
-      "source_name": "The Hindu National",
-      "official_source_url": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-files-complaint-against-dalit-activist-for-blasphemous-comments-on-lord-venkateswara/article71877182.ece",
-      "official_source_domain": "thehindu.com",
-      "region": "INDIA",
-      "category": "National",
-      "published_at": "2026-12-31T18:26:53+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_4d28b78d6984",
-      "title": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
-      "title_hi": "पेट्रोनेट एलएनजी ने आईओसीएल, बीपीसीएल और गेल को आपूर्ति के लिए अप्रत्याशित घटना की घोषणा की",
-      "summary": "Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier.",
-      "key_points": [
-        "Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier.",
-        "Key update under Business & Economy.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "संघर्ष से पहले, कतर पारंपरिक रूप से भारत का सबसे बड़ा और सबसे विश्वसनीय एलएनजी आपूर्तिकर्ता था।",
-        "व्यवसाय एवं अर्थव्यवस्था के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "the_hindu_biz",
-      "source_name": "The Hindu Business",
-      "official_source_url": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
-      "official_source_domain": "thehindu.com",
-      "region": "INDIA",
-      "category": "Business & Economy",
-      "published_at": "2026-12-31T14:25:25+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_dd86b2ba9192",
-      "title": "In 2026, India’s space economy fell out of step with the space programme",
-      "title_hi": "2026 में, भारत की अंतरिक्ष अर्थव्यवस्था अंतरिक्ष कार्यक्रम के साथ तालमेल से बाहर हो गई",
-      "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
-      "key_points": [
-        "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development.",
-        "However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
-        "Key update under Science & Tech.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "भारत में भारतीय अंतरिक्ष कार्यक्रम ऐतिहासिक रूप से वैज्ञानिक और सामाजिक आर्थिक विकास का एक साधन रहा है।",
-        "हालाँकि, इस वर्ष कम से कम चार संकेत उभरे हैं कि भले ही अंतरिक्ष अर्थव्यवस्था बढ़ती है, लेकिन अब ऐसा नहीं है कि अंतरिक्ष कार्यक्रम भी आगे बढ़ता है।",
-        "द हिंदू साइंस द्वारा विज्ञान और तकनीक के तहत रिपोर्ट की गई।",
-        "पूर्ण विवरण और अपडेट के लिए कैप्शन में आधिकारिक स्रोत लिंक देखें।"
-      ],
-      "source_id": "the_hindu_sci",
-      "source_name": "The Hindu Science",
-      "official_source_url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-      "official_source_domain": "thehindu.com",
-      "region": "INDIA",
-      "category": "Science & Tech",
-      "published_at": "2026-12-29T03:14:49+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_6f532fdbaf0f",
-      "title": "'Inko kya pata hai?': Akhilesh's cheeky reply as Dimple dodges SP-Cong seat alliance question",
-      "title_hi": "'इनको क्या पता है?': जब डिंपल ने सपा-कांग्रेस सीट गठबंधन के सवाल को टाल दिया तो अखिलेश का चुटीला जवाब",
-      "summary": "",
-      "key_points": [
-        "'Inko kya pata hai?': Akhilesh's cheeky reply as Dimple dodges SP-Cong seat alliance question",
-        "Key update under National.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "'इनको क्या पता है?': जब डिंपल ने सपा-कांग्रेस सीट गठबंधन के सवाल को टाल दिया तो अखिलेश का चुटीला जवाब",
-        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "toi_india",
-      "source_name": "Times of India",
-      "official_source_url": "https://timesofindia.indiatimes.com/india/inko-kya-pata-hai-akhileshs-cheeky-reply-as-dimple-dodges-sp-cong-seat-alliance-question/articleshow/137207193.cms",
-      "official_source_domain": "timesofindia.indiatimes.com",
-      "region": "INDIA",
-      "category": "National",
-      "published_at": "2026-12-31T17:37:58+00:00",
-      "image_url": "https://static.toiimg.com/photo/msid-137207666,imgsize-103.cms",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_9c22e10ffa67",
-      "title": "9 BJP, 3 Samajwadi Party Candidates Elected Unopposed In UP Council Polls",
-      "title_hi": "यूपी परिषद चुनाव में बीजेपी के 9, समाजवादी पार्टी के 3 उम्मीदवार निर्विरोध चुने गए",
-      "summary": "The Election Commission of India had announced the election on December 16, while the notification for the polls was issued on December 21.",
-      "key_points": [
-        "The Election Commission of India had announced the election on December 16, while the notification for the polls was issued on December 21.",
-        "Key update under National.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "भारत निर्वाचन आयोग ने 16 दिसंबर को चुनाव की घोषणा की थी, जबकि चुनाव के लिए अधिसूचना 21 दिसंबर को जारी की गई थी।",
-        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "ndtv_india",
-      "source_name": "NDTV India",
-      "official_source_url": "https://www.ndtv.com/india-news/9-bjp-3-samajwadi-party-candidates-elected-unopposed-in-uttar-pradesh-legislative-council-polls-12535420#publisher=newsstand",
-      "official_source_domain": "ndtv.com",
-      "region": "INDIA",
-      "category": "National",
-      "published_at": "2026-12-31T15:15:22+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_d0e67f2e8c01",
-      "title": "Keralam minister K Muraleedharan says UDF govt to complete 5-year term under VD Satheesan",
-      "title_hi": "केरल के मंत्री के मुरलीधरन का कहना है कि यूडीएफ सरकार वीडी सतीसन के नेतृत्व में 5 साल का कार्यकाल पूरा करेगी",
-      "summary": "Keralam minister K Muraleedharan said UDF government would complete its five-year term under chief minister VD Satheesan",
-      "key_points": [
-        "Keralam minister K Muraleedharan said UDF government would complete its five-year term under chief minister VD Satheesan",
-        "Key update under National.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "केरल के मंत्री के मुरलीधरन ने कहा कि यूडीएफ सरकार मुख्यमंत्री वीडी सतीसन के नेतृत्व में अपना पांच साल का कार्यकाल पूरा करेगी।",
-        "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "ht_india",
-      "source_name": "Hindustan Times India",
-      "official_source_url": "https://www.hindustantimes.com/india-news/keralam-minister-k-muraleedharan-says-udf-govt-to-complete-5-year-term-under-vd-satheesan-101798730027860.html",
-      "official_source_domain": "hindustantimes.com",
-      "region": "INDIA",
-      "category": "National",
-      "published_at": "2026-12-31T15:24:03+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_3697066cc826",
-      "title": "Small savings rates unchanged for January-March quarter despite rising bond yields",
-      "title_hi": "बॉन्ड यील्ड बढ़ने के बावजूद जनवरी-मार्च तिमाही के लिए लघु बचत दरें अपरिवर्तित रहीं",
-      "summary": "The move reflects the government’s confidence that inflows into small savings schemes will stay healthy at the existing rates.",
-      "key_points": [
-        "The move reflects the government’s confidence that inflows into small savings schemes will stay healthy at the existing rates.",
-        "Key update under India & Markets.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "यह कदम सरकार के इस विश्वास को दर्शाता है कि छोटी बचत योजनाओं में प्रवाह मौजूदा दरों पर स्वस्थ रहेगा।",
-        "भारत और बाज़ार के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "livemint",
-      "source_name": "Livemint News",
-      "official_source_url": "https://www.livemint.com/news/small-savings-rates-unchanged-for-january-march-quarter-despite-rising-bond-yields-11798729670763.html",
-      "official_source_domain": "livemint.com",
-      "region": "INDIA",
-      "category": "India & Markets",
-      "published_at": "2026-12-31T16:56:40+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
-      "id": "news_5e0874c68a68",
-      "title": "Jammu and Kashmir avalanche highlights: Over 65 lives lost in Gurez avalanche, body recovery proving difficult, says Jitendra Singh",
-      "title_hi": "जम्मू-कश्मीर हिमस्खलन की मुख्य बातें: गुरेज हिमस्खलन में 65 से अधिक लोगों की जान चली गई, शवों को निकालना मुश्किल साबित हो रहा है, जितेंद्र सिंह कहते हैं",
-      "summary": "At least 28 people died and 63 are missing following avalanches in Jammu and Kashmir and Ladakh. The Indian Air Force deployed helicopters for rescue and relief operations.",
-      "key_points": [
-        "At least 28 people died and 63 are missing following avalanches in Jammu and Kashmir and Ladakh.",
-        "The Indian Air Force deployed helicopters for rescue and relief operations.",
-        "Key update under Business & India.",
-        "Stay updated with Daily News Patrika for further developments."
-      ],
-      "key_points_hi": [
-        "जम्मू-कश्मीर और लद्दाख में हिमस्खलन के बाद कम से कम 28 लोगों की मौत हो गई और 63 लोग लापता हैं।",
-        "भारतीय वायु सेना ने बचाव और राहत कार्यों के लिए हेलीकॉप्टर तैनात किए।",
-        "व्यवसाय और भारत के अंतर्गत मुख्य अद्यतन।",
-        "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
-      ],
-      "source_id": "cnbc_tv18",
-      "source_name": "CNBC-TV18 India",
-      "official_source_url": "https://www.cnbctv18.com/india/jammu-kashmir-gurez-avalanche-live-blog-death-toll-rescue-operation-omar-abdullah-liveblog-20063455.htm",
-      "official_source_domain": "cnbctv18.com",
-      "region": "INDIA",
-      "category": "Business & India",
-      "published_at": "2026-12-31T16:54:06+00:00",
-      "image_url": "",
-      "presented_by": "Daily News Patrika"
-    },
-    {
       "id": "news_37f4fc1bceaf",
       "title": "One dead and five injured after California Sikh temple shooting",
       "title_hi": "कैलिफोर्निया सिख मंदिर में गोलीबारी में एक की मौत और पांच घायल",
@@ -1608,28 +1691,28 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_05f6c95d822e",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "title_hi": "रूस और यूक्रेन ने नए साल के युद्धविराम के तहत सैकड़ों और कैदियों की अदला-बदली की",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "id": "news_86c39bf78046",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "title_hi": "कैलिफ़ोर्निया की रोज़ परेड लगातार तूफान के कारण पहली बार स्थगित हुई",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
       "key_points": [
-        "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+        "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
         "Key update under World.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "मेयर ने कहा कि 48 घंटे के संघर्ष विराम के पहले दिन यूक्रेन के शहर खार्किव में एक रूसी ड्रोन द्वारा एक किशोर की मौत हो गई।",
+        "राज्य भर में 35,000 से अधिक ग्राहक बिना बिजली के थे और गुरुवार सुबह दर्जनों उड़ानें विलंबित हुईं।",
         "विश्व के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "bbc_world",
       "source_name": "BBC News World",
-      "official_source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "official_source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "official_source_domain": "bbc.co.uk",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T14:55:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "published_at": "2026-12-31T18:59:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
       "presented_by": "Daily News Patrika"
     },
     {
@@ -1658,107 +1741,109 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_94ce597fc185",
-      "title": "Bangladesh police halt Islamist march toward Indian mission in Dhaka",
-      "title_hi": "बांग्लादेश पुलिस ने ढाका में भारतीय मिशन की ओर इस्लामवादियों के मार्च को रोक दिया",
-      "summary": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
+      "id": "news_b339a62f6477",
+      "title": "Xi calls on more people in Taiwan to join ’reunification’ cause in New Year message",
+      "title_hi": "शी ने नए साल के संदेश में ताइवान के अधिक लोगों से 'पुनर्मिलन' अभियान में शामिल होने का आह्वान किया",
+      "summary": "The Chinese President’s comment came as concerns grew over the fate of Taiwan, which U.S. President Donald Trump recently suggested was part of China",
       "key_points": [
-        "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering...",
+        "The Chinese President’s comment came as concerns grew over the fate of Taiwan, which U.S.",
+        "President Donald Trump recently suggested was part of China",
         "Key update under International.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "बांग्लादेश के आंतरिक मामलों में भारत के कथित 'हस्तक्षेप' के विरोध में इस्लामी आंदोलन बांग्लादेश के समर्थकों ने मार्च निकाला; प्रदर्शनकारियों ने भारत पर पनाह देने का आरोप लगाया...",
+        "चीनी राष्ट्रपति की टिप्पणी तब आई जब ताइवान के भाग्य पर चिंताएं बढ़ गईं, जिस पर यू.एस.",
+        "राष्ट्रपति डोनाल्ड ट्रम्प ने हाल ही में सुझाव दिया था कि यह चीन का हिस्सा है",
         "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "the_hindu_intl",
       "source_name": "The Hindu World",
-      "official_source_url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+      "official_source_url": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece",
       "official_source_domain": "thehindu.com",
       "region": "WORLDWIDE",
       "category": "International",
-      "published_at": "2026-12-31T16:50:12+00:00",
+      "published_at": "2026-12-31T17:12:47+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_43bf9266ecab",
-      "title": "Microchip Reunites Missing Husky: Mooka returns after two years; Sailor remains in foster care",
-      "title_hi": "माइक्रोचिप ने गुमशुदा हस्की को फिर से मिलाया: मूका दो साल बाद लौटा; नाविक पालक देखभाल में रहता है",
-      "summary": "After years missing, Mooka, a Wisconsin husky, was found by a resident in Turtle. Police scanned her microchip and traced its registration online to owner Alleeah Graves. The chip company reached Graves, who came with her son to bring Mooka home. Her familiar behavior confirmed the reunion. Another dog, Sailor, remained unclaimed and entered foster care as police reminded owners to keep chip information current.",
+      "id": "news_5069bba7d686",
+      "title": "Creator questions daily homework and tests for young children as parents debate India's education system",
+      "title_hi": "जब माता-पिता भारत की शिक्षा प्रणाली पर बहस करते हैं तो निर्माता छोटे बच्चों के दैनिक होमवर्क और परीक्षणों पर सवाल उठाते हैं",
+      "summary": "Parenting coach Preeti Vaishnavi challenged schools’ practice of relying on parents to supervise after-school learning. She said teachers should lead instruction, with families offering support and teaching values at home. Expecting daily parental involvement through Class Five, she argued, calls for a rethink of school methods. While some parents want homework, she questioned making it routine. Commenters cited homework and test stress, school changes, and homeschooling.",
       "key_points": [
-        "After years missing, Mooka, a Wisconsin husky, was found by a resident in Turtle.",
-        "Police scanned her microchip and traced its registration online to owner Alleeah Graves.",
-        "The chip company reached Graves, who came with her son to bring Mooka home.",
-        "Her familiar behavior confirmed the reunion.",
-        "Another dog, Sailor, remained unclaimed and entered foster care as police reminded owners to keep chip information current."
+        "Parenting coach Preeti Vaishnavi challenged schools’ practice of relying on parents to supervise after-school learning.",
+        "She said teachers should lead instruction, with families offering support and teaching values at home.",
+        "Expecting daily parental involvement through Class Five, she argued, calls for a rethink of school methods.",
+        "While some parents want homework, she questioned making it routine.",
+        "Commenters cited homework and test stress, school changes, and homeschooling."
       ],
       "key_points_hi": [
-        "वर्षों तक लापता रहने के बाद, विस्कॉन्सिन का एक कर्कश, मूका, कछुए के एक निवासी को मिला।",
-        "पुलिस ने उसके माइक्रोचिप को स्कैन किया और मालिक एलीहा ग्रेव्स के ऑनलाइन पंजीकरण का पता लगाया।",
-        "चिप कंपनी ग्रेव्स तक पहुंची, जो मूका को घर लाने के लिए अपने बेटे के साथ आई थी।",
-        "उसके परिचित व्यवहार ने पुनर्मिलन की पुष्टि की।"
+        "पेरेंटिंग कोच प्रीति वैष्णवी ने स्कूल के बाद की पढ़ाई की निगरानी के लिए माता-पिता पर निर्भर रहने की स्कूलों की प्रथा को चुनौती दी।",
+        "उन्होंने कहा कि शिक्षकों को शिक्षण का नेतृत्व करना चाहिए, परिवारों को घर पर समर्थन और शिक्षण मूल्यों की पेशकश करनी चाहिए।",
+        "उन्होंने तर्क दिया कि कक्षा पाँच के माध्यम से माता-पिता की दैनिक भागीदारी की अपेक्षा करते हुए, स्कूल के तरीकों पर पुनर्विचार करने की आवश्यकता है।",
+        "जबकि कुछ माता-पिता होमवर्क चाहते हैं, उन्होंने इसे नियमित बनाने पर सवाल उठाया।"
       ],
       "source_id": "toi_world",
       "source_name": "Times of India World",
-      "official_source_url": "https://timesofindia.indiatimes.com/world/us/a-6-year-old-husky-named-mooka-climbed-out-of-her-wisconsin-familys-yard-and-vanished-for-more-than-2-years-until-a-stranger-found-her-on-a-deck-and-a-microchip-finally-led-her-back-home/articleshow/137181942.cms",
+      "official_source_url": "https://timesofindia.indiatimes.com/life-style/parenting/moments/if-your-childrens-school-expects-you-to-study-creator-questions-daily-homework-and-tests-for-young-children-as-parents-debate-indias-education-system-there-is-just-too-much-pressure/articleshow/137167626.cms",
       "official_source_domain": "timesofindia.indiatimes.com",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T17:29:00+00:00",
-      "image_url": "https://static.toiimg.com/photo/msid-137181960,imgsize-524910.cms",
+      "published_at": "2026-12-31T19:27:00+00:00",
+      "image_url": "https://static.toiimg.com/photo/msid-137168825,imgsize-876812.cms",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_76f229cb61a1",
-      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-      "title_hi": "दुनिया आतिशबाजी, संगीत और पारंपरिक समारोहों के साथ 2027 का स्वागत करती है",
-      "summary": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+      "id": "news_cb3357a2cea0",
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "title_hi": "इसके कुछ दिनों बाद कश्मीर क्षेत्र में गुरेज़ हिमस्खलन की सूचना मिली",
+      "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
       "key_points": [
-        "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+        "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
         "Key update under World.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "सिडनी हार्बर से लेकर न्यूयॉर्क के टाइम्स स्क्वायर तक, समय क्षेत्रों में उत्सवों के बढ़ने के मामले में किरिबाती सबसे आगे है।",
+        "27 दिसंबर को कथित तौर पर हुए हिमस्खलन के बाद भारत प्रशासित कश्मीर की गुरेज़ घाटी में बचाव प्रयास जारी हैं।",
         "विश्व के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "al_jazeera",
       "source_name": "Al Jazeera English",
-      "official_source_url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+      "official_source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
       "official_source_domain": "aljazeera.com",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T18:01:29+00:00",
+      "published_at": "2026-12-31T20:28:53+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_b247012ab0c0",
-      "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-      "title_hi": "तूफान एरिक के ब्रिटेन में बर्फ़बारी और तेज़ हवाएँ लाने के कारण पूरे इंग्लैंड में ठंड के कारण स्वास्थ्य चेतावनी जारी की गई है",
-      "summary": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office. Continue reading...",
+      "id": "news_96d27d6db515",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "title_hi": "क्यूबा ने हवाना बेस पर अमेरिकी हमले के तुरंत बाद गिरफ्तार असंतुष्टों को रिहा कर दिया",
+      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday. Continue reading...",
       "key_points": [
-        "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across par...",
-        "Storm Eric will bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office.",
+        "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political act...",
+        "Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.",
         "Key update under World.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "मौसम कार्यालय ने इंग्लैंड और वेल्स के कुछ हिस्सों में बर्फबारी और स्कॉटलैंड में बर्फबारी के लिए पीले मौसम की चेतावनी जारी की है, पूरे क्षेत्र में बर्फबारी और 80 मील प्रति घंटे से अधिक की रफ्तार वाली आंधी चलने का अनुमान है...",
-        "मौसम कार्यालय के अनुसार, तूफान एरिक दक्षिणी इंग्लैंड और वेल्स में तेज़ हवाएँ लाएगा, साथ ही ऊँचाई पर बर्फबारी भी हो सकती है।",
+        "मैनुअल कुएस्टा मोरुआ की हिरासत, जो अब घर में नजरबंद है, ने कार्यकर्ताओं पर कार्रवाई की आशंका बढ़ा दी है। क्यूबा में अधिकारियों ने एक प्रमुख राजनीतिक अधिनियम जारी किया है...",
+        "विपक्षी समूह काउंसिल फॉर ए डेमोक्रेटिक ट्रांजिशन इन क्यूबा (सीडीटीसी) ने गुरुवार को कहा कि 64 वर्षीय मैनुअल कुएस्टा मोरूआ पर जुर्माना लगाया गया और उन्हें घर में नजरबंद करके रिहा कर दिया गया।",
         "विश्व के अंतर्गत मुख्य अद्यतन।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "guardian_world",
       "source_name": "The Guardian World",
-      "official_source_url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+      "official_source_url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
       "official_source_domain": "theguardian.com",
       "region": "WORLDWIDE",
       "category": "World",
-      "published_at": "2026-12-31T17:03:59+00:00",
+      "published_at": "2026-12-31T18:24:38+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     },
@@ -1788,29 +1873,55 @@
       "presented_by": "Daily News Patrika"
     },
     {
-      "id": "news_8be0c924269a",
-      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "title_hi": "2026 में लगभग 190 नए यूनिकॉर्न बनाए गए - वे यहां हैं",
-      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "id": "news_d31c9d32ffef",
+      "title": "Counting Down to 2027: One",
+      "title_hi": "2027 तक उल्टी गिनती: एक",
+      "summary": "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Rugged terrain on New Zealand’s South Island gives rise to a distinctive lenticular cloud formation on September 7, 2024, captured by the OLI (Operational Land Imager) on Landsat 8 . NASA Earth Observatory/Lauren Dauphin Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. A unique cloud that forms over the Otago region of the country’s South Island also evokes the otherworldly, while very much existing in reality. The elongated lenticular cloud seen here, known locally as the “Taieri Pet,” is a product of the particular weather patterns and topography on the southern part of New Zealand’s South Island. The OLI (Operational Land Imager) on Landsat 8 acquired this image of the phenomenon on September 7, 2024. Lenticular clouds form when prevailing winds encounter a topographic barrier, such as a mountain range. Wind that is forced to flow up and over the mountains creates a kind of wave in the atmosphere. Air cools at the crest of the wave, and the water vapor it contains condenses into clouds. Conversely, falling air leads to warming and evaporation. “The Taieri Pet is a common feature found in the skies near Middlemarch, Otago,” said meteorologist John Law of New Zealand’s MetService . Here, strong winds from the northwest pour over the steep-sided, flat-topped Rock and Pillar Range, which runs almost perpendicular to those prevailing winds. “As the cloud forms on the crest of this wave, it remains almost stationary in the sky and is shaped by the strong winds blowing through it,” Law said. September 7, 2024 Lenticular clouds appear smooth with well-defined edges. Ground-based and airborne observers have described them as a “huge stack of pancakes” or a “pile of plates” that seem to hover in one place. But those looks can be deceiving. “The appearance of the Taieri Pet is a great indicator of strong winds high in the atmosphere,” Law said. Conditions in and around these types of clouds pose aviation hazards in the form of vertical currents, severe turbulence , and icing. In some settings, lenticulars can signal that precipitation is on the way. NASA Earth Observatory image by Lauren Dauphin, using Landsat data from the U.S. Geological Survey . Story by Lindsey Doermann. Downloads September 7, 2024 JPEG (15.72 MB) References & Resources MetService, The Foehn Wind . Accessed December 29, 2026. NASA Earth Observatory (2024, September 13) Marvelous Lenticularis . Accessed December 29, 2026. NASA Earth Observatory (2021, January 19) Curious Clouds in the Transantarctic Mountains . Accessed December 29, 2026. National Library of New Zealand (1951, May) Taieri Pet at Middlemarch . Accessed December 29, 2026. New Zealand Department of Conservation Rock and Pillar Conservation Area . Accessed December 29, 2026. YouStorm, via X (2024, September 8) Cigar-shaped lenticular cloud formed from uplift over the Rock and Pillar Range, Otago, New Zealand . Accessed December 29, 2026. You may also be interested in: Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet. Fire Cloud With a Pileus on Top 4 min read Scientists captured rare observations of an ephemeral pileus cloud hovering over a smoke-infused cloud that rose above a wildfire in… Article Cloudy Cloak Over the Northwest 2 min read A low-lying cloud layer brought autumn ambience to western Washington and Oregon, while mountainous areas near the coast remained above… Article Seeking Refuge on Resolution Island 3 min read New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a… Article 1 2 3 4 Next Keep Exploring Discover More from NASA Earth Science Subscribe to Earth Observatory Newsletters Subscribe to the Earth Observatory and get the Earth in your inbox. Earth Observatory Image of the Day NASA’s Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery. Explore Earth Science Earth Science Data Open access to NASA’s archive of Earth science data",
       "key_points": [
-        "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month.",
-        "Here's the full list of startups that were minted as unicorns this year.",
+        "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radia...",
+        "NASA Earth Observatory/Lauren Dauphin Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to...",
+        "The image above was cropped from a scene first published on September 13, 2024 .",
+        "The original content is reposted below.",
+        "For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat ."
+      ],
+      "key_points_hi": [
+        "पृथ्वी वेधशाला विज्ञान पृथ्वी वेधशाला 2027 तक उलटी गिनती:… पृथ्वी पृथ्वी वेधशाला दिन की छवि ईओ एक्सप्लोरर विषय सभी विषय वायुमंडल भूमि गर्मी और रेडियो...",
+        "नासा अर्थ ऑब्जर्वेटरी/लॉरेन डौफिन संपादक का नोट: आज की कहानी 2027 की उलटी गिनती का हिस्सा है, जिसमें घटित होने वाली प्राकृतिक घटनाओं की उपग्रह छवियां शामिल हैं...",
+        "उपरोक्त छवि 13 सितंबर, 2024 को पहली बार प्रकाशित एक दृश्य से ली गई थी।",
+        "मूल सामग्री नीचे दोबारा पोस्ट की गई है।"
+      ],
+      "source_id": "nasa_news",
+      "source_name": "NASA Breaking News",
+      "official_source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "official_source_domain": "science.nasa.gov",
+      "region": "USA",
+      "category": "Science & Space",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "image_url": "",
+      "presented_by": "Daily News Patrika"
+    },
+    {
+      "id": "news_8b5a892c3975",
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "title_hi": "फ्यूज़न पावर स्टार्टअप्स की अगली लहर इसे सस्ता और तेज़ करने का वादा करती है",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "key_points": [
+        "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
         "Key update under Tech & Startups.",
         "Stay updated with Daily News Patrika for further developments."
       ],
       "key_points_hi": [
-        "2026 में, एआई ने निवेशक उन्माद को प्रज्वलित किया, जिससे हर महीने अधिक स्टार्टअप्स ने यूनिकॉर्न का दर्जा हासिल किया।",
-        "यहां उन स्टार्टअप्स की पूरी सूची दी गई है जिन्हें इस साल यूनिकॉर्न के रूप में स्थापित किया गया था।",
+        "एआई वाणिज्यिक बिजली संयंत्र बनाने की अपनी योजनाओं पर तेजी से प्रगति करने के लिए फ्यूजन स्टार्टअप की एक नई लहर को सक्षम करने का वादा करता है।",
         "टेक और स्टार्टअप के अंतर्गत मुख्य अपडेट।",
         "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
       ],
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
-      "official_source_url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "official_source_url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
       "official_source_domain": "techcrunch.com",
       "region": "USA",
       "category": "Tech & Startups",
-      "published_at": "2026-12-31T16:00:00+00:00",
+      "published_at": "2026-12-31T16:10:00+00:00",
       "image_url": "",
       "presented_by": "Daily News Patrika"
     }
