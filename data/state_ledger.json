@@ -8407,6 +8407,390 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_7bfacd0ef44e": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu",
+      "title": "Kallakurichi sexual harassment case involving TVK MLA: complete coverage",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_555eb10dce1d": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4390ca759183": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "ISRO invites proposals to study data from XPoSat mission",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c36d55f709d4": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "toi_india",
+      "title": "‘Beloved brother and relative’: Family appeals to EAM S Jaishankar after Hyderabad man dies in Australia",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4080445704de": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "ndtv_india",
+      "title": "Stanford University Offers Fully Funded Summer Fellowship 2027, Apply By February 1",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_19b437f39a8e": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "ht_india",
+      "title": "Kumaoni folk singer, mother and sister-in-law killed as dumper rams car in Uttarakhand: Police",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_94a0bb1f87c1": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "livemint",
+      "title": "Mint Explainer: What’s changing in IIT placements as AI reshapes tech hiring?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_22011bb1f6ae": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Gurez avalanche: 30 bodies recovered, 26 missing as Army continues rescue operations in J&K village",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8c6bf3ab3d15": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "bbc_india",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f34aa66dbe47": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "bbc_hindi",
+      "title": "'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप पर मालदीव के विपक्षी दलों ने क्यों चेताया",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_385c7e795c9a": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "toi_world",
+      "title": "A flamingo flew out of a Kansas zoo on a stormy night in 2005 before its wings were clipped",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8d0f4f829c9d": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "al_jazeera",
+      "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a37d8fd17cd6": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "guardian_world",
+      "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_07ff0f1a226f": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu",
+      "title": "Kallakurichi harassment case against MLA by woman IAS officer in Tamil Nadu: a timeline",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_77ca5c3aa24e": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "ATF prices cut ₹19.68/litre; petrol, diesel and LPG remain unchanged",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e91302c08ba5": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu_sci",
+      "title": "First usable electricity from nuclear energy",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f2b0484c54c7": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "toi_india",
+      "title": "'If SP wins in Uttar Pradesh': Akhilesh Yadav promises Rs 40,000 for women, jobs and free healthcare",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8bfee566d326": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "ndtv_india",
+      "title": "Himachal Liquor Shop Told To Pay Rs 12,500 For Overcharging Customer Rs 120 On Beer",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_393b561c275c": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "ht_india",
+      "title": "Centre brings iron and steel sector under carbon credit trading scheme",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f728cc4591a6": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "livemint",
+      "title": "Trump Signs Order to Prohibit Money Transfers to Somalia",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7f1b05da3f05": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Heaviest December snowfall in decades, one desperate phone call: How Gurez avalanche unfolded",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3d77dc5c78fe": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "bbc_hindi",
+      "title": "कश्मीर के गुरेज़ में भीषण हिमस्खलन से 65 से ज़्यादा लोगों की मौत, सीएम ने बताया- कब, कैसे तबाही का पता चला",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9a463a6ff253": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f9d3ee3ef8a7": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "toi_world",
+      "title": "Volunteer Raises Monarchs: Keber raised 1,431 in 2026; experts question captive releases",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a337df5cdab7": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "al_jazeera",
+      "title": "Israeli attacks in Gaza kill 14, including two children",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_415ee0d9705c": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "guardian_world",
+      "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_87d714e79e53": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu",
+      "title": "Tamil Nadu’s Vettri Thiruvizha festival a diplomatic move to defuse bitterness with Karnataka: Durai Vaiko",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0349270ec594": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e8296ba94f75": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "toi_india",
+      "title": "Telangana Police issue LOC against KTR's wife in alleged IVF racket case",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_28ac933d7e35": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "ndtv_india",
+      "title": "RMS Common Entrance Test 2026 Answer Key Released; Raise Objections By January 2",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ba4aad1faa1b": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "ht_india",
+      "title": "'India's new generation believes in real over reel': BJP president Nitin Nabin extends New Year's greetings",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_79fa1f6fb05a": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "livemint",
+      "title": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b748a1cd85a5": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Jaipur child porn case: Tipline data flags multiple users, police trace cloud storage accounts",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f3be71aed80f": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "bbc_world",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e7f00a20180e": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c05f5e8b3a8c": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "toi_world",
+      "title": "Loudest Burp Record: Kimberly Winter hits 108 decibels; tops her 107.3-decibel mark",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f37e955d4186": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "al_jazeera",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9c775e136eaf": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "guardian_world",
+      "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a5702b4fe922": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu",
+      "title": "‘Odiyan’: First look of Rahul Sadasivan’s film with Prithviraj Sukumaran and Manju Warrier out",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b5ad366ce451": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "toi_india",
+      "title": "'Don't make reels, solve real problems': UP CM Yogi Adityanath distributes tablets to 50,000 students, scooters to 1,380 girls",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_620c6f8a38ba": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "ndtv_india",
+      "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6998687d2e25": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "ht_india",
+      "title": "No cancer, but advised eight chemotherapy doses: 14-year-old Gujarat boy's family seeks justice",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_600e21f70a86": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "livemint",
+      "title": "Mint explainer: why TReDS platforms are bringing in a second layer of financiers",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_930b5a902eba": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "From 127k grape searches to a ₹1.02 lakh gold coin and popcorn order: Inside India’s New Year’s Eve carts",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a27d07f0c15c": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Did U.S. strikes on Cuba cross the line under International Law | Explained",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_defe35194e06": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "toi_world",
+      "title": "A 92-year-old woman tripped on lifted Costco floor tape; judge lets main claim proceed",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_82bb68a3f94c": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "al_jazeera",
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f6c59cd9dbd0": {
+      "fetched_at": "2027-01-01T09:42:45.119346+00:00",
+      "source_id": "guardian_world",
+      "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
