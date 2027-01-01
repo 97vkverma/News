@@ -8047,6 +8047,366 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_8426f98721a1": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu",
+      "title": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b1513f42fcc5": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "UPI transactions hit record high of ₹32.4 lakh crore in December",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ce22010bb779": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "toi_india",
+      "title": "NCP (SP) chief Sharad Pawar admitted to Mumbai hospital for follow-up tests",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0eb70a2554bd": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "ndtv_india",
+      "title": "Look Out Circular Against KTR's Wife In Telangana Human Egg Racket Case",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5066557e377a": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "ht_india",
+      "title": "BJP leader falls to death from ninth floor of commercial building in Gujarat's Rajkot",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b457455cb4f6": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "livemint",
+      "title": "What will Delimitation Commission do? Who are the members and what's the controversy? Explained",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_770f5ce50415": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Gurez avalanche puts focus on a bigger danger: How snow can bury entire settlements",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1a88df70998c": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "bbc_hindi",
+      "title": "बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक कैसे पहुंचा ये संगीत?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fb79f0621582": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_de15ff8033f6": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "toi_world",
+      "title": "UK metal detectorist found a medieval silver seal in a Lancashire field naming a woman called Ada",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1bf9e58808f5": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "al_jazeera",
+      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_01ef9e7e4d8b": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "guardian_world",
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ce403c28f5ee": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "nasa_news",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d2f84f040df4": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu",
+      "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_412d96c95026": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a0e501014661": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "toi_india",
+      "title": "'Royalty, not democracy': RJD calls Bihar CM Samrat Choudhary 'nawab' over luxury convoy upgrade",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_862384263e10": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "ndtv_india",
+      "title": "Setback For AAP, Another Declared Nominee Quits Party Ahead Of Punjab Polls",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_dff32e66218a": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "ht_india",
+      "title": "Andhra Guv, CM, Jagan extend New Year wishes to people",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7a8578b834f1": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "livemint",
+      "title": "Morocco sees India as key partner in Africa, says ambassador Mohamed Maliki",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ede3ec238569": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Royal Enfield sells 1.51 lakh bikes in December, up 46%; above-350cc sales rise 96%",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_11b7c4f29503": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a1ac96af3103": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "toi_world",
+      "title": "Beaver Reintroduction: Three beavers released at Denton Reserve; wetlands could slow floodwater",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_305bcaefac0b": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "al_jazeera",
+      "title": "Putin hails war effort as Russians wish for peace",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7951a8e20f2e": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "guardian_world",
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6e8f512c9862": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "nasa_news",
+      "title": "2027 and Still Counting",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2896389d6331": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu",
+      "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9ecd4c935085": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "toi_india",
+      "title": "Snape went gangster, Ravi Kishan became a meme, and AI fruits found love: The internet in 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3ec0054a8de4": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "ndtv_india",
+      "title": "SIM-Binding Comes Into Effect: What WhatsApp, Telegram Users Must Know",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1e8db2d0a626": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "ht_india",
+      "title": "SDRF rescues 16 tourists stranded at Uttarakhand's Panchachuli base camp amid heavy snowfall",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c376d4f5cfc3": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "livemint",
+      "title": "New Year's Eve 2026: Swiggy gets 1.87 lakh cake orders, Instamart sees ₹1.02 lakh gold coin purchase",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3f55dfa03125": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "MP inspector dies by suicide; his daughter accuses SP of harassment, seeks CBI probe",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a2c38fce4c1d": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "China vows countermeasures over U.S. law banning Chinese cars",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_51c4cb8c9986": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "toi_world",
+      "title": "Tennessee Father Faces $131,403 Legal Fees Award as Court Orders Child Support Recalculation",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d5f14898fb30": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "al_jazeera",
+      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f09acb09c793": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "guardian_world",
+      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c261c556014f": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu",
+      "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b4ad452f8f8c": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Modi’s first term saw lowest average growth since 1999, new government data show",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e973b62cbea9": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "toi_india",
+      "title": "IAF mobilises helicopters across avalanche-hit Kashmir and Ladakh as Gurez toll mounts - videos",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0522fd3b2aa1": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "ndtv_india",
+      "title": "\"Worry For Gurez\": Omar Abdullah's Old Interview Resurfaces After Avalanche",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ff78621246da": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "ht_india",
+      "title": "Law Commission proposes 35 sentencing guidelines, National Sentencing Council for uniformity in court punishments",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_61df3006e69e": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "BFI, IGU suspended by Sports Ministry over governance issues, infighting",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_90443dae35f0": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f3af74e8398f": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "toi_world",
+      "title": "Indian-origin US oncologist Anusha Vakiti wins two titles at Mumbai beauty pageant",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_451cf955f6be": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "al_jazeera",
+      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d1aac1eee916": {
+      "fetched_at": "2027-01-01T06:55:32.939535+00:00",
+      "source_id": "guardian_world",
+      "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
