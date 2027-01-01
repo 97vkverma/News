@@ -9191,6 +9191,406 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_a0b518617eb1": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu",
+      "title": "New Year celebrations push up liquor sales in Andhra Pradesh by 58 per cent on Zero Night",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3d32bd1856cf": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Tata, M&M, Škoda report double-digit growth in December wholesales, Maruti slips on output loss",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7238ff61730b": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "toi_india",
+      "title": "‘They want to return’: Akhilesh takes dig at BJP allies, says SP won't invite them back",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d6fe38366958": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "ndtv_india",
+      "title": "8 Burnt Alive As Truck Rams 2 Cars On Andhra Highway, Blowing Them Up",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e84d3d3385bb": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "ht_india",
+      "title": "Twin flowers, two camps: TMC marks foundation day amid bitter factional divide",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eeaf752f9129": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "livemint",
+      "title": "From 1.27 lakh ‘good luck grapes’ searches to ₹50,000 gift cards: How India celebrated New Year’s Eve on Instamart",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_be7bbea6f0a0": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "PM Modi to distribute over 71,000 appointment letters on 2 January",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d263d26766b0": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "bbc_india",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_470810728245": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "bbc_hindi",
+      "title": "5 करोड़ से ज़्यादा मुक़दमे पेंडिंग, फ़ैसलों में लग सकते हैं 300 साल, क्या एआई मदद करेगा?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_640b27c5ccd0": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "bbc_world",
+      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a4a538333663": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "EU ban on Russian LNG imports comes into effect",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8d49cd48421e": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "toi_world",
+      "title": "Georgia Widow's $1 Million Business Buyout Dispute Revived After Appeals Court Questions Partner's Offer",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3d7f2ec5404e": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "al_jazeera",
+      "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_831f057c6994": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "guardian_world",
+      "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5a38767acc47": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu",
+      "title": "To mark golden jubilee, Bangalore Development Authority gets new logo",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a555b58d3b9a": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "IRDAI proposes product, claim, grievance redressal reforms",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1423eb698d33": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "toi_india",
+      "title": "'No one-sided alliance': UP Congress says it is ready to contest all 403 seats after SP's fresh offer",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6e1a13a7cf44": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "ndtv_india",
+      "title": "PM Modi Responds To Bangladesh PM Tarique Rahman's New Year Greetings",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6f1ac1806c3f": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "ht_india",
+      "title": "Driver held for issuing death threats to CM Suvendu Adhikari has Pakistan, Bangladesh links: Bengal police",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_af632fc825d0": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "livemint",
+      "title": "New Indian Railways rules 2027: Beware! ₹3,000 fine for stone-pelting, damaging train seats; ₹2,000 for stealing linen",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_11dfb6459aab": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Railways to replace 40-year-old booking system, launch 24 Amrit Bharat trains in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_af696cbf7da1": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "bbc_hindi",
+      "title": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c4b4ece492ee": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "bbc_world",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0e199d083c3b": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2765370f7d24": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "toi_world",
+      "title": "He left school at 17 with no money and built a 28-room adobe home in a forgotten New Mexico mining town",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_00a928d5806f": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "al_jazeera",
+      "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_25b364d7dd95": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "guardian_world",
+      "title": "Israeli strikes in Gaza kill at least 14",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_329cf137135f": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu",
+      "title": "Sri City hopes to turn investment deals into operating projects in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_66895ae8c72a": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Textile industry gets relief with extension of Customs Duty exemption for cotton",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4e604b1a4843": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "toi_india",
+      "title": "Gurez avalanche: Omar Abdullah orders probe into rejected safety proposal as death toll rises to 47",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0317ede94b8c": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "ndtv_india",
+      "title": "\"Please, Save Us\": MLA Of Avalanche-Hit Gurez In J&K Breaks Down, Makes An Appeal",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_bcaba1c84af9": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "ht_india",
+      "title": "Delhi govt schools begin winter break; 238 teams to survey out-of-school children till January 15",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8d7c1f88b398": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "livemint",
+      "title": "Internet outages, banking hurdles: Why Pakistan’s cashless Islamabad dream is faltering; what lessons India’s UPI offers",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6bb526064e31": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Telangana CM signs first file of 2027 on Praja Balam, announces ₹30,000 crore El Niño action plan",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_94bebe2fb456": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "bbc_hindi",
+      "title": "'सिग्नल फ़ॉर हेल्प': एक इशारे ने कैसे बचाई ज़ुल्म झेल रही महिला की जान",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_896dd69e3d5b": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "bbc_world",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_dec3d9382f74": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "toi_world",
+      "title": "Illegal entry into the US, invalid driver's license, fatal road crash and then release from jail: Indian-origin truck driver Amritpal Singh, accused of fatal Oregon hit-and-run, arrested by ICE",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1fbfc33e7831": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "al_jazeera",
+      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_73190bdb6e0c": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "guardian_world",
+      "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5f3ae0593c98": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu",
+      "title": "Bidar ZP CEO launches ‘Nammuralle Dudiyona Baa’ campaign at Mandakanalli",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_55266f781e51": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "India's forex kitty jumps $1.56 bn to $702.43 bn",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a84ab705ad5e": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "toi_india",
+      "title": "Rahul Gandhi calls 2026 'year of resistance'; looks back at key moments of the year",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_082faef511a0": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "ndtv_india",
+      "title": "NDTV Exclusive: Customer Data Of Indian Banks Sold For $2",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f72d1f76d12d": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "ht_india",
+      "title": "Quick-commerce delivery executive, taxi driver held over phone snatchings in Delhi; 9 cases solved",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3c2c256029e1": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "livemint",
+      "title": "Govt cuts windfall tax on diesel exports to zero as oil prices ease",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3d007d83831d": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Delimitation Commission faces credibility questions over appointments of Satish Chandra Sharma, Gyanesh Kumar",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_af4df02650f0": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "bbc_hindi",
+      "title": "कश्मीर के गुरेज़ इलाके के एक और गांव में हिमस्खलन की पुष्टि, मृतकों की संख्या 67 हुई",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9d079d385983": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "toi_world",
+      "title": "Ohio driver loses $6,876 repair refund case after failing to prove dealership's work was faulty",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0e3f29910aeb": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "al_jazeera",
+      "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c466e9de2637": {
+      "fetched_at": "2027-01-01T15:40:06.073441+00:00",
+      "source_id": "guardian_world",
+      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
