@@ -9591,6 +9591,382 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_f859f02b6a69": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu",
+      "title": "Telangana police recruitment board releases preliminary key for constable examination",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f4a202fc052c": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_dc438fee5a51": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "toi_india",
+      "title": "Drive safe, pay less: Government links insurance premiums to traffic violations",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d9b2a0a722f0": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "ndtv_india",
+      "title": "7 Sabarimala Devotees Burnt Alive As Truck Rams 2 Cars On Andhra Highway",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_ef4db9b859c2": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "ht_india",
+      "title": "NEET-PG cut-off lowered by 10 percentile for all categories to fill vacant PG seats",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9a87e7a3c508": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "livemint",
+      "title": "US immigration rules from January 2027: Higher Green Card investment, social media checks & new forms among key changes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cc1909474a9c": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Assam aims to emerge as rare earth-based manufacturing hub within a decade: Himanta",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8a1259b6b473": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "bbc_india",
+      "title": "Kashmir avalanches kill at least 72 people",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_940fd09e94e1": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "bbc_hindi",
+      "title": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1521efb82a3c": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "bbc_world",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_93c0dcb65e02": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f25bdc4f1a0c": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "toi_world",
+      "title": "Wisconsin Bank's $502,323 Foreclosure Fee Claim Cut to $1, Then Raised to $368,000 by Judges",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b0dd49155480": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "al_jazeera",
+      "title": "Cuba relying on China to develop drones, US intel assessment claims",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fa75e557a7dd": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "guardian_world",
+      "title": "California starts new year drenched by powerful winter storm",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7bc588b8686a": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "techcrunch",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_05b6eac4a50e": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu",
+      "title": "Lights, music and colour mark opening of ‘Visakha Utsav 2027’",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a1ba33c468d7": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0c7b6b5c7903": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "toi_india",
+      "title": "Bengal police arrest trucker over threat to CM, find Pakistan and Bangladesh social links",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_0dcc375f3836": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "ndtv_india",
+      "title": "Police Seek Civil Hospital Opinion on 14-Year-Old's 'Wrong' Cancer Diagnosis",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3f88b12db2e9": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "ht_india",
+      "title": "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e2aff3fea815": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "livemint",
+      "title": "New foreign trip rules 2027: Travelling abroad? Good news as India ends boarding pass stamping at immigration counters",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5818f9ac6b66": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "bbc_world",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_244b2d2b0f5f": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d6b4c72391e8": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "toi_world",
+      "title": "UK homeowner's 2-metre fence rejected as concrete posts faced road, making it look backwards",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d4442f00c4e4": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "al_jazeera",
+      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_31bf0a83dbfd": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "guardian_world",
+      "title": "Virginia governor declares state of emergency to tackle cyber threats",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6ebbd8dd7825": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "techcrunch",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6b7e13404dcf": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu",
+      "title": "J&K avalanche LIVE updates: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b7f31d23b7c1": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6718ccb57a85": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "toi_india",
+      "title": "Delimitation commission moves to induct 10 members; Om Birla, assembly speakers asked to nominate MPs, MLAs",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c982ccda6268": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "ndtv_india",
+      "title": "'44 Seats Not Acceptable': Congress' Rajendra Gautam Throws 'Self-Respect' Jibe At Samajwadi Party",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2631c04073ec": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "ht_india",
+      "title": "Kerala court sentences man to 10 years in jail for sexually abusing daughter",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_87c18be67255": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "livemint",
+      "title": "Whopping! Elon Musk’s ₹89 lakh crore net worth beats GDP of Belgium, Argentina, and Samsung’s market value",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c42378521887": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "bbc_world",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2b534fd11075": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Train services resume on Benapole routes in Bangladesh after six-day suspension",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3bc9ac599e3e": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "toi_world",
+      "title": "'He is considering another dust off': Trump discusses Iran with Eisenkot",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fbdb7af4e6e7": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "al_jazeera",
+      "title": "New Year floods and landslides hit Indonesia",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d4b7b10ab546": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "guardian_world",
+      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b48d60a035e0": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu",
+      "title": "History-sheeter murdered in Madurai",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_dbfc7ce752b5": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "toi_india",
+      "title": "Meghalaya mine blast: Week-long search ends after recovery of 13 bodies",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e8113b610202": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "ndtv_india",
+      "title": "PM Modi Concerned Over Manipur Situation, Assured Steps To Restore Peace: Biren Singh",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_cb7a69141448": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "ht_india",
+      "title": "TV, radio broadcasters can face suspension of up to 7 days for first breach as Centre's new telecom rules kick in",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3761d486d5a4": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "livemint",
+      "title": "Flying abroad? India ends boarding pass stamping at immigration counters; digital passes now accepted: Check details",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1a2a50f038a5": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8f8ab667adf3": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "toi_world",
+      "title": "'They treat us like animals': Indian man alleges abuse, medical neglect at Indiana detention center where 2 inmates died",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4ab7855ac48f": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "al_jazeera",
+      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a4fc12151b7b": {
+      "fetched_at": "2027-01-01T18:33:06.894320+00:00",
+      "source_id": "guardian_world",
+      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}

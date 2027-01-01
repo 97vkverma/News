@@ -43499,6 +43499,1763 @@
         "image_url": ""
       },
       "caption": "BREAKING | ‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis\n\n• Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymake...\n• As the travel industry gears up for “Sunshine Saturday”, one of the busiest days of the year for booking trips, experts say Dubai has plummeted in popularity since the...\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_f859f02b6a69_INDIA_NEWS",
+      "dedupe_hash": "f859f02b6a69",
+      "news_id": "news_f859f02b6a69",
+      "movie_id": "news_f859f02b6a69",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_f859f02b6a69_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_f859f02b6a69_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_f859f02b6a69_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Telangana police recruitment board releases preliminary key for constable examination",
+        "headline_hi": "तेलंगाना पुलिस भर्ती बोर्ड ने कांस्टेबल परीक्षा के लिए प्रारंभिक कुंजी जारी की",
+        "key_points": [
+          "3.89 lakh candidates appeared for the December 20 test, with objections invited from January 2 to 4 at ₹500 per question",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "20 दिसंबर की परीक्षा के लिए 3.89 लाख उम्मीदवार उपस्थित हुए, जिसमें 2 से 4 जनवरी तक ₹500 प्रति प्रश्न पर आपत्तियां आमंत्रित की गईं।",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu National",
+        "official_source_url": "https://www.thehindu.com/news/national/telangana/telangana-police-recruitment-board-releases-preliminary-key-for-constable-examination/article71881338.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T18:29:28+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Telangana police recruitment board releases preliminary key for constable examination\n\n• 3.89 lakh candidates appeared for the December 20 test, with objections invited from January 2 to 4 at ₹500 per question\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_f4a202fc052c_INDIA_NEWS",
+      "dedupe_hash": "f4a202fc052c",
+      "news_id": "news_f4a202fc052c",
+      "movie_id": "news_f4a202fc052c",
+      "region": "INDIA",
+      "category": "Business & Economy",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_f4a202fc052c_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_f4a202fc052c_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_f4a202fc052c_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+        "headline_hi": "अडानी ग्रुप ने एआई डेटा सेंटर, ऊर्जा और विनिर्माण पर 100 अरब डॉलर का दांव लगाया है",
+        "key_points": [
+          "The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3 GW targeted by 2030.",
+          "Partnerships with Google in Visakhapatnam and Jabil for AI hardware will be key to realising the ambition",
+          "Key update under Business & Economy.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "समूह की योजना 2035 तक 5 गीगावॉट हरित-संचालित एआई डेटा सेंटर क्षमता विकसित करने की है, जिसमें 2030 तक 3 गीगावॉट क्षमता विकसित करने का लक्ष्य है।",
+          "एआई हार्डवेयर के लिए विशाखापत्तनम और जाबिल में गूगल के साथ साझेदारी महत्वाकांक्षा को साकार करने में महत्वपूर्ण होगी",
+          "व्यवसाय एवं अर्थव्यवस्था के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu Business",
+        "official_source_url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "Business & Economy",
+        "region": "INDIA",
+        "published_at": "2027-01-01T16:49:34+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Adani Group bets $100 billion on AI data centres, energy and manufacturing\n\n• The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3 GW targeted by 2030.\n• Partnerships with Google in Visakhapatnam and Jabil for AI hardware will be key to realising the ambition\n• Key update under Business & Economy.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: Business & Economy\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_dc438fee5a51_INDIA_NEWS",
+      "dedupe_hash": "dc438fee5a51",
+      "news_id": "news_dc438fee5a51",
+      "movie_id": "news_dc438fee5a51",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_dc438fee5a51_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_dc438fee5a51_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_dc438fee5a51_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Drive safe, pay less: Government links insurance premiums to traffic violations",
+        "headline_hi": "सुरक्षित ड्राइव करें, कम भुगतान करें: सरकार बीमा प्रीमियम को यातायात उल्लंघन से जोड़ती है",
+        "key_points": [
+          "Drive safe, pay less: Government links insurance premiums to traffic violations",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "सुरक्षित ड्राइव करें, कम भुगतान करें: सरकार बीमा प्रीमियम को यातायात उल्लंघन से जोड़ती है",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Times of India",
+        "official_source_url": "https://timesofindia.indiatimes.com/india/drive-safe-pay-less-government-links-insurance-premiums-to-traffic-violations/articleshow/137231820.cms",
+        "official_source_domain": "timesofindia.indiatimes.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T18:00:03+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://static.toiimg.com/photo/msid-137231887,imgsize-287358.cms"
+      },
+      "caption": "BREAKING | Drive safe, pay less: Government links insurance premiums to traffic violations\n\n• Drive safe, pay less: Government links insurance premiums to traffic violations\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_d9b2a0a722f0_INDIA_NEWS",
+      "dedupe_hash": "d9b2a0a722f0",
+      "news_id": "news_d9b2a0a722f0",
+      "movie_id": "news_d9b2a0a722f0",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_d9b2a0a722f0_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_d9b2a0a722f0_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_d9b2a0a722f0_INDIA_NEWS.json",
+      "fields": {
+        "headline": "7 Sabarimala Devotees Burnt Alive As Truck Rams 2 Cars On Andhra Highway",
+        "headline_hi": "आंध्र हाईवे पर ट्रक ने 2 कारों को टक्कर मार दी, 7 सबरीमाला श्रद्धालु जिंदा जल गए",
+        "key_points": [
+          "According to police, the victims belonged to Telangana's Karimnagar and were returning home from Sabarimala in Kerala.",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "पुलिस के मुताबिक, पीड़ित तेलंगाना के करीमनगर के रहने वाले थे और केरल के सबरीमाला से घर लौट रहे थे।",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "NDTV India",
+        "official_source_url": "https://www.ndtv.com/india-news/8-burnt-alive-as-cars-ram-into-truck-on-highway-in-andhra-blow-up-in-flames-hyderabad-bengaluru-telangana-karimnagar-12539280#publisher=newsstand",
+        "official_source_domain": "ndtv.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:38:22+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | 7 Sabarimala Devotees Burnt Alive As Truck Rams 2 Cars On Andhra Highway\n\n• According to police, the victims belonged to Telangana's Karimnagar and were returning home from Sabarimala in Kerala.\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_ef4db9b859c2_INDIA_NEWS",
+      "dedupe_hash": "ef4db9b859c2",
+      "news_id": "news_ef4db9b859c2",
+      "movie_id": "news_ef4db9b859c2",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_ef4db9b859c2_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_ef4db9b859c2_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_ef4db9b859c2_INDIA_NEWS.json",
+      "fields": {
+        "headline": "NEET-PG cut-off lowered by 10 percentile for all categories to fill vacant PG seats",
+        "headline_hi": "रिक्त पीजी सीटों को भरने के लिए सभी श्रेणियों के लिए NEET-PG कट-ऑफ 10 प्रतिशत कम कर दी गई है",
+        "key_points": [
+          "The move came as nearly 20,000 postgraduate medical seats remain vacant across the country.",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "यह कदम देश भर में लगभग 20,000 स्नातकोत्तर मेडिकल सीटें खाली रहने के कारण उठाया गया है।",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Hindustan Times India",
+        "official_source_url": "https://www.hindustantimes.com/india-news/neetpg-cut-off-lowered-by-10-percentile-for-all-categories-to-fill-vacant-pg-seats-101798804462381.html",
+        "official_source_domain": "hindustantimes.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:59:24+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | NEET-PG cut-off lowered by 10 percentile for all categories to fill vacant PG seats\n\n• The move came as nearly 20,000 postgraduate medical seats remain vacant across the country.\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_9a87e7a3c508_INDIA_NEWS",
+      "dedupe_hash": "9a87e7a3c508",
+      "news_id": "news_9a87e7a3c508",
+      "movie_id": "news_9a87e7a3c508",
+      "region": "INDIA",
+      "category": "India & Markets",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_9a87e7a3c508_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_9a87e7a3c508_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_9a87e7a3c508_INDIA_NEWS.json",
+      "fields": {
+        "headline": "US immigration rules from January 2027: Higher Green Card investment, social media checks & new forms among key changes",
+        "headline_hi": "जनवरी 2027 से अमेरिकी आव्रजन नियम: प्रमुख परिवर्तनों में उच्च ग्रीन कार्ड निवेश, सोशल मीडिया जांच और नए फॉर्म",
+        "key_points": [
+          "US immigration rules are changing in 2027, with higher EB-5 Green Card investment thresholds, revised application forms, five-year social media disclosures for citizen...",
+          "Key update under India & Markets.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "2027 में अमेरिकी आव्रजन नियम बदल रहे हैं, जिसमें उच्च ईबी-5 ग्रीन कार्ड निवेश सीमा, संशोधित आवेदन पत्र, नागरिकों के लिए पांच साल का सोशल मीडिया खुलासा शामिल है...",
+          "भारत और बाज़ार के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Livemint News",
+        "official_source_url": "https://www.livemint.com/news/us-news/us-immigration-rules-from-january-2027-higher-green-card-investment-social-media-checks-new-forms-among-key-chan-11798826441983.html",
+        "official_source_domain": "livemint.com",
+        "category": "India & Markets",
+        "region": "INDIA",
+        "published_at": "2027-01-01T18:33:08+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | US immigration rules from January 2027: Higher Green Card investment, social media checks & new forms among key changes\n\n• US immigration rules are changing in 2027, with higher EB-5 Green Card investment thresholds, revised application forms, five-year social media disclosures for citizen...\n• Key update under India & Markets.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: India & Markets\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_cc1909474a9c_INDIA_NEWS",
+      "dedupe_hash": "cc1909474a9c",
+      "news_id": "news_cc1909474a9c",
+      "movie_id": "news_cc1909474a9c",
+      "region": "INDIA",
+      "category": "Business & India",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_cc1909474a9c_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_cc1909474a9c_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_cc1909474a9c_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Assam aims to emerge as rare earth-based manufacturing hub within a decade: Himanta",
+        "headline_hi": "असम का लक्ष्य एक दशक के भीतर दुर्लभ पृथ्वी आधारित विनिर्माण केंद्र के रूप में उभरना है: हिमंत",
+        "key_points": [
+          "The Geological Survey of India (GSI) has completed the survey of the Jashora block up to the G2 stage, making it ready for auction, Chief Minister Himanta Biswa Sarma...",
+          "Key update under Business & India.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "भारतीय भूवैज्ञानिक सर्वेक्षण (जीएसआई) ने जशोरा ब्लॉक का जी2 चरण तक सर्वेक्षण पूरा कर लिया है, जिससे यह नीलामी के लिए तैयार हो गया है, मुख्यमंत्री हिमंत बिस्वा सरमा...",
+          "व्यवसाय और भारत के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "CNBC-TV18 India",
+        "official_source_url": "https://www.cnbctv18.com/india/assam-aims-to-emerge-as-rare-earth-based-manufacturing-hub-within-a-decade-himanta-20064327.htm",
+        "official_source_domain": "cnbctv18.com",
+        "category": "Business & India",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:42:41+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Assam aims to emerge as rare earth-based manufacturing hub within a decade: Himanta\n\n• The Geological Survey of India (GSI) has completed the survey of the Jashora block up to the G2 stage, making it ready for auction, Chief Minister Himanta Biswa Sarma...\n• Key update under Business & India.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: Business & India\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_8a1259b6b473_INDIA_NEWS",
+      "dedupe_hash": "8a1259b6b473",
+      "news_id": "news_8a1259b6b473",
+      "movie_id": "news_8a1259b6b473",
+      "region": "INDIA",
+      "category": "India",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_8a1259b6b473_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_8a1259b6b473_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_8a1259b6b473_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Kashmir avalanches kill at least 72 people",
+        "headline_hi": "कश्मीर में हिमस्खलन से कम से कम 72 लोगों की मौत हो गई",
+        "key_points": [
+          "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+          "Key update under India.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "मरने वालों की संख्या बढ़ने की आशंका है क्योंकि भारत प्रशासित कश्मीर के सुदूर गाँव में बचाव अभियान जारी है।",
+          "भारत के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "BBC News India",
+        "official_source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "official_source_domain": "bbc.co.uk",
+        "category": "India",
+        "region": "INDIA",
+        "published_at": "2027-01-01T18:29:39+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
+      },
+      "caption": "BREAKING | Kashmir avalanches kill at least 72 people\n\n• The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.\n• Key update under India.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: India\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_940fd09e94e1_INDIA_NEWS",
+      "dedupe_hash": "940fd09e94e1",
+      "news_id": "news_940fd09e94e1",
+      "movie_id": "news_940fd09e94e1",
+      "region": "INDIA",
+      "category": "Hindi News",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_940fd09e94e1_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_940fd09e94e1_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_940fd09e94e1_INDIA_NEWS.json",
+      "fields": {
+        "headline": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
+        "headline_hi": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
+        "key_points": [
+          "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब...",
+          "Key update under Hindi News.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब...",
+          "Key update under Hindi News.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "source_name": "BBC Hindi (हिंदी)",
+        "official_source_url": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
+        "official_source_domain": "bbc.com",
+        "category": "Hindi News",
+        "region": "INDIA",
+        "published_at": "2027-01-01T16:06:05+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57fb/live/5e94fcb0-05f7-11f2-9482-1fe8b740ebf2.png"
+      },
+      "caption": "ब्रेकिंग न्यूज़ | पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा\n\n• पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब...\n• Key update under Hindi News.\n• Stay updated with Daily News Patrika for further developments.\n\nक्षेत्र: INDIA | विषय: Hindi News\nप्रस्तुतकर्ता: Daily News Patrika\n\n#DailyNewsPatrika #HindiNews #BreakingNews #Headlines"
+    },
+    {
+      "job_id": "news_1521efb82a3c_WORLDWIDE_NEWS",
+      "dedupe_hash": "1521efb82a3c",
+      "news_id": "news_1521efb82a3c",
+      "movie_id": "news_1521efb82a3c",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_1521efb82a3c_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_1521efb82a3c_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_1521efb82a3c_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "headline_hi": "कश्मीर के ग्रामीणों ने बीबीसी को बताया कि उन्होंने हिमस्खलन से बचे लोगों के लिए कई दिनों तक खुदाई की",
+        "key_points": [
+          "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "मोबाइल नेटवर्क बंद होने और सड़कें अवरुद्ध होने के कारण स्थानीय लोगों को अकेले ही जीवित बचे लोगों की तलाश करनी पड़ी।",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "BBC News World",
+        "official_source_url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "official_source_domain": "bbc.co.uk",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:37:50+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      "caption": "BREAKING | Kashmir villagers tell BBC they dug for avalanche survivors for days\n\n• Local people were left to search for survivors on their own as mobile networks were down and roads blocked.\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_93c0dcb65e02_WORLDWIDE_NEWS",
+      "dedupe_hash": "93c0dcb65e02",
+      "news_id": "news_93c0dcb65e02",
+      "movie_id": "news_93c0dcb65e02",
+      "region": "WORLDWIDE",
+      "category": "International",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_93c0dcb65e02_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_93c0dcb65e02_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_93c0dcb65e02_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "UN force begins ‘orderly’ withdrawal from Lebanon",
+        "headline_hi": "संयुक्त राष्ट्र सेना ने लेबनान से 'व्यवस्थित' वापसी शुरू की",
+        "key_points": [
+          "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by...",
+          "Key update under International.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "इज़राइल और संयुक्त राज्य अमेरिका ने इसकी वापसी की मांग की थी, लेकिन फ्रांस ने अपने कुछ मिशनों को 2027 तक बढ़ाने के लिए अभियान चलाया, जिसे दिसंबर में मंजूरी दे दी गई...",
+          "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu World",
+        "official_source_url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "International",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:34:40+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | UN force begins ‘orderly’ withdrawal from Lebanon\n\n• Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by...\n• Key update under International.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: International\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_f25bdc4f1a0c_WORLDWIDE_NEWS",
+      "dedupe_hash": "f25bdc4f1a0c",
+      "news_id": "news_f25bdc4f1a0c",
+      "movie_id": "news_f25bdc4f1a0c",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_f25bdc4f1a0c_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_f25bdc4f1a0c_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_f25bdc4f1a0c_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Wisconsin Bank's $502,323 Foreclosure Fee Claim Cut to $1, Then Raised to $368,000 by Judges",
+        "headline_hi": "विस्कॉन्सिन बैंक के $502,323 फौजदारी शुल्क दावे को घटाकर $1 कर दिया गया, फिर न्यायाधीशों द्वारा इसे बढ़ाकर $368,000 कर दिया गया",
+        "key_points": [
+          "A Wisconsin appeals court upheld a revised foreclosure judgment after a lender’s delay reduced interest and fees.",
+          "David and Judy Berkowski stopped mortgage payments in 2009, and Bank of New York Mellon filed foreclosure proceedings in 2016.",
+          "After a 2019 order and years of inaction, a judge removed accrued interest and mediation costs, set attorney fees at one dollar, then awarded $181,558.57 for taxes and...",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "एक ऋणदाता की देरी से ब्याज और शुल्क कम होने के बाद विस्कॉन्सिन अपील अदालत ने संशोधित फौजदारी फैसले को बरकरार रखा।",
+          "डेविड और जूडी बर्कोव्स्की ने 2009 में बंधक भुगतान रोक दिया, और बैंक ऑफ न्यूयॉर्क मेलन ने 2016 में फौजदारी कार्यवाही दायर की।",
+          "2019 के आदेश और वर्षों की निष्क्रियता के बाद, एक न्यायाधीश ने अर्जित ब्याज और मध्यस्थता लागत को हटा दिया, वकील की फीस एक डॉलर निर्धारित की, फिर करों के लिए $181,558.57 का पुरस्कार दिया और...",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Times of India World",
+        "official_source_url": "https://timesofindia.indiatimes.com/world/us/a-wisconsin-couple-stopped-paying-their-mortgage-in-2009-and-the-bank-was-so-slow-over-the-foreclosure-that-a-judge-cut-its-legal-fees-to-1-it-later-sought-502323-and-judges-have-now-upheld-about-368000/articleshow/137170502.cms",
+        "official_source_domain": "timesofindia.indiatimes.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T18:28:00+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://static.toiimg.com/photo/msid-137170659,imgsize-120571.cms"
+      },
+      "caption": "BREAKING | Wisconsin Bank's $502,323 Foreclosure Fee Claim Cut to $1, Then Raised to $368,000 by Judges\n\n• A Wisconsin appeals court upheld a revised foreclosure judgment after a lender’s delay reduced interest and fees.\n• David and Judy Berkowski stopped mortgage payments in 2009, and Bank of New York Mellon filed foreclosure proceedings in 2016.\n• After a 2019 order and years of inaction, a judge removed accrued interest and mediation costs, set attorney fees at one dollar, then awarded $181,558.57 for taxes and...\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_b0dd49155480_WORLDWIDE_NEWS",
+      "dedupe_hash": "b0dd49155480",
+      "news_id": "news_b0dd49155480",
+      "movie_id": "news_b0dd49155480",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_b0dd49155480_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_b0dd49155480_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_b0dd49155480_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Cuba relying on China to develop drones, US intel assessment claims",
+        "headline_hi": "अमेरिकी खुफिया आकलन का दावा है कि क्यूबा ड्रोन विकसित करने के लिए चीन पर निर्भर है",
+        "key_points": [
+          "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "नई रिपोर्ट में अमेरिकी हमले पर बढ़ते सवालों के बीच हवाना के बीजिंग के साथ बढ़ते सैन्य संबंधों का खुलासा किया गया है।",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Al Jazeera English",
+        "official_source_url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+        "official_source_domain": "aljazeera.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:42:13+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Cuba relying on China to develop drones, US intel assessment claims\n\n• The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_fa75e557a7dd_WORLDWIDE_NEWS",
+      "dedupe_hash": "fa75e557a7dd",
+      "news_id": "news_fa75e557a7dd",
+      "movie_id": "news_fa75e557a7dd",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_fa75e557a7dd_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_fa75e557a7dd_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_fa75e557a7dd_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "California starts new year drenched by powerful winter storm",
+        "headline_hi": "कैलिफ़ोर्निया में नए साल की शुरुआत शक्तिशाली शीतकालीन तूफ़ान से हुई",
+        "key_points": [
+          "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s...",
+          "After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the n...",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "तीन दिनों की आंधी के बाद थोड़ी राहत के बाद शुक्रवार को अधिकांश समय बारिश जारी रहने की उम्मीद है, नए साल के मौके पर कैलिफोर्निया में एक और शक्तिशाली शीतकालीन तूफान आया...",
+          "तीन दिनों की आंधी के बाद थोड़ी राहत के बाद, मौसम विज्ञानियों ने चेतावनी दी कि रात में मौज-मस्ती करने वालों के बजने के समय सबसे तेज बारिश शुरू होने की उम्मीद है...",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Guardian World",
+        "official_source_url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+        "official_source_domain": "theguardian.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T18:12:38+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | California starts new year drenched by powerful winter storm\n\n• Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s...\n• After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the n...\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_7bc588b8686a_USA_NEWS",
+      "dedupe_hash": "7bc588b8686a",
+      "news_id": "news_7bc588b8686a",
+      "movie_id": "news_7bc588b8686a",
+      "region": "USA",
+      "category": "Tech & Startups",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "neo_brutalist_browser",
+      "target_image_path": "out/queue/news_7bc588b8686a_USA_NEWS.png",
+      "target_story_path": "out/queue/news_7bc588b8686a_USA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_7bc588b8686a_USA_NEWS.json",
+      "fields": {
+        "headline": "How to regain control of your feed if you’re sticking with social media",
+        "headline_hi": "यदि आप सोशल मीडिया से चिपके हुए हैं तो अपने फ़ीड पर नियंत्रण कैसे पुनः प्राप्त करें",
+        "key_points": [
+          "Quitting social media is easier said than done.",
+          "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "Key update under Tech & Startups.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "सोशल मीडिया छोड़ना कहने से जितना आसान है, करने में उतना आसान नहीं है।",
+          "लेकिन, यदि आप अपने फ़ीड से थक चुके हैं और सोशल मीडिया को पूरी तरह से छोड़ने के लिए तैयार नहीं हैं, तो आप अपने फ़ीड को पुनः प्राप्त करने और इसे आपके लिए फिर से काम करने के लिए कदम उठा सकते हैं।",
+          "टेक और स्टार्टअप के अंतर्गत मुख्य अपडेट।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "TechCrunch",
+        "official_source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "official_source_domain": "techcrunch.com",
+        "category": "Tech & Startups",
+        "region": "USA",
+        "published_at": "2027-01-01T18:00:00+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | How to regain control of your feed if you’re sticking with social media\n\n• Quitting social media is easier said than done.\n• But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.\n• Key update under Tech & Startups.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: USA | Category: Tech & Startups\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_05b6eac4a50e_INDIA_NEWS",
+      "dedupe_hash": "05b6eac4a50e",
+      "news_id": "news_05b6eac4a50e",
+      "movie_id": "news_05b6eac4a50e",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_05b6eac4a50e_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_05b6eac4a50e_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_05b6eac4a50e_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Lights, music and colour mark opening of ‘Visakha Utsav 2027’",
+        "headline_hi": "रोशनी, संगीत और रंगों के साथ 'विशाखा उत्सव 2027' की शुरुआत",
+        "key_points": [
+          "Lights, music and colour mark opening of ‘Visakha Utsav 2027’",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "रोशनी, संगीत और रंगों के साथ 'विशाखा उत्सव 2027' की शुरुआत",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu National",
+        "official_source_url": "https://www.thehindu.com/news/national/andhra-pradesh/lights-music-and-colour-mark-opening-of-visakha-utsav-2027/article71881283.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T18:10:31+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Lights, music and colour mark opening of ‘Visakha Utsav 2027’\n\n• Lights, music and colour mark opening of ‘Visakha Utsav 2027’\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_a1ba33c468d7_INDIA_NEWS",
+      "dedupe_hash": "a1ba33c468d7",
+      "news_id": "news_a1ba33c468d7",
+      "movie_id": "news_a1ba33c468d7",
+      "region": "INDIA",
+      "category": "Business & Economy",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_a1ba33c468d7_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_a1ba33c468d7_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_a1ba33c468d7_INDIA_NEWS.json",
+      "fields": {
+        "headline": "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
+        "headline_hi": "तीसरी तिमाही तक एनएमडीसी लौह अयस्क का उत्पादन 19.5% बढ़कर 44 मीट्रिक टन हो गया",
+        "key_points": [
+          "“We remain focused on strengthening evacuation efficiencies to match our robust production momentum,” CMD Amitava Mukherjee said.",
+          "Key update under Business & Economy.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "सीएमडी अमिताव मुखर्जी ने कहा, \"हम अपनी मजबूत उत्पादन गति से मेल खाने के लिए निकासी क्षमता को मजबूत करने पर ध्यान केंद्रित कर रहे हैं।\"",
+          "व्यवसाय एवं अर्थव्यवस्था के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu Business",
+        "official_source_url": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "Business & Economy",
+        "region": "INDIA",
+        "published_at": "2027-01-01T15:44:13+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | NMDC iron ore output rose 19.5% to 44 MT upto Q3\n\n• “We remain focused on strengthening evacuation efficiencies to match our robust production momentum,” CMD Amitava Mukherjee said.\n• Key update under Business & Economy.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: Business & Economy\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_0c7b6b5c7903_INDIA_NEWS",
+      "dedupe_hash": "0c7b6b5c7903",
+      "news_id": "news_0c7b6b5c7903",
+      "movie_id": "news_0c7b6b5c7903",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_0c7b6b5c7903_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_0c7b6b5c7903_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_0c7b6b5c7903_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Bengal police arrest trucker over threat to CM, find Pakistan and Bangladesh social links",
+        "headline_hi": "बंगाल पुलिस ने सीएम को धमकी देने वाले ट्रक चालक को गिरफ्तार किया, पाकिस्तान और बांग्लादेश के बीच सामाजिक संबंधों का पता लगाया",
+        "key_points": [
+          "Bengal police arrest trucker over threat to CM, find Pakistan and Bangladesh social links",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "बंगाल पुलिस ने सीएम को धमकी देने वाले ट्रक चालक को गिरफ्तार किया, पाकिस्तान और बांग्लादेश के बीच सामाजिक संबंधों का पता लगाया",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Times of India",
+        "official_source_url": "https://timesofindia.indiatimes.com/india/bengal-police-arrest-trucker-over-threat-to-cm-find-pakistan-and-bangladesh-social-links/articleshow/137227887.cms",
+        "official_source_domain": "timesofindia.indiatimes.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T16:05:03+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://static.toiimg.com/photo/msid-137229020,imgsize-34934.cms"
+      },
+      "caption": "BREAKING | Bengal police arrest trucker over threat to CM, find Pakistan and Bangladesh social links\n\n• Bengal police arrest trucker over threat to CM, find Pakistan and Bangladesh social links\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_0dcc375f3836_INDIA_NEWS",
+      "dedupe_hash": "0dcc375f3836",
+      "news_id": "news_0dcc375f3836",
+      "movie_id": "news_0dcc375f3836",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_0dcc375f3836_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_0dcc375f3836_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_0dcc375f3836_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Police Seek Civil Hospital Opinion on 14-Year-Old's 'Wrong' Cancer Diagnosis",
+        "headline_hi": "पुलिस ने 14 वर्षीय बच्चे के 'गलत' कैंसर निदान पर सिविल अस्पताल की राय मांगी",
+        "key_points": [
+          "The Civil Hospital will set up an expert committee which will submit a report as to whether it was a case of medical negligence, said police.",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "पुलिस ने कहा कि सिविल अस्पताल एक विशेषज्ञ समिति गठित करेगा जो एक रिपोर्ट सौंपेगी कि क्या यह चिकित्सकीय लापरवाही का मामला है।",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "NDTV India",
+        "official_source_url": "https://www.ndtv.com/india-news/police-seek-civil-hospital-opinion-on-14-year-olds-wrong-cancer-diagnosis-12539731#publisher=newsstand",
+        "official_source_domain": "ndtv.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:12:02+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Police Seek Civil Hospital Opinion on 14-Year-Old's 'Wrong' Cancer Diagnosis\n\n• The Civil Hospital will set up an expert committee which will submit a report as to whether it was a case of medical negligence, said police.\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_3f88b12db2e9_INDIA_NEWS",
+      "dedupe_hash": "3f88b12db2e9",
+      "news_id": "news_3f88b12db2e9",
+      "movie_id": "news_3f88b12db2e9",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_3f88b12db2e9_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_3f88b12db2e9_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_3f88b12db2e9_INDIA_NEWS.json",
+      "fields": {
+        "headline": "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA",
+        "headline_hi": "'सरकार बदलने से मुकदमा खत्म नहीं हो सकता': राजस्थान HC ने बीजेपी प्रदेश अध्यक्ष, पूर्व विधायक के खिलाफ 1988 का मामला फिर से खोला",
+        "key_points": [
+          "The Rajasthan High Court set aside a 2004 order that let the government withdraw a 1988 Pali case against 28 accused, including Madan Rathore.",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "राजस्थान उच्च न्यायालय ने 2004 के उस आदेश को रद्द कर दिया जिसमें सरकार को मदन राठौड़ सहित 28 आरोपियों के खिलाफ 1988 के पाली मामले को वापस लेने की अनुमति दी गई थी।",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Hindustan Times India",
+        "official_source_url": "https://www.hindustantimes.com/india-news/change-of-govt-can-t-end-trial-rajasthan-hc-reopens-1988-case-against-bjp-state-president-ex-mla-101798822977667.html",
+        "official_source_domain": "hindustantimes.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:36:31+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | ‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA\n\n• The Rajasthan High Court set aside a 2004 order that let the government withdraw a 1988 Pali case against 28 accused, including Madan Rathore.\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_e2aff3fea815_INDIA_NEWS",
+      "dedupe_hash": "e2aff3fea815",
+      "news_id": "news_e2aff3fea815",
+      "movie_id": "news_e2aff3fea815",
+      "region": "INDIA",
+      "category": "India & Markets",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_e2aff3fea815_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_e2aff3fea815_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_e2aff3fea815_INDIA_NEWS.json",
+      "fields": {
+        "headline": "New foreign trip rules 2027: Travelling abroad? Good news as India ends boarding pass stamping at immigration counters",
+        "headline_hi": "नए विदेश यात्रा नियम 2027: विदेश यात्रा? अच्छी ख़बर है कि भारत ने आव्रजन काउंटरों पर बोर्डिंग पास पर मोहर लगाना बंद कर दिया है",
+        "key_points": [
+          "On December 30, the Bureau of Immigration, Government of India, announced a change regarding foreign travel, allowing digital boarding passes.",
+          "Key update under India & Markets.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "30 दिसंबर को, भारत सरकार के आव्रजन ब्यूरो ने डिजिटल बोर्डिंग पास की अनुमति देते हुए विदेश यात्रा के संबंध में एक बदलाव की घोषणा की।",
+          "भारत और बाज़ार के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Livemint News",
+        "official_source_url": "https://www.livemint.com/news/india/new-foreign-trip-rules-2027-travelling-abroad-good-news-as-india-ends-boarding-pass-stamping-at-immigration-counters-11798827112089.html",
+        "official_source_domain": "livemint.com",
+        "category": "India & Markets",
+        "region": "INDIA",
+        "published_at": "2027-01-01T18:21:54+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | New foreign trip rules 2027: Travelling abroad? Good news as India ends boarding pass stamping at immigration counters\n\n• On December 30, the Bureau of Immigration, Government of India, announced a change regarding foreign travel, allowing digital boarding passes.\n• Key update under India & Markets.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: India & Markets\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_5818f9ac6b66_WORLDWIDE_NEWS",
+      "dedupe_hash": "5818f9ac6b66",
+      "news_id": "news_5818f9ac6b66",
+      "movie_id": "news_5818f9ac6b66",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_5818f9ac6b66_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_5818f9ac6b66_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_5818f9ac6b66_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Powerful storm threatens second tornado near Los Angeles",
+        "headline_hi": "शक्तिशाली तूफान से लॉस एंजिल्स के पास दूसरे बवंडर का खतरा है",
+        "key_points": [
+          "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "दक्षिणी कैलिफ़ोर्निया अत्यधिक वर्षा, तेज़ हवाओं और संभावित बाढ़ से जूझ रहा है।",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "BBC News World",
+        "official_source_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "official_source_domain": "bbc.co.uk",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T16:37:30+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
+      },
+      "caption": "BREAKING | Powerful storm threatens second tornado near Los Angeles\n\n• Southern California grappling with excessive rainfall, high winds, and potential flooding.\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_244b2d2b0f5f_WORLDWIDE_NEWS",
+      "dedupe_hash": "244b2d2b0f5f",
+      "news_id": "news_244b2d2b0f5f",
+      "movie_id": "news_244b2d2b0f5f",
+      "region": "WORLDWIDE",
+      "category": "International",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_244b2d2b0f5f_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_244b2d2b0f5f_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_244b2d2b0f5f_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
+        "headline_hi": "नए साल के जश्न की मुख्य बातें: विश्व आशाओं और चिंतन के साथ 2027 का स्वागत करता है",
+        "key_points": [
+          "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as...",
+          "Key update under International.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "दुनिया ने शुक्रवार तड़के आतिशबाजी और पार्टियों के साथ 2027 की शुरुआत की, जो एक साल के संघर्ष, ऊर्जा की कीमतों के झटके और एआई खतरों के साथ-साथ... को पीछे छोड़ गई।",
+          "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu World",
+        "official_source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "International",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:09:05+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | New Year celebrations Highlights: World welcomes 2027 with hopes and reflection\n\n• The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as...\n• Key update under International.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: International\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_d6b4c72391e8_WORLDWIDE_NEWS",
+      "dedupe_hash": "d6b4c72391e8",
+      "news_id": "news_d6b4c72391e8",
+      "movie_id": "news_d6b4c72391e8",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_d6b4c72391e8_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_d6b4c72391e8_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_d6b4c72391e8_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "UK homeowner's 2-metre fence rejected as concrete posts faced road, making it look backwards",
+        "headline_hi": "यूके के गृहस्वामी की 2 मीटर की बाड़ को खारिज कर दिया गया क्योंकि कंक्रीट के खंभे सड़क के सामने थे, जिससे यह पीछे की ओर दिखता था",
+        "key_points": [
+          "UK homeowner's 2-metre fence rejected as concrete posts faced road, making it look backwards",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "यूके के गृहस्वामी की 2 मीटर की बाड़ को खारिज कर दिया गया क्योंकि कंक्रीट के खंभे सड़क के सामने थे, जिससे यह पीछे की ओर दिखता था",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Times of India World",
+        "official_source_url": "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-put-up-a-2-metre-fence-behind-a-stone-wall-an-inspector-said-its-height-was-not-the-problem-but-its-concrete-posts-faced-the-road-and-made-it-look-as-if-it-had-been-built-the-wrong-way-round/articleshow/137188449.cms",
+        "official_source_domain": "timesofindia.indiatimes.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T18:27:00+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://static.toiimg.com/photo/msid-137188496,imgsize-632161.cms"
+      },
+      "caption": "BREAKING | UK homeowner's 2-metre fence rejected as concrete posts faced road, making it look backwards\n\n• UK homeowner's 2-metre fence rejected as concrete posts faced road, making it look backwards\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_d4442f00c4e4_WORLDWIDE_NEWS",
+      "dedupe_hash": "d4442f00c4e4",
+      "news_id": "news_d4442f00c4e4",
+      "movie_id": "news_d4442f00c4e4",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_d4442f00c4e4_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_d4442f00c4e4_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_d4442f00c4e4_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+        "headline_hi": "भारत प्रशासित कश्मीर में दो हिमस्खलनों में 72 लोगों की मौत के बाद भी बचाव कार्य जारी है",
+        "key_points": [
+          "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "हिमस्खलन के कारण गुंड गुल शेख और अब्दुलाहन गांवों का संपर्क टूट गया है, जिसके बाद कई लोग लापता हैं।",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Al Jazeera English",
+        "official_source_url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+        "official_source_domain": "aljazeera.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:33:51+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Rescues continue as 72 die in two avalanches in Indian-administered Kashmir\n\n• Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_31bf0a83dbfd_WORLDWIDE_NEWS",
+      "dedupe_hash": "31bf0a83dbfd",
+      "news_id": "news_31bf0a83dbfd",
+      "movie_id": "news_31bf0a83dbfd",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_31bf0a83dbfd_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_31bf0a83dbfd_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_31bf0a83dbfd_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Virginia governor declares state of emergency to tackle cyber threats",
+        "headline_hi": "वर्जीनिया के गवर्नर ने साइबर खतरों से निपटने के लिए आपातकाल की घोषणा की",
+        "key_points": [
+          "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a st...",
+          "The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all...",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "अबीगैल स्पैनबर्गर ने पिछले महीने एजेंसियों पर एआई-संचालित हमलों से निपटने के लिए वर्जीनिया को पांचवां राज्य बनाया, वर्जीनिया के गवर्नर, अबीगैल स्पैनबर्गर ने एक कदम की घोषणा की है...",
+          "डेमोक्रेट ने 31 दिसंबर को घोषणा जारी की, और एक प्रेस विज्ञप्ति में कहा कि कार्रवाई \"सुनिश्चित करती है कि वर्जीनिया तेजी से संसाधनों को तैनात कर सकती है, सभी में समन्वय कर सकती है...",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Guardian World",
+        "official_source_url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+        "official_source_domain": "theguardian.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:41:06+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Virginia governor declares state of emergency to tackle cyber threats\n\n• Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a st...\n• The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all...\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_6ebbd8dd7825_USA_NEWS",
+      "dedupe_hash": "6ebbd8dd7825",
+      "news_id": "news_6ebbd8dd7825",
+      "movie_id": "news_6ebbd8dd7825",
+      "region": "USA",
+      "category": "Tech & Startups",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "neo_brutalist_browser",
+      "target_image_path": "out/queue/news_6ebbd8dd7825_USA_NEWS.png",
+      "target_story_path": "out/queue/news_6ebbd8dd7825_USA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_6ebbd8dd7825_USA_NEWS.json",
+      "fields": {
+        "headline": "SPACs are back, and robot makers are lining up to use them",
+        "headline_hi": "एसपीएसी वापस आ गए हैं, और रोबोट निर्माता उनका उपयोग करने के लिए कतार में हैं",
+        "key_points": [
+          "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "Key update under Tech & Startups.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "विशेष प्रयोजन अधिग्रहण कंपनियों के साथ विलय 2026 में सार्वजनिक बाजारों के लिए एक पसंदीदा मार्ग था।",
+          "टेक और स्टार्टअप के अंतर्गत मुख्य अपडेट।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "TechCrunch",
+        "official_source_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "official_source_domain": "techcrunch.com",
+        "category": "Tech & Startups",
+        "region": "USA",
+        "published_at": "2027-01-01T17:00:00+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | SPACs are back, and robot makers are lining up to use them\n\n• Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.\n• Key update under Tech & Startups.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: USA | Category: Tech & Startups\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_6b7e13404dcf_INDIA_NEWS",
+      "dedupe_hash": "6b7e13404dcf",
+      "news_id": "news_6b7e13404dcf",
+      "movie_id": "news_6b7e13404dcf",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_6b7e13404dcf_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_6b7e13404dcf_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_6b7e13404dcf_INDIA_NEWS.json",
+      "fields": {
+        "headline": "J&K avalanche LIVE updates: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+        "headline_hi": "जम्मू-कश्मीर हिमस्खलन लाइव अपडेट: मरने वालों की संख्या बढ़कर 72 हुई; जम्मू-कश्मीर के मुख्यमंत्री का कहना है कि शमन कार्यों में देरी की जांच के आदेश दिए गए हैं",
+        "key_points": [
+          "Rescue operations had to be halted as darkness set in and bad weather continued",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "अंधेरा होने और खराब मौसम जारी रहने के कारण बचाव अभियान रोकना पड़ा",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu National",
+        "official_source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T18:01:08+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | J&K avalanche LIVE updates: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works\n\n• Rescue operations had to be halted as darkness set in and bad weather continued\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_b7f31d23b7c1_INDIA_NEWS",
+      "dedupe_hash": "b7f31d23b7c1",
+      "news_id": "news_b7f31d23b7c1",
+      "movie_id": "news_b7f31d23b7c1",
+      "region": "INDIA",
+      "category": "Business & Economy",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_b7f31d23b7c1_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_b7f31d23b7c1_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_b7f31d23b7c1_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+        "headline_hi": "कच्चे तेल, डॉलर के वजन के कारण रुपया 2027 का पहला सत्र कमजोर होकर 93.55 पर समाप्त हुआ",
+        "key_points": [
+          "“Overall, the rupee ended marginally weaker, with the strong dollar and elevated crude prices continuing to pose challenges,” said Anil Kumar Bhansali, head of treasur...",
+          "Key update under Business & Economy.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "ट्रेजरी के प्रमुख अनिल कुमार भंसाली ने कहा, \"कुल मिलाकर, रुपया मामूली रूप से कमजोर होकर बंद हुआ, मजबूत डॉलर और ऊंची कच्चे तेल की कीमतें चुनौतियां बनी हुई हैं।\"",
+          "व्यवसाय एवं अर्थव्यवस्था के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu Business",
+        "official_source_url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "Business & Economy",
+        "region": "INDIA",
+        "published_at": "2027-01-01T15:30:20+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh\n\n• “Overall, the rupee ended marginally weaker, with the strong dollar and elevated crude prices continuing to pose challenges,” said Anil Kumar Bhansali, head of treasur...\n• Key update under Business & Economy.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: Business & Economy\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_6718ccb57a85_INDIA_NEWS",
+      "dedupe_hash": "6718ccb57a85",
+      "news_id": "news_6718ccb57a85",
+      "movie_id": "news_6718ccb57a85",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_6718ccb57a85_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_6718ccb57a85_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_6718ccb57a85_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Delimitation commission moves to induct 10 members; Om Birla, assembly speakers asked to nominate MPs, MLAs",
+        "headline_hi": "परिसीमन आयोग ने 10 सदस्यों को शामिल करने का कदम उठाया; ओम बिरला ने विधानसभा अध्यक्षों से सांसदों, विधायकों को मनोनीत करने को कहा",
+        "key_points": [
+          "Delimitation commission moves to induct 10 members; Om Birla, assembly speakers asked to nominate MPs, MLAs",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "परिसीमन आयोग ने 10 सदस्यों को शामिल करने का कदम उठाया; ओम बिरला ने विधानसभा अध्यक्षों से सांसदों, विधायकों को मनोनीत करने को कहा",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Times of India",
+        "official_source_url": "https://timesofindia.indiatimes.com/india/delimitation-commission-moves-to-induct-10-members-om-birla-assembly-speakers-asked-to-nominate-mps-mlas/articleshow/137228789.cms",
+        "official_source_domain": "timesofindia.indiatimes.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T16:00:19+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://static.toiimg.com/photo/msid-137228857,imgsize-87668.cms"
+      },
+      "caption": "BREAKING | Delimitation commission moves to induct 10 members; Om Birla, assembly speakers asked to nominate MPs, MLAs\n\n• Delimitation commission moves to induct 10 members; Om Birla, assembly speakers asked to nominate MPs, MLAs\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_c982ccda6268_INDIA_NEWS",
+      "dedupe_hash": "c982ccda6268",
+      "news_id": "news_c982ccda6268",
+      "movie_id": "news_c982ccda6268",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_c982ccda6268_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_c982ccda6268_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_c982ccda6268_INDIA_NEWS.json",
+      "fields": {
+        "headline": "'44 Seats Not Acceptable': Congress' Rajendra Gautam Throws 'Self-Respect' Jibe At Samajwadi Party",
+        "headline_hi": "'44 सीटें स्वीकार्य नहीं': कांग्रेस के राजेंद्र गौतम ने समाजवादी पार्टी पर 'आत्मसम्मान' का तंज कसा",
+        "key_points": [
+          "Responding to the SP's reported demand that the Congress share names of candidates too, Gautam said, \"We have candidates on all 403 seats and will reveal them very soon.\"",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "सपा की कथित मांग पर प्रतिक्रिया देते हुए कि कांग्रेस भी उम्मीदवारों के नाम साझा करे, गौतम ने कहा, \"हमारे पास सभी 403 सीटों पर उम्मीदवार हैं और हम जल्द ही उनका खुलासा करेंगे।\"",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "NDTV India",
+        "official_source_url": "https://www.ndtv.com/india-news/44-seats-not-acceptable-congress-rajendra-gautam-throws-self-respect-jibe-at-samajwadi-party-12539720#publisher=newsstand",
+        "official_source_domain": "ndtv.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:01:27+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | '44 Seats Not Acceptable': Congress' Rajendra Gautam Throws 'Self-Respect' Jibe At Samajwadi Party\n\n• Responding to the SP's reported demand that the Congress share names of candidates too, Gautam said, \"We have candidates on all 403 seats and will reveal them very soon.\"\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_2631c04073ec_INDIA_NEWS",
+      "dedupe_hash": "2631c04073ec",
+      "news_id": "news_2631c04073ec",
+      "movie_id": "news_2631c04073ec",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_2631c04073ec_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_2631c04073ec_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_2631c04073ec_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Kerala court sentences man to 10 years in jail for sexually abusing daughter",
+        "headline_hi": "केरल की अदालत ने बेटी का यौन शोषण करने वाले व्यक्ति को 10 साल जेल की सजा सुनाई",
+        "key_points": [
+          "Thiruvananthapuram Fast Track Special Court judge Anju Meera Birla also imposed a fine of ₹27,000 on the accused.",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "तिरुवनंतपुरम फास्ट ट्रैक स्पेशल कोर्ट की जज अंजू मीरा बिड़ला ने आरोपी पर ₹27,000 का जुर्माना भी लगाया।",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Hindustan Times India",
+        "official_source_url": "https://www.hindustantimes.com/india-news/kerala-court-sentences-man-to-10-years-in-jail-for-sexually-abusing-daughter-101798824122806.html",
+        "official_source_domain": "hindustantimes.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:33:04+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Kerala court sentences man to 10 years in jail for sexually abusing daughter\n\n• Thiruvananthapuram Fast Track Special Court judge Anju Meera Birla also imposed a fine of ₹27,000 on the accused.\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_87c18be67255_INDIA_NEWS",
+      "dedupe_hash": "87c18be67255",
+      "news_id": "news_87c18be67255",
+      "movie_id": "news_87c18be67255",
+      "region": "INDIA",
+      "category": "India & Markets",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_87c18be67255_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_87c18be67255_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_87c18be67255_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Whopping! Elon Musk’s ₹89 lakh crore net worth beats GDP of Belgium, Argentina, and Samsung’s market value",
+        "headline_hi": "बहुत बढ़िया! एलोन मस्क की ₹89 लाख करोड़ की कुल संपत्ति बेल्जियम, अर्जेंटीना की जीडीपी और सैमसंग के बाजार मूल्य से अधिक है",
+        "key_points": [
+          "Elon Musk's year-end wealth was higher than the gross domestic product (GDP) of countries such as Argentina and Belgium, according to estimates by the International Mo...",
+          "Key update under India & Markets.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "इंटरनेशनल मो के अनुमान के मुताबिक एलन मस्क की साल के अंत में संपत्ति अर्जेंटीना और बेल्जियम जैसे देशों के सकल घरेलू उत्पाद (जीडीपी) से अधिक थी...",
+          "भारत और बाज़ार के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Livemint News",
+        "official_source_url": "https://www.livemint.com/news/trends/whopping-elon-musk-s-89-lakh-crore-net-worth-beats-gdp-of-belgium-argentina-and-samsung-s-market-value-11798824767968.html",
+        "official_source_domain": "livemint.com",
+        "category": "India & Markets",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:52:59+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Whopping! Elon Musk’s ₹89 lakh crore net worth beats GDP of Belgium, Argentina, and Samsung’s market value\n\n• Elon Musk's year-end wealth was higher than the gross domestic product (GDP) of countries such as Argentina and Belgium, according to estimates by the International Mo...\n• Key update under India & Markets.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: India & Markets\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_c42378521887_WORLDWIDE_NEWS",
+      "dedupe_hash": "c42378521887",
+      "news_id": "news_c42378521887",
+      "movie_id": "news_c42378521887",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_c42378521887_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_c42378521887_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_c42378521887_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "headline_hi": "चिकित्सकों और प्रत्यक्षदर्शियों का कहना है कि गाजा में इजरायली हमलों में 18 फिलिस्तीनी मारे गए",
+        "key_points": [
+          "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "जब से इजरायली प्रधान मंत्री गादी ईसेनकोट ने हमास शासन को समाप्त करने का वादा करते हुए पदभार संभाला है तब से लगभग दैनिक हमले हो रहे हैं।",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "BBC News World",
+        "official_source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "official_source_domain": "bbc.co.uk",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T16:22:45+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+      },
+      "caption": "BREAKING | Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say\n\n• There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_2b534fd11075_WORLDWIDE_NEWS",
+      "dedupe_hash": "2b534fd11075",
+      "news_id": "news_2b534fd11075",
+      "movie_id": "news_2b534fd11075",
+      "region": "WORLDWIDE",
+      "category": "International",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_2b534fd11075_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_2b534fd11075_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_2b534fd11075_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Train services resume on Benapole routes in Bangladesh after six-day suspension",
+        "headline_hi": "छह दिनों के निलंबन के बाद बांग्लादेश में बेनापोल मार्गों पर ट्रेन सेवाएं फिर से शुरू हो गईं",
+        "key_points": [
+          "The Benapole Express and Betna Express had remained suspended from December 26 to 31 amid political instability, the Dhaka Tribune newspaper said",
+          "Key update under International.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "ढाका ट्रिब्यून अखबार ने कहा कि राजनीतिक अस्थिरता के कारण बेनापोल एक्सप्रेस और बेटना एक्सप्रेस 26 से 31 दिसंबर तक निलंबित रहीं।",
+          "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu World",
+        "official_source_url": "https://www.thehindu.com/news/international/train-services-resume-on-benapole-routes-in-bangladesh-after-six-day-suspension/article71881324.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "International",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:06:50+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Train services resume on Benapole routes in Bangladesh after six-day suspension\n\n• The Benapole Express and Betna Express had remained suspended from December 26 to 31 amid political instability, the Dhaka Tribune newspaper said\n• Key update under International.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: International\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_3bc9ac599e3e_WORLDWIDE_NEWS",
+      "dedupe_hash": "3bc9ac599e3e",
+      "news_id": "news_3bc9ac599e3e",
+      "movie_id": "news_3bc9ac599e3e",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_3bc9ac599e3e_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_3bc9ac599e3e_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_3bc9ac599e3e_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "'He is considering another dust off': Trump discusses Iran with Eisenkot",
+        "headline_hi": "'वह एक और धूल झाड़ने पर विचार कर रहे हैं': ट्रंप ने ईसेनकोट के साथ ईरान पर चर्चा की",
+        "key_points": [
+          "Trump spoke with Israeli Prime Minister Gadi Eisenkot as officials weighed renewed action against Iran.",
+          "He met advisers, but no decision was made, while Israel's military remained on high alert.",
+          "Trump spoke with Qatar's emir, who urged diplomacy, while ministers planned Tehran talks for Sunday.",
+          "Their talks aimed to ease negotiations and prevent escalation, while Iran declared readiness for conflict."
+        ],
+        "key_points_hi": [
+          "ट्रम्प ने इजरायली प्रधान मंत्री गादी ईसेनकोट से बात की क्योंकि अधिकारी ईरान के खिलाफ नए सिरे से कार्रवाई पर विचार कर रहे थे।",
+          "उन्होंने सलाहकारों से मुलाकात की, लेकिन कोई निर्णय नहीं हुआ, जबकि इज़राइल की सेना हाई अलर्ट पर रही।",
+          "ट्रम्प ने कतर के अमीर से बात की, जिन्होंने कूटनीति का आग्रह किया, जबकि मंत्रियों ने रविवार के लिए तेहरान वार्ता की योजना बनाई।",
+          "उनकी बातचीत का उद्देश्य बातचीत को आसान बनाना और तनाव को बढ़ने से रोकना था, जबकि ईरान ने संघर्ष के लिए तत्परता की घोषणा की।"
+        ],
+        "source_name": "Times of India World",
+        "official_source_url": "https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms",
+        "official_source_domain": "timesofindia.indiatimes.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:47:25+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://static.toiimg.com/photo/msid-137231604,imgsize-122556.cms"
+      },
+      "caption": "BREAKING | 'He is considering another dust off': Trump discusses Iran with Eisenkot\n\n• Trump spoke with Israeli Prime Minister Gadi Eisenkot as officials weighed renewed action against Iran.\n• He met advisers, but no decision was made, while Israel's military remained on high alert.\n• Trump spoke with Qatar's emir, who urged diplomacy, while ministers planned Tehran talks for Sunday.\n• Their talks aimed to ease negotiations and prevent escalation, while Iran declared readiness for conflict.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_fbdb7af4e6e7_WORLDWIDE_NEWS",
+      "dedupe_hash": "fbdb7af4e6e7",
+      "news_id": "news_fbdb7af4e6e7",
+      "movie_id": "news_fbdb7af4e6e7",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_fbdb7af4e6e7_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_fbdb7af4e6e7_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_fbdb7af4e6e7_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "New Year floods and landslides hit Indonesia",
+        "headline_hi": "नए साल पर इंडोनेशिया में बाढ़ और भूस्खलन की मार पड़ी है",
+        "key_points": [
+          "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "इंडोनेशिया में बाढ़ और भूस्खलन से कम से कम छह प्रांत प्रभावित हुए हैं और कम से कम पांच लोगों की मौत हो गई है",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Al Jazeera English",
+        "official_source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+        "official_source_domain": "aljazeera.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:11:11+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | New Year floods and landslides hit Indonesia\n\n• Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_d4b7b10ab546_WORLDWIDE_NEWS",
+      "dedupe_hash": "d4b7b10ab546",
+      "news_id": "news_d4b7b10ab546",
+      "movie_id": "news_d4b7b10ab546",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_d4b7b10ab546_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_d4b7b10ab546_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_d4b7b10ab546_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+        "headline_hi": "रिफॉर्म यूके तेजी से ऑनलाइन विज्ञापन बढ़ा रहा है और £72 मिलियन दान के बाद नियुक्तियों की झड़ी लगा रहा है",
+        "key_points": [
+          "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Re...",
+          "Nigel Farage’s party appears to have rapidly raised its spending in the months since Christopher Harborne and Ben Delo each gave £36m in July , as it battles to revers...",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "एक अंदरूनी सूत्र के अनुसार पार्टी 'विश्वास से परे बढ़ गई है' क्योंकि फराज मतदान के आंकड़ों में गिरावट को उलटने की कोशिश कर रहा है क्रिप्टो अरबपतियों से £72m कैसे बदल रहा है...",
+          "ऐसा प्रतीत होता है कि क्रिस्टोफर हार्बोर्न और बेन डेलो द्वारा जुलाई में £36 मिलियन दिए जाने के बाद से निगेल फ़राज़ की पार्टी ने अपना खर्च तेज़ी से बढ़ाया है, क्योंकि वह उलटफेर की लड़ाई लड़ रही है...",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Guardian World",
+        "official_source_url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+        "official_source_domain": "theguardian.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:06:05+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Reform UK rapidly increases online ads and goes on hiring spree after £72m donation\n\n• Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Re...\n• Nigel Farage’s party appears to have rapidly raised its spending in the months since Christopher Harborne and Ben Delo each gave £36m in July , as it battles to revers...\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_b48d60a035e0_INDIA_NEWS",
+      "dedupe_hash": "b48d60a035e0",
+      "news_id": "news_b48d60a035e0",
+      "movie_id": "news_b48d60a035e0",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_b48d60a035e0_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_b48d60a035e0_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_b48d60a035e0_INDIA_NEWS.json",
+      "fields": {
+        "headline": "History-sheeter murdered in Madurai",
+        "headline_hi": "मदुरै में हिस्ट्रीशीटर की हत्या",
+        "key_points": [
+          "History-sheeter murdered in Madurai",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "मदुरै में हिस्ट्रीशीटर की हत्या",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu National",
+        "official_source_url": "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-murdered-in-madurai/article71881449.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:58:50+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | History-sheeter murdered in Madurai\n\n• History-sheeter murdered in Madurai\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_dbfc7ce752b5_INDIA_NEWS",
+      "dedupe_hash": "dbfc7ce752b5",
+      "news_id": "news_dbfc7ce752b5",
+      "movie_id": "news_dbfc7ce752b5",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_dbfc7ce752b5_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_dbfc7ce752b5_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_dbfc7ce752b5_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Meghalaya mine blast: Week-long search ends after recovery of 13 bodies",
+        "headline_hi": "मेघालय खदान विस्फोट: 13 शवों की बरामदगी के बाद सप्ताह भर की तलाश समाप्त हुई",
+        "key_points": [
+          "Meghalaya mine blast: Week-long search ends after recovery of 13 bodies",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "मेघालय खदान विस्फोट: 13 शवों की बरामदगी के बाद सप्ताह भर की तलाश समाप्त हुई",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Times of India",
+        "official_source_url": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-week-long-search-ends-after-recovery-of-13-bodies/articleshow/137227183.cms",
+        "official_source_domain": "timesofindia.indiatimes.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T15:48:42+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://static.toiimg.com/photo/msid-137228606,imgsize-300876.cms"
+      },
+      "caption": "BREAKING | Meghalaya mine blast: Week-long search ends after recovery of 13 bodies\n\n• Meghalaya mine blast: Week-long search ends after recovery of 13 bodies\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_e8113b610202_INDIA_NEWS",
+      "dedupe_hash": "e8113b610202",
+      "news_id": "news_e8113b610202",
+      "movie_id": "news_e8113b610202",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_e8113b610202_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_e8113b610202_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_e8113b610202_INDIA_NEWS.json",
+      "fields": {
+        "headline": "PM Modi Concerned Over Manipur Situation, Assured Steps To Restore Peace: Biren Singh",
+        "headline_hi": "मणिपुर की स्थिति पर पीएम मोदी चिंतित, शांति बहाल करने के लिए कदम उठाने का आश्वासन दिया: बीरेन सिंह",
+        "key_points": [
+          "Singh said that PM Modi was well aware of the developments and concerned about the day-to-day situation in the state.",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "सिंह ने कहा कि पीएम मोदी घटनाक्रम से अच्छी तरह वाकिफ हैं और राज्य में दिन-प्रतिदिन की स्थिति को लेकर चिंतित हैं।",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "NDTV India",
+        "official_source_url": "https://www.ndtv.com/india-news/pm-modi-concerned-over-manipur-situation-assured-steps-to-restore-peace-biren-singh-12539692#publisher=newsstand",
+        "official_source_domain": "ndtv.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T16:51:11+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | PM Modi Concerned Over Manipur Situation, Assured Steps To Restore Peace: Biren Singh\n\n• Singh said that PM Modi was well aware of the developments and concerned about the day-to-day situation in the state.\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_cb7a69141448_INDIA_NEWS",
+      "dedupe_hash": "cb7a69141448",
+      "news_id": "news_cb7a69141448",
+      "movie_id": "news_cb7a69141448",
+      "region": "INDIA",
+      "category": "National",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_cb7a69141448_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_cb7a69141448_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_cb7a69141448_INDIA_NEWS.json",
+      "fields": {
+        "headline": "TV, radio broadcasters can face suspension of up to 7 days for first breach as Centre's new telecom rules kick in",
+        "headline_hi": "केंद्र के नए दूरसंचार नियम लागू होने के कारण टीवी, रेडियो प्रसारकों को पहली बार उल्लंघन करने पर 7 दिनों तक के निलंबन का सामना करना पड़ सकता है",
+        "key_points": [
+          "A second breach can bring up to 14 days off air and a sixth can mean cancellation, but action is not automatic and the Centre decides after a hearing.",
+          "Key update under National.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "दूसरे उल्लंघन के कारण 14 दिनों तक प्रसारण बंद किया जा सकता है और छठे उल्लंघन का मतलब रद्दीकरण हो सकता है, लेकिन कार्रवाई स्वचालित नहीं है और केंद्र सुनवाई के बाद निर्णय लेता है।",
+          "राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Hindustan Times India",
+        "official_source_url": "https://www.hindustantimes.com/india-news/tv-radio-broadcasters-can-face-suspension-of-up-to-7-days-for-first-breach-as-centres-new-telecom-rules-kick-in-101798821678266.html",
+        "official_source_domain": "hindustantimes.com",
+        "category": "National",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:28:23+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | TV, radio broadcasters can face suspension of up to 7 days for first breach as Centre's new telecom rules kick in\n\n• A second breach can bring up to 14 days off air and a sixth can mean cancellation, but action is not automatic and the Centre decides after a hearing.\n• Key update under National.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: INDIA | Category: National\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_3761d486d5a4_INDIA_NEWS",
+      "dedupe_hash": "3761d486d5a4",
+      "news_id": "news_3761d486d5a4",
+      "movie_id": "news_3761d486d5a4",
+      "region": "INDIA",
+      "category": "India & Markets",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/news_3761d486d5a4_INDIA_NEWS.png",
+      "target_story_path": "out/queue/news_3761d486d5a4_INDIA_NEWS_story.png",
+      "target_meta_path": "out/queue/news_3761d486d5a4_INDIA_NEWS.json",
+      "fields": {
+        "headline": "Flying abroad? India ends boarding pass stamping at immigration counters; digital passes now accepted: Check details",
+        "headline_hi": "विदेश उड़ान? भारत ने आव्रजन काउंटरों पर बोर्डिंग पास की मोहर लगाना समाप्त किया; डिजिटल पास अब स्वीकार किए जाते हैं: विवरण जांचें",
+        "key_points": [
+          "India has discontinued boarding pass stamping during immigration clearance.",
+          "Travellers can now show digital boarding passes on smartphones at all Indian immigration counters.",
+          "FTI-TTP users can also scan e-passes at e-gates, while printed boarding passes remain valid.",
+          "Passport stamping continues."
+        ],
+        "key_points_hi": [
+          "भारत ने आव्रजन मंजूरी के दौरान बोर्डिंग पास पर मुहर लगाना बंद कर दिया है।",
+          "यात्री अब सभी भारतीय आव्रजन काउंटरों पर स्मार्टफोन पर डिजिटल बोर्डिंग पास दिखा सकते हैं।",
+          "एफटीआई-टीटीपी उपयोगकर्ता ई-गेट पर ई-पास को स्कैन भी कर सकते हैं, जबकि मुद्रित बोर्डिंग पास वैध रहेंगे।",
+          "पासपोर्ट पर मोहर लगाना जारी है."
+        ],
+        "source_name": "Livemint News",
+        "official_source_url": "https://www.livemint.com/news/india/flying-abroad-india-ends-boarding-pass-stamping-at-immigration-counters-digital-passes-now-accepted-check-details-11798821806564.html",
+        "official_source_domain": "livemint.com",
+        "category": "India & Markets",
+        "region": "INDIA",
+        "published_at": "2027-01-01T17:25:03+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Flying abroad? India ends boarding pass stamping at immigration counters; digital passes now accepted: Check details\n\n• India has discontinued boarding pass stamping during immigration clearance.\n• Travellers can now show digital boarding passes on smartphones at all Indian immigration counters.\n• FTI-TTP users can also scan e-passes at e-gates, while printed boarding passes remain valid.\n• Passport stamping continues.\n\nRegion: INDIA | Category: India & Markets\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_1a2a50f038a5_WORLDWIDE_NEWS",
+      "dedupe_hash": "1a2a50f038a5",
+      "news_id": "news_1a2a50f038a5",
+      "movie_id": "news_1a2a50f038a5",
+      "region": "WORLDWIDE",
+      "category": "International",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_1a2a50f038a5_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_1a2a50f038a5_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_1a2a50f038a5_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
+        "headline_hi": "नए साल की शुभकामना में बांग्लादेश के प्रधानमंत्री ने पीएम मोदी को कहा, इस साल भारत के साथ संबंध फिर से स्थापित होंगे",
+        "key_points": [
+          "Tarique Rahman, Modi exchange greetings, days after row over Sheikh Hasina’s bid to return to her home country",
+          "Key update under International.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "शेख हसीना की स्वदेश वापसी की कोशिश पर विवाद के कुछ दिनों बाद तारिक रहमान और मोदी ने एक-दूसरे को बधाई दी",
+          "अंतर्राष्ट्रीय के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "The Hindu World",
+        "official_source_url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+        "official_source_domain": "thehindu.com",
+        "category": "International",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T16:53:02+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi\n\n• Tarique Rahman, Modi exchange greetings, days after row over Sheikh Hasina’s bid to return to her home country\n• Key update under International.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: International\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_8f8ab667adf3_WORLDWIDE_NEWS",
+      "dedupe_hash": "8f8ab667adf3",
+      "news_id": "news_8f8ab667adf3",
+      "movie_id": "news_8f8ab667adf3",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_8f8ab667adf3_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_8f8ab667adf3_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_8f8ab667adf3_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "'They treat us like animals': Indian man alleges abuse, medical neglect at Indiana detention center where 2 inmates died",
+        "headline_hi": "'वे हमारे साथ जानवरों जैसा व्यवहार करते हैं': भारतीय व्यक्ति ने इंडियाना हिरासत केंद्र में दुर्व्यवहार, चिकित्सा उपेक्षा का आरोप लगाया, जहां 2 कैदियों की मौत हो गई",
+        "key_points": [
+          "'They treat us like animals': Indian man alleges abuse, medical neglect at Indiana detention center where 2 inmates died",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "'वे हमारे साथ जानवरों जैसा व्यवहार करते हैं': भारतीय व्यक्ति ने इंडियाना हिरासत केंद्र में दुर्व्यवहार, चिकित्सा उपेक्षा का आरोप लगाया, जहां 2 कैदियों की मौत हो गई",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Times of India World",
+        "official_source_url": "https://timesofindia.indiatimes.com/world/us/they-treat-us-like-animals-indian-among-ice-detainees-alleging-abuse-medical-neglect-at-indiana-detention-center-where-2-inmates-died-dhs-says-all-lies-detainees-get-food-thrice-a-day-and-even-phones-to-speak-to-family-members-lawyers/articleshow/137230815.cms",
+        "official_source_domain": "timesofindia.indiatimes.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:34:26+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": "https://static.toiimg.com/photo/msid-137231064,imgsize-108840.cms"
+      },
+      "caption": "BREAKING | 'They treat us like animals': Indian man alleges abuse, medical neglect at Indiana detention center where 2 inmates died\n\n• 'They treat us like animals': Indian man alleges abuse, medical neglect at Indiana detention center where 2 inmates died\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_4ab7855ac48f_WORLDWIDE_NEWS",
+      "dedupe_hash": "4ab7855ac48f",
+      "news_id": "news_4ab7855ac48f",
+      "movie_id": "news_4ab7855ac48f",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_4ab7855ac48f_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_4ab7855ac48f_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_4ab7855ac48f_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "Two Palestinian children injured during Israeli settler attack in West Bank",
+        "headline_hi": "वेस्ट बैंक में इज़रायली आबादकार के हमले के दौरान दो फ़िलिस्तीनी बच्चे घायल हो गए",
+        "key_points": [
+          "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+          "Key update under World.",
+          "Stay updated with Daily News Patrika for further developments."
+        ],
+        "key_points_hi": [
+          "फ़िलिस्तीन रेड क्रिसेंट सोसाइटी का कहना है कि इज़रायली निवासियों द्वारा काली मिर्च छिड़कने के बाद छोटे बच्चों को चोटें आईं।",
+          "विश्व के अंतर्गत मुख्य अद्यतन।",
+          "आगे के घटनाक्रम के लिए दैनिक समाचार पत्रिका के साथ अपडेट रहें।"
+        ],
+        "source_name": "Al Jazeera English",
+        "official_source_url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+        "official_source_domain": "aljazeera.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:06:40+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | Two Palestinian children injured during Israeli settler attack in West Bank\n\n• Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.\n• Key update under World.\n• Stay updated with Daily News Patrika for further developments.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
+    },
+    {
+      "job_id": "news_a4fc12151b7b_WORLDWIDE_NEWS",
+      "dedupe_hash": "a4fc12151b7b",
+      "news_id": "news_a4fc12151b7b",
+      "movie_id": "news_a4fc12151b7b",
+      "region": "WORLDWIDE",
+      "category": "World",
+      "window_type": "NEWS",
+      "milestone": "BREAKING",
+      "template_id": "emerald_grid",
+      "target_image_path": "out/queue/news_a4fc12151b7b_WORLDWIDE_NEWS.png",
+      "target_story_path": "out/queue/news_a4fc12151b7b_WORLDWIDE_NEWS_story.png",
+      "target_meta_path": "out/queue/news_a4fc12151b7b_WORLDWIDE_NEWS.json",
+      "fields": {
+        "headline": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+        "headline_hi": "क्रिप्टो अरबपतियों से प्राप्त £72 मिलियन रिफॉर्म यूके के गेमप्लान को कैसे बदल रहा है",
+        "key_points": [
+          "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes...",
+          "But he badly needs his party to make a political comeback in 2027.",
+          "The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June.",
+          "Then came Labour’s recovery under Andy Burnham, Restore Britain’s emergence as a hard-right rival and signs of life in the Conservative party."
+        ],
+        "key_points_hi": [
+          "भर्ती की होड़ बुनियादी ढांचे को पेशेवर बनाने और मीडिया ऑपरेशन बनाने पर केंद्रित है क्योंकि यह सुधार के लिए बोली लगाती है और तेजी से ऑनलाइन विज्ञापन बढ़ाती है और...",
+          "लेकिन उन्हें 2027 में राजनीतिक वापसी के लिए अपनी पार्टी की सख्त जरूरत है।",
+          "पिछले छह महीने रिफॉर्म यूके के लिए विशेष रूप से गंभीर थे, जो हाल ही में जून में लेबर से आठ अंक आगे था।",
+          "इसके बाद एंडी बर्नहैम के नेतृत्व में लेबर की वापसी हुई, ब्रिटेन का एक कट्टर-दक्षिणपंथी प्रतिद्वंद्वी के रूप में उदय हुआ और कंजर्वेटिव पार्टी में जीवन के संकेत मिले।"
+        ],
+        "source_name": "The Guardian World",
+        "official_source_url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+        "official_source_domain": "theguardian.com",
+        "category": "World",
+        "region": "WORLDWIDE",
+        "published_at": "2027-01-01T17:05:16+00:00",
+        "presented_by": "Daily News Patrika",
+        "image_url": ""
+      },
+      "caption": "BREAKING | How £72m from crypto billionaires is transforming Reform UK’s gameplan\n\n• Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes...\n• But he badly needs his party to make a political comeback in 2027.\n• The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June.\n• Then came Labour’s recovery under Andy Burnham, Restore Britain’s emergence as a hard-right rival and signs of life in the Conservative party.\n\nRegion: WORLDWIDE | Category: World\nPresented by: Daily News Patrika\n\n#DailyNewsPatrika #BreakingNews #NewsUpdate #Headlines"
     }
   ]
 }
