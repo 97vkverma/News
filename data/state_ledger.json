@@ -11455,6 +11455,342 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_bd395f42eebd": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "the_hindu",
+      "title": "Meghalaya mine blast: Prime accused held, total arrests now six",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b15be3bcde4f": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "toi_india",
+      "title": "Gurez avalanche: Army steps up rescue operations in Kashmir valley, deploys helicopters",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_40e649e60043": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "ndtv_india",
+      "title": "Thorium Dream: An Indian Start-Up Wants To Crack The Nuclear Holy Grail",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b04e4c0b63da": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "ht_india",
+      "title": "ABVP's new general secretary vows to focus on student interests, education sector challenges",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c33da1357700": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "livemint",
+      "title": "Gurugram couple quit corporate lives after layoffs, build organic farm and now earn ₹1.2 cr annually",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f895e23d5745": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "UP pension hike: CM raises monthly payout to ₹1,500 for 1.32 crore beneficiaries",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_aaf1e43588c5": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "bbc_hindi",
+      "title": "ईरान के साथ जंग ने खाड़ी देशों की किन कमजोरियों को सामने ला दिया है?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7d9fa4559b72": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S.-Israel strikes on Iran LIVE updates: Iran state television says Natanz nuclear site under attack; nearly 100 people killed in Iran",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_7cdc7eaa7d06": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "toi_world",
+      "title": "Ontario woman repays C$24,200 estate loan but judge orders her to pay interest for roof repairs",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e5e26fab2f80": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "al_jazeera",
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e9e36022ff68": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "guardian_world",
+      "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b06ea47b335d": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "the_hindu",
+      "title": "Telangana NH-65: 3 lakh - 4 lakh vehicles likely on Hyderabad-Vijayawada highway during festive season",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_5495bd66cf6f": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "toi_india",
+      "title": "Congress sets up national task force on delimitation, Ajay Maken to convene panel",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1e3c68784889": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "ndtv_india",
+      "title": "Kashmir Ex-Royal Karan Singh Resigns From Congress, 'Will Focus On Spirituality'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eeeb25483917": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "ht_india",
+      "title": "‘No more waiting’: Congress MP Imran Masood on UP poll preparation amid SP seat-sharing talks",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_be3d8806f875": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "livemint",
+      "title": "Iran sets 7 pm IST deadline for Gulf oil terminals, puts global oil supplies at risk: Will crude breach $100?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6cc4e06e5b55": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Keralam calendar row escalates as government orders suspension of three officials",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_db57a859b11f": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "bbc_hindi",
+      "title": "'भारत में ईरान के ऑपरेशन नाकाम किए', नए हमलों के बीच अमेरिकी रिपोर्ट में क्या-क्या दावे",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a4cd9378f1c1": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "bbc_world",
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d57264a34d29": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "toi_world",
+      "title": "California woman whose agent forged her signature to cancel home sale must pay first buyers $168,000 after selling house for more",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_65b9e266c22d": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "al_jazeera",
+      "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_216f3140deaf": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "guardian_world",
+      "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_03f2ae1ab532": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "the_hindu",
+      "title": "Youth arrested for allegedly setting ablaze bike causing massive fire in Kochi",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_65608602e54e": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "toi_india",
+      "title": "West Asia conflict: India sets up 24x7 MEA control room for assistance to citizens",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_28928644178d": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "ndtv_india",
+      "title": "Villagers Catch TV Thief, Force Him To March With Stolen Set On Head",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_f55d16abaac1": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "ht_india",
+      "title": "‘I have a natural right to know why I am being bulldozed’: Justice Girish Kathpalia",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_b56b6bdbc3dc": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "livemint",
+      "title": "Meet Vikram Misri, former Foreign Secretary who served three PMs joins Ajit Doval’s team as Additional NSA",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_11d409800c14": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "MEA sets up 24-hour control room amid West Asia tensions, shares helpline numbers",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a213ede90f0c": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Iranian Embassy in Delhi rejects U.S. claims of attack plots targeting India, other countries as ‘propaganda’",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_de9f7bf95805": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "toi_world",
+      "title": "186-foot ship that served in two world wars now rusts in a Kentucky creek",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_82f90ba3bea0": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "al_jazeera",
+      "title": "Iran’s top security official vows retaliation",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_182f020003dd": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "guardian_world",
+      "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_a3dcabeaad23": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "the_hindu",
+      "title": "Uttar Pradesh suffered countless wounds under BJP's rule: Congress leader Jairam Ramesh",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fb4f7f0e6919": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "toi_india",
+      "title": "Manipur assembly polls: NPP MLA M Rameshwar Singh resigns, accuses leadership of failing people",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_521ca1dab0bf": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "ndtv_india",
+      "title": "Drunk Driver Of Gujarat Bus Carrying 40 Children Arrested, Sent To Jail",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_8a121d16fefc": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "ht_india",
+      "title": "Balaji Telefilms firing: Court remands 23-year-old shooter to police custody till Jan 11",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_4d9f506b00a5": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "livemint",
+      "title": "Tesla Cybercabs block streets in three US cities on New Year’s Eve as driverless robotaxis face unexpected problems",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2cc0ff6b06f6": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "cnbc_tv18",
+      "title": "Vikram Misri appointed Additional National Security Advisor for two years",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1e3d93645847": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Iran's supreme leader Mojtaba Khamenei targeted, Israeli Army confirms",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_883736080461": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "toi_world",
+      "title": "Scientists placed identical concrete modules at two sites off Tasmania and monitored them",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3976d4879980": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "al_jazeera",
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_037ca66c9744": {
+      "fetched_at": "2027-01-02T12:32:58.858353+00:00",
+      "source_id": "guardian_world",
+      "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
