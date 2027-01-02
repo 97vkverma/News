@@ -10423,6 +10423,270 @@
       "sent_milestones": [
         "QUEUED"
       ]
+    },
+    "news_8051e4aaef4c": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "the_hindu",
+      "title": "Avalanche warning: Kargil, Drass residents in vulnerable areas advised to shift to safer areas",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_9115c6a29c7d": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "toi_india",
+      "title": "Air India issues travel advisory amid fresh escalations in Middle East, warns of delays & cancellations",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_44f09f701c89": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "ndtv_india",
+      "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 72",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_850aaf996012": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "ht_india",
+      "title": "Madhya Pradesh recorded 65 tiger deaths in 2026",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e6467decce75": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "livemint",
+      "title": "Air India, IndiGo issue travel advisories amid West Asia tensions; international flights may face delays, cancellations",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_2de9e0a40f05": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "bbc_hindi",
+      "title": "मिडटर्म इलेक्शन में हार के बाद क्या ट्रंप को महाभियोग के ज़रिए हटाना आसान हो गया है?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_25f7d062287e": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_71c115da56cb": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "toi_world",
+      "title": "Storm chaos grips California: Flooded streets, tornadoes and heavy snow disrupt New Year",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_986cf1c91b78": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "al_jazeera",
+      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_991af3eb5f34": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "guardian_world",
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_363670dc6835": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "the_hindu",
+      "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_baf912d880e7": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "toi_india",
+      "title": "MCC allows resigned candidates to re-enter NEET-PG Round 3",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_21531dc8f0ce": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "ndtv_india",
+      "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_55006e694a35": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "ht_india",
+      "title": "Local Jammu and Kashmir villagers continue their protests",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c59b69942c7c": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "livemint",
+      "title": "US-Israel launch strikes targeting Mojtaba Khamenei, key Iranian sites; Islamic Republic vows retaliation",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_84c52ba82cb6": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "bbc_hindi",
+      "title": "अमेरिका ने चीनी कारों पर क्यों लगाया बैन, इसका क्या होगा असर?",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_15f26e0ced00": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Iran missile fire forces Tel Aviv residents underground",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_fdafdb4dccd9": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "toi_world",
+      "title": "South African son wins R22 million inheritance battle after siblings try to exclude him from mother's will",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_732b1da79983": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "al_jazeera",
+      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_431be3451e36": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "guardian_world",
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d0c00b535afa": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "the_hindu_biz",
+      "title": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_01b329e1fdf9": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "toi_india",
+      "title": "AIIMS-led Indian trial helps stroke device secure European certification",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_53277f166cf3": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "ndtv_india",
+      "title": "JKBOSE Class 12th Result 2026 LIVE: Winter Zone Scorecard To Be Declared Today, Check Official Websites, Passing Marks",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_6c94a5347d1f": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "ht_india",
+      "title": "Asia’s biggest semiconductor packaging plant to be inaugurated in Assam in 2027",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_eaf5b5c6e3c7": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "bbc_hindi",
+      "title": "ईरान पर हमलाः मोजतबा ख़ामेनेई और आईआरजीसी के कमांडर की मौत की संभावना- ट्रंप",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e8abdc80cc56": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_06ad217f0eb1": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "al_jazeera",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_d8455e2538fd": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "guardian_world",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_962332c6f7b5": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "ndtv_india",
+      "title": "More Snowfall Expected, Avalanche Threat In Himalayas Is Far From Over",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_e88b4f2ceb88": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "ht_india",
+      "title": "Pearls Group fraud case: Nirmal Bhangoo's daughter gets two-week interim bail",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_c474b80dc37d": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "the_hindu_intl",
+      "title": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_1316d13d710a": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "al_jazeera",
+      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "sent_milestones": [
+        "QUEUED"
+      ]
+    },
+    "news_3c22b5619ace": {
+      "fetched_at": "2027-01-02T03:38:14.397966+00:00",
+      "source_id": "guardian_world",
+      "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+      "sent_milestones": [
+        "QUEUED"
+      ]
     }
   },
   "posted_files": {}
